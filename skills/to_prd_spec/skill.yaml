@@ -1,0 +1,5 @@
+name: to_prd_spec
+title: "To PRD spec"
+description: "Use when the user asks to turn this discussion into a PRD, spec or requirements document."
+category: "Work and knowledge"
+include_in_prompt: false

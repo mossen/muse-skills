@@ -1,0 +1,5 @@
+name: domain_modeling
+title: "Domain modeling"
+description: "Use when the user asks for a glossary or domain model, or when the same thing has different names in the code and the business."
+category: "Work and knowledge"
+include_in_prompt: false

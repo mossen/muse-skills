@@ -1,0 +1,5 @@
+name: react_performance
+title: "React performance"
+description: "Use when the user says a React or Next.js page is slow, loads too much JavaScript, re-renders too often or fetches data in a chain."
+category: "Work and knowledge"
+include_in_prompt: false

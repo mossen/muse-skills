@@ -1,0 +1,5 @@
+name: last30days_research
+title: "Last 30 days research"
+description: "Use when the user asks what people are saying lately, what is new or trending, or what happened with a topic in the last 30 days."
+category: "Business"
+include_in_prompt: false

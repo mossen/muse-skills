@@ -1,0 +1,5 @@
+name: ship_review_browser_qa
+title: "Ship review and browser QA"
+description: "Use when the user asks if a finished change is ready to ship, or wants it reviewed and tested in a real browser before a release or pull request."
+category: "Work and knowledge"
+include_in_prompt: false

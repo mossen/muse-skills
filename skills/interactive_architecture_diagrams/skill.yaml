@@ -1,0 +1,5 @@
+name: interactive_architecture_diagrams
+title: "Interactive architecture diagrams"
+description: "Use when the user asks for a diagram of a system, flow, sequence or data model that they can click through and share."
+category: "Creation"
+include_in_prompt: false

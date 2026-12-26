@@ -1,0 +1,5 @@
+name: conversation_handoff
+title: "Conversation handoff"
+description: "Use when the user asks for a handoff, a summary to continue in a new chat, or notes so another agent or person can pick up the work."
+category: "Work and knowledge"
+include_in_prompt: false

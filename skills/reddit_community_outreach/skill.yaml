@@ -1,0 +1,5 @@
+name: reddit_community_outreach
+title: "Reddit community outreach"
+description: "Use when the user asks to find Reddit threads where people need their product or service, or to draft a reply that mentions it."
+category: "Business"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: deep_module_design
+title: "Deep module design"
+description: "Use when the user asks how to design an interface, API or module boundary, or says a module is awkward to use or hard to test."
+category: "Work and knowledge"
+include_in_prompt: false

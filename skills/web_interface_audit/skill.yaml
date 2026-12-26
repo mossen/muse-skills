@@ -1,0 +1,5 @@
+name: web_interface_audit
+title: "Web interface audit"
+description: "Use when the user asks to audit or check a web page for accessibility, usability, keyboard, contrast or form problems."
+category: "Creation"
+include_in_prompt: false

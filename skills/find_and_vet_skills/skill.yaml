@@ -1,0 +1,5 @@
+name: find_and_vet_skills
+title: "Find and vet skills"
+description: "Use when the user asks to find a skill, asks whether there is a skill for something, or wants a skill from GitHub or skills.sh checked for safety."
+category: "Learning and customization"
+include_in_prompt: false

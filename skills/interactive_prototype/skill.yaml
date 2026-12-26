@@ -1,0 +1,5 @@
+name: interactive_prototype
+title: "Interactive prototype"
+description: "Use when the user asks to prototype an idea, mock up a flow they can click, or test whether a design or logic works before building it."
+category: "Creation"
+include_in_prompt: false

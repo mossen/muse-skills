@@ -1,0 +1,5 @@
+name: test_driven_development
+title: "Test driven development"
+description: "Use when the user asks for TDD, test first, red green refactor or a regression test for a bug."
+category: "Work and knowledge"
+include_in_prompt: false

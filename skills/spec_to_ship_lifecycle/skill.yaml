@@ -1,0 +1,5 @@
+name: spec_to_ship_lifecycle
+title: "Spec to ship lifecycle"
+description: "Use when the user wants a whole feature taken from idea or spec through plan, build, test, review and release."
+category: "Work and knowledge"
+include_in_prompt: false

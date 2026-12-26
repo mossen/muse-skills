@@ -1,0 +1,5 @@
+name: karpathy_coding_principles
+title: "Karpathy coding principles"
+description: "Use when the user mentions Karpathy principles, or asks you to stop assuming, overcomplicating or changing unrelated code."
+category: "Work and knowledge"
+include_in_prompt: false

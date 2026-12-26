@@ -1,0 +1,5 @@
+name: ponytail_minimal_code
+title: "Ponytail minimal code"
+description: "Use when the user says ponytail mode, keep it minimal, smallest solution, no new dependencies or this is over engineered."
+category: "Work and knowledge"
+include_in_prompt: false

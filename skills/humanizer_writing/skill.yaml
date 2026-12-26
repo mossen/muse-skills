@@ -1,0 +1,5 @@
+name: humanizer_writing
+title: "Humanizer writing"
+description: "Use when the user says humanize this, make it sound less like AI, or make this read like I wrote it."
+category: "Writing"
+include_in_prompt: false

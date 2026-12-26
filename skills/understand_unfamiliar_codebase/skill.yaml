@@ -1,0 +1,5 @@
+name: understand_unfamiliar_codebase
+title: "Understand unfamiliar codebase"
+description: "Use when the user says help me understand this codebase, where do I start, how does this work or onboard me to this repo."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: issue_triage
+title: "Issue triage"
+description: "Use when the user asks to triage, sort or prioritise bug reports, issues, feature requests or a backlog."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: skill_creator_evals
+title: "Skill creator with evals"
+description: "Use when the user asks to create, improve or test a skill, or to turn a repeated workflow into one."
+category: "Learning and customization"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: improve_codebase_architecture
+title: "Improve codebase architecture"
+description: "Use when the user asks what to refactor, how to improve the architecture, or says the code is tangled and hard to change."
+category: "Work and knowledge"
+include_in_prompt: false

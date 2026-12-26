@@ -1,0 +1,5 @@
+name: grill_me_plan_stress_test
+title: "Grill me plan stress test"
+description: "Use when the user says grill me, stress test this plan, poke holes in this idea or ask me hard questions."
+category: "Work and knowledge"
+include_in_prompt: false

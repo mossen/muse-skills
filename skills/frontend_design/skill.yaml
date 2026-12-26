@@ -1,0 +1,5 @@
+name: frontend_design
+title: "Frontend design"
+description: "Use when the user asks to build or redesign a web page, landing page or UI and wants it not to look generic or templated."
+category: "Creation"
+include_in_prompt: false
