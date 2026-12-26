@@ -1,6 +1,6 @@
-# 40 Top AI Agent Skills Rebuilt for Muse
+# Top AI Agent Skills Rebuilt for Muse
 
-**40 of the most popular AI agent skills, rebuilt as native custom skills for [Muse](https://muse.ai/), [Meta's personal AI agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/).** Batch 1 was ranked by skills.sh installs and batch 2 by the most-starred agent skill repositories on GitHub. Each skill is a ready-to-install `SKILL.md` plus `skill.yaml` for coding, frontend design, research, security audit, video, career search and productivity, rewritten for Muse tools.
+**The most popular AI agent skills, rebuilt as native custom skills for [Muse](https://muse.ai/), [Meta's personal AI agent](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/).** Batch 1 was ranked by skills.sh installs and batch 2 by the most-starred agent skill repositories on GitHub. Each skill is a ready-to-install `SKILL.md` plus `skill.yaml` for coding, frontend design, research, security audit, video, career search and productivity, rewritten for Muse tools.
 
 Checked 26 Dec 2026. Popularity is skills.sh installs as listed by ai.lounge.ai, cross-checked against Locus. Install counts measure attention and can be inflated, so lookalike and bundle-inflated entries were excluded. Near-duplicate clusters were merged into one skill each. Skills Muse already has, such as documents, browser use, media generation, shopping, travel and email, were excluded. Every skill below is an original Muse-native rewrite, not copied upstream text, and lives in `skills/<name>/` with `include_in_prompt: false` so it is found by `muse.skill_search` without bloating every prompt.
 
