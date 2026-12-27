@@ -1,0 +1,5 @@
+name: react-performance
+title: "React performance"
+description: "Apply prioritised React and Next.js performance rules covering waterfalls, bundle size, re-renders and data fetching."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: caveman-terse-mode
+title: "Caveman terse mode"
+description: "Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost."
+category: "Communication"
+include_in_prompt: false

@@ -1,5 +1,0 @@
-name: find_and_vet_skills
-title: "Find and vet skills"
-description: "Find, compare, safety-check and adapt agent skills from GitHub or skills.sh when the user wants a new capability Muse does not already have."
-category: "Learning and customization"
-include_in_prompt: false

@@ -60,10 +60,10 @@ That’s it. Then ask naturally—for example:
 
 | If you are… | Try first |
 |---|---|
-| A developer | `diagnosing_bugs`, `code_review_two_axis`, `security_audit_multi_agent`, `test_driven_development` |
-| A creator | `hyperframes_html_video`, `frontend_design`, `design_taste_art_direction`, `humanizer_writing` |
-| A founder/product builder | `grill_me_plan_stress_test`, `to_prd_spec`, `brainstorming_design_first`, `last30days_research` |
-| A Muse power user | `find_and_vet_skills`, `skill_creator_evals`, `conversation_handoff`, `continuous_learning_instincts` |
+| A developer | `diagnosing-bugs`, `code-review-two-axis`, `security-audit-multi-agent`, `test-driven-development` |
+| A creator | `hyperframes-html-video`, `frontend-design`, `design-taste-art-direction`, `humanizer-writing` |
+| A founder/product builder | `grill-me-plan-stress-test`, `to-prd-spec`, `brainstorming-design-first`, `last30days-research` |
+| A Muse power user | `find-and-vet-skills`, `skill-creator-evals`, `conversation-handoff`, `continuous-learning-instincts` |
 
 ## Why native matters
 
@@ -93,61 +93,61 @@ Every skill in this repository must:
 
 | Skill | Try saying | Inspired by |
 |---|---|---|
-| [`find_and_vet_skills`](skills/find_and_vet_skills/SKILL.md) | “Find a skill for X and check it is safe” | vercel-labs/skills find-skills |
-| [`diagnosing_bugs`](skills/diagnosing_bugs/SKILL.md) | “Diagnose this bug properly before fixing” | mattpocock/skills diagnosing-bugs |
-| [`test_driven_development`](skills/test_driven_development/SKILL.md) | “Build this feature test first” | mattpocock/skills tdd |
-| [`code_review_two_axis`](skills/code_review_two_axis/SKILL.md) | “Review this diff against the spec and standards” | mattpocock/skills code-review |
-| [`improve_codebase_architecture`](skills/improve_codebase_architecture/SKILL.md) | “Scan this codebase for architecture improvements” | mattpocock/skills improve-codebase-architecture |
-| [`deep_module_design`](skills/deep_module_design/SKILL.md) | “Design a clean interface for this module” | mattpocock/skills codebase-design |
-| [`domain_modeling`](skills/domain_modeling/SKILL.md) | “Build a glossary and domain model for this project” | mattpocock/skills domain-modeling |
-| [`karpathy_coding_principles`](skills/karpathy_coding_principles/SKILL.md) | “Use Karpathy principles for this code change” | multica-ai/andrej-karpathy-skills |
-| [`ponytail_minimal_code`](skills/ponytail_minimal_code/SKILL.md) | “Ponytail mode, smallest working solution” | DietrichGebert/ponytail |
-| [`react_performance`](skills/react_performance/SKILL.md) | “Make this React page faster and prove it” | vercel-labs/agent-skills vercel-react-best-practices |
-| [`codebase_knowledge_graph`](skills/codebase_knowledge_graph/SKILL.md) | “Map this codebase so I can ask questions about it” | Graphify-Labs/graphify |
-| [`understand_unfamiliar_codebase`](skills/understand_unfamiliar_codebase/SKILL.md) | “Help me understand this codebase” | KnowifyLab/Understand-Anything |
-| [`security_audit_multi_agent`](skills/security_audit_multi_agent/SKILL.md) | “Run a security audit on this project” | cloudflare/security-audit-skill |
-| [`ship_review_browser_qa`](skills/ship_review_browser_qa/SKILL.md) | “Review, QA in the browser, then prepare to ship” | garrytan/gstack |
-| [`spec_to_ship_lifecycle`](skills/spec_to_ship_lifecycle/SKILL.md) | “Take this feature from spec to ship” | addyosmani/agent-skills |
-| [`issue_triage`](skills/issue_triage/SKILL.md) | “Triage these bug reports into ready briefs” | mattpocock/skills triage |
-| [`skill_creator_evals`](skills/skill_creator_evals/SKILL.md) | “Create a skill for this workflow and test it” | anthropics/skills skill-creator |
+| [`find-and-vet-skills`](skills/find-and-vet-skills/SKILL.md) | “Find a skill for X and check it is safe” | vercel-labs/skills find-skills |
+| [`diagnosing-bugs`](skills/diagnosing-bugs/SKILL.md) | “Diagnose this bug properly before fixing” | mattpocock/skills diagnosing-bugs |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | “Build this feature test first” | mattpocock/skills tdd |
+| [`code-review-two-axis`](skills/code-review-two-axis/SKILL.md) | “Review this diff against the spec and standards” | mattpocock/skills code-review |
+| [`improve-codebase-architecture`](skills/improve-codebase-architecture/SKILL.md) | “Scan this codebase for architecture improvements” | mattpocock/skills improve-codebase-architecture |
+| [`deep-module-design`](skills/deep-module-design/SKILL.md) | “Design a clean interface for this module” | mattpocock/skills codebase-design |
+| [`domain-modeling`](skills/domain-modeling/SKILL.md) | “Build a glossary and domain model for this project” | mattpocock/skills domain-modeling |
+| [`karpathy-coding-principles`](skills/karpathy-coding-principles/SKILL.md) | “Use Karpathy principles for this code change” | multica-ai/andrej-karpathy-skills |
+| [`ponytail-minimal-code`](skills/ponytail-minimal-code/SKILL.md) | “Ponytail mode, smallest working solution” | DietrichGebert/ponytail |
+| [`react-performance`](skills/react-performance/SKILL.md) | “Make this React page faster and prove it” | vercel-labs/agent-skills vercel-react-best-practices |
+| [`codebase-knowledge-graph`](skills/codebase-knowledge-graph/SKILL.md) | “Map this codebase so I can ask questions about it” | Graphify-Labs/graphify |
+| [`understand-unfamiliar-codebase`](skills/understand-unfamiliar-codebase/SKILL.md) | “Help me understand this codebase” | KnowifyLab/Understand-Anything |
+| [`security-audit-multi-agent`](skills/security-audit-multi-agent/SKILL.md) | “Run a security audit on this project” | cloudflare/security-audit-skill |
+| [`ship-review-browser-qa`](skills/ship-review-browser-qa/SKILL.md) | “Review, QA in the browser, then prepare to ship” | garrytan/gstack |
+| [`spec-to-ship-lifecycle`](skills/spec-to-ship-lifecycle/SKILL.md) | “Take this feature from spec to ship” | addyosmani/agent-skills |
+| [`issue-triage`](skills/issue-triage/SKILL.md) | “Triage these bug reports into ready briefs” | mattpocock/skills triage |
+| [`skill-creator-evals`](skills/skill-creator-evals/SKILL.md) | “Create a skill for this workflow and test it” | anthropics/skills skill-creator |
 
 ### Design & creator
 
 | Skill | Try saying | Inspired by |
 |---|---|---|
-| [`mobile_app_design`](skills/mobile_app_design/SKILL.md) | “Design my app idea as tappable screens” | designed-by-ai/skills design-mobile-apps |
-| [`frontend_design`](skills/frontend_design/SKILL.md) | “Redesign this landing page so it does not look generic” | anthropics/skills frontend-design |
-| [`interactive_prototype`](skills/interactive_prototype/SKILL.md) | “Prototype this flow so I can click it” | mattpocock/skills prototype |
-| [`ui_ux_design_system`](skills/ui_ux_design_system/SKILL.md) | “Create a design system for my app” | nextlevelbuilder/ui-ux-pro-max-skill |
-| [`design_taste_art_direction`](skills/design_taste_art_direction/SKILL.md) | “Give this page real art direction” | Leonxlnx/taste-skill |
-| [`design_critique_polish`](skills/design_critique_polish/SKILL.md) | “Critique and polish this design” | pbakaus/impeccable |
-| [`web_interface_audit`](skills/web_interface_audit/SKILL.md) | “Audit this interface for usability and accessibility” | vercel-labs/agent-skills web-design-guidelines |
-| [`hyperframes_html_video`](skills/hyperframes_html_video/SKILL.md) | “Make a 15 second promo video from this script” | heygen-com/hyperframes hyperframes |
-| [`remotion_video`](skills/remotion_video/SKILL.md) | “Make a templated video with captions in Remotion” | remotion-dev/skills remotion-best-practices |
-| [`interactive_architecture_diagrams`](skills/interactive_architecture_diagrams/SKILL.md) | “Turn this system into an interactive diagram” | tt-a1i/archify |
-| [`humanizer_writing`](skills/humanizer_writing/SKILL.md) | “Humanize this text, keep my voice” | blader/humanizer |
+| [`mobile-app-design`](skills/mobile-app-design/SKILL.md) | “Design my app idea as tappable screens” | designed-by-ai/skills design-mobile-apps |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | “Redesign this landing page so it does not look generic” | anthropics/skills frontend-design |
+| [`interactive-prototype`](skills/interactive-prototype/SKILL.md) | “Prototype this flow so I can click it” | mattpocock/skills prototype |
+| [`ui-ux-design-system`](skills/ui-ux-design-system/SKILL.md) | “Create a design system for my app” | nextlevelbuilder/ui-ux-pro-max-skill |
+| [`design-taste-art-direction`](skills/design-taste-art-direction/SKILL.md) | “Give this page real art direction” | Leonxlnx/taste-skill |
+| [`design-critique-polish`](skills/design-critique-polish/SKILL.md) | “Critique and polish this design” | pbakaus/impeccable |
+| [`web-interface-audit`](skills/web-interface-audit/SKILL.md) | “Audit this interface for usability and accessibility” | vercel-labs/agent-skills web-design-guidelines |
+| [`hyperframes-html-video`](skills/hyperframes-html-video/SKILL.md) | “Make a 15 second promo video from this script” | heygen-com/hyperframes hyperframes |
+| [`remotion-video`](skills/remotion-video/SKILL.md) | “Make a templated video with captions in Remotion” | remotion-dev/skills remotion-best-practices |
+| [`interactive-architecture-diagrams`](skills/interactive-architecture-diagrams/SKILL.md) | “Turn this system into an interactive diagram” | tt-a1i/archify |
+| [`humanizer-writing`](skills/humanizer-writing/SKILL.md) | “Humanize this text, keep my voice” | blader/humanizer |
 
 ### Product, research & growth
 
 | Skill | Try saying | Inspired by |
 |---|---|---|
-| [`grill_me_plan_stress_test`](skills/grill_me_plan_stress_test/SKILL.md) | “Grill me on this business plan” | mattpocock/skills grill-me |
-| [`grill_with_docs`](skills/grill_with_docs/SKILL.md) | “Grill this design against our project docs” | mattpocock/skills grill-with-docs |
-| [`brainstorming_design_first`](skills/brainstorming_design_first/SKILL.md) | “Brainstorm this with me before building” | obra/superpowers brainstorming |
-| [`to_prd_spec`](skills/to_prd_spec/SKILL.md) | “Turn this conversation into a PRD” | mattpocock/skills to-prd |
-| [`agent_reach_research`](skills/agent_reach_research/SKILL.md) | “Research this across Reddit, X, YouTube and GitHub” | Panniantong/Agent-Reach |
-| [`last30days_research`](skills/last30days_research/SKILL.md) | “What are people saying about this in the last 30 days” | mvanhorn/last30days-skill |
-| [`reddit_community_outreach`](skills/reddit_community_outreach/SKILL.md) | “Find Reddit threads asking for this and draft replies” | flowkit-labs/skills reddit-automation |
+| [`grill-me-plan-stress-test`](skills/grill-me-plan-stress-test/SKILL.md) | “Grill me on this business plan” | mattpocock/skills grill-me |
+| [`grill-with-docs`](skills/grill-with-docs/SKILL.md) | “Grill this design against our project docs” | mattpocock/skills grill-with-docs |
+| [`brainstorming-design-first`](skills/brainstorming-design-first/SKILL.md) | “Brainstorm this with me before building” | obra/superpowers brainstorming |
+| [`to-prd-spec`](skills/to-prd-spec/SKILL.md) | “Turn this conversation into a PRD” | mattpocock/skills to-prd |
+| [`agent-reach-research`](skills/agent-reach-research/SKILL.md) | “Research this across Reddit, X, YouTube and GitHub” | Panniantong/Agent-Reach |
+| [`last30days-research`](skills/last30days-research/SKILL.md) | “What are people saying about this in the last 30 days” | mvanhorn/last30days-skill |
+| [`reddit-community-outreach`](skills/reddit-community-outreach/SKILL.md) | “Find Reddit threads asking for this and draft replies” | flowkit-labs/skills reddit-automation |
 
 ### Productivity & everyday
 
 | Skill | Try saying | Inspired by |
 |---|---|---|
-| [`conversation_handoff`](skills/conversation_handoff/SKILL.md) | “Write a handoff so another agent can continue” | mattpocock/skills handoff |
-| [`continuous_learning_instincts`](skills/continuous_learning_instincts/SKILL.md) | “Learn from this session and save the lesson” | affaan-m/ECC continuous-learning-v2 |
-| [`teach_me_workspace`](skills/teach_me_workspace/SKILL.md) | “Teach me this step by step with practice” | mattpocock/skills teach |
-| [`career_ops_job_search`](skills/career_ops_job_search/SKILL.md) | “Score this job against my CV” | career-ops-hq/career-ops |
-| [`caveman_terse_mode`](skills/caveman_terse_mode/SKILL.md) | “Caveman mode, be brief” | JuliusBrussee/caveman |
+| [`conversation-handoff`](skills/conversation-handoff/SKILL.md) | “Write a handoff so another agent can continue” | mattpocock/skills handoff |
+| [`continuous-learning-instincts`](skills/continuous-learning-instincts/SKILL.md) | “Learn from this session and save the lesson” | affaan-m/ECC continuous-learning-v2 |
+| [`teach-me-workspace`](skills/teach-me-workspace/SKILL.md) | “Teach me this step by step with practice” | mattpocock/skills teach |
+| [`career-ops-job-search`](skills/career-ops-job-search/SKILL.md) | “Score this job against my CV” | career-ops-hq/career-ops |
+| [`caveman-terse-mode`](skills/caveman-terse-mode/SKILL.md) | “Caveman mode, be brief” | JuliusBrussee/caveman |
 
 ## How skills are selected
 

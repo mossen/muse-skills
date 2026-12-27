@@ -1,0 +1,5 @@
+name: skill-creator-evals
+title: "Skill creator with evals"
+description: "Create or improve a Muse skill and test whether it triggers and performs better than working without it."
+category: "Learning and customization"
+include_in_prompt: false

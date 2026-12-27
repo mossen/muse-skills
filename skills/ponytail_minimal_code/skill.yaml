@@ -1,5 +1,0 @@
-name: ponytail_minimal_code
-title: "Ponytail minimal code"
-description: "Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions."
-category: "Work and knowledge"
-include_in_prompt: false

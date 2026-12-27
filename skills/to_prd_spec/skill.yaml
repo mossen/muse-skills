@@ -1,5 +1,0 @@
-name: to_prd_spec
-title: "To PRD spec"
-description: "Turn the current conversation and project context into a clear product requirements document ready to build from."
-category: "Work and knowledge"
-include_in_prompt: false

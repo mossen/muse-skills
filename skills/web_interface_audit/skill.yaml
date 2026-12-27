@@ -1,5 +1,0 @@
-name: web_interface_audit
-title: "Web interface audit"
-description: "Audit a web interface against spacing, typography, interaction and accessibility guidelines and fix the highest impact issues."
-category: "Creation"
-include_in_prompt: false

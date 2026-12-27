@@ -1,0 +1,5 @@
+name: design-critique-polish
+title: "Design critique and polish"
+description: "Critique, audit and polish an interface with a shared design vocabulary and detectors for generic AI looking patterns."
+category: "Creation"
+include_in_prompt: false

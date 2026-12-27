@@ -1,5 +1,0 @@
-name: humanizer_writing
-title: "Humanizer writing"
-description: "Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact."
-category: "Writing"
-include_in_prompt: false

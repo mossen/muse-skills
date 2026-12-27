@@ -1,0 +1,5 @@
+name: test-driven-development
+title: "Test driven development"
+description: "Build features and fix bugs test first with a red green refactor loop in vertical slices, when the user wants TDD or a regression test."
+category: "Work and knowledge"
+include_in_prompt: false

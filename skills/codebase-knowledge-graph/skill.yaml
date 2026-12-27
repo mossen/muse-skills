@@ -1,0 +1,5 @@
+name: codebase-knowledge-graph
+title: "Codebase knowledge graph"
+description: "Turn a codebase with its docs and schemas into a queryable map of modules, dependencies and concepts."
+category: "Work and knowledge"
+include_in_prompt: false

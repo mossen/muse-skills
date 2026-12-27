@@ -1,5 +1,0 @@
-name: hyperframes_html_video
-title: "HyperFrames style HTML video"
-description: "Turn an HTML composition with timed scenes into a rendered MP4 video when the user wants a promo, explainer or motion graphic made from code."
-category: "Media"
-include_in_prompt: false

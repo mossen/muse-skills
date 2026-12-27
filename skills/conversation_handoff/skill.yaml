@@ -1,5 +1,0 @@
-name: conversation_handoff
-title: "Conversation handoff"
-description: "Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking."
-category: "Work and knowledge"
-include_in_prompt: false

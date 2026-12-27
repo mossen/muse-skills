@@ -1,5 +1,0 @@
-name: last30days_research
-title: "Last 30 days research"
-description: "Research what people said about a topic in the last 30 days across social and community platforms with dated sources."
-category: "Business"
-include_in_prompt: false

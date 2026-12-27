@@ -1,0 +1,5 @@
+name: diagnosing-bugs
+title: "Diagnosing bugs"
+description: "Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: interactive-prototype
+title: "Interactive prototype"
+description: "Build a throwaway interactive prototype to validate a UI design or state logic before full implementation."
+category: "Creation"
+include_in_prompt: false

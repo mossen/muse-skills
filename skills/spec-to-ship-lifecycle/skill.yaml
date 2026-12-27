@@ -1,0 +1,5 @@
+name: spec-to-ship-lifecycle
+title: "Spec to ship lifecycle"
+description: "Run software work through spec, plan, build, test, review and ship stages with a gate at each stage."
+category: "Work and knowledge"
+include_in_prompt: false

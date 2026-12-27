@@ -1,0 +1,5 @@
+name: teach-me-workspace
+title: "Teach me in the workspace"
+description: "Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress."
+category: "Learning and customization"
+include_in_prompt: false

@@ -1,5 +1,0 @@
-name: interactive_architecture_diagrams
-title: "Interactive architecture diagrams"
-description: "Turn a description, plan or codebase into an explorable HTML diagram the user can inspect and share."
-category: "Creation"
-include_in_prompt: false
