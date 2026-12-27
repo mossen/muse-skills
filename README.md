@@ -161,6 +161,31 @@ Installs and stars measure attention, not quality, so lookalikes, bundle-inflate
 
 Copy any folder from [`skills/`](skills/) into `~/workspace/custom-skills/` in Muse. Keep `SKILL.md` and `skill.yaml` together and keep the folder name unchanged.
 
+## Tests & benchmarks
+
+The collection is checked by an automated test suite and measured by offline
+benchmarks — standard library only, no network, no LLM calls:
+
+```bash
+python3 -m unittest discover -s tests -v   # format, frontmatter, README, catalogue, safety
+python3 scripts/validate_skills.py         # the validator CI runs
+python3 benchmarks/run_benchmarks.py       # sizes, trigger proxy, timings
+```
+
+Tests cover skill-folder shape (exactly `SKILL.md` + `skill.yaml`, no
+symlinks or executables), kebab-case naming across folder, `skill.yaml` and
+frontmatter, README coverage and links, that the
+[searchable catalogue](https://mossen.github.io/muse-skills/) in `docs/`
+stays in sync with `skills/` (per-skill pages, sitemap, `llms.txt`, and a
+byte-for-byte rebuild via `scripts/build_site.py`), and a safety scan for
+dangerous instructions or embedded secrets. Benchmarks report per-skill size
+and estimated token cost, a deterministic keyword-overlap proxy for trigger
+discoverability against the "try saying" prompts above (plus negative
+prompts no skill should claim), and validation/index/install timings. The
+trigger numbers are a lexical proxy, not a measure of LLM routing. See
+[benchmarks/README.md](benchmarks/README.md) for methodology and the
+committed [baseline results](benchmarks/results/RESULTS.md).
+
 ## Contributing
 
 Skill requests, trigger fixes and new native skills are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. The goal is a trusted collection, not the biggest catalogue.

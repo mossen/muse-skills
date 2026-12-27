@@ -1,0 +1,215 @@
+{
+  "description": "Deterministic lexical trigger benchmark cases. Positive prompts are the README 'try saying' examples; negative prompts are everyday requests no skill in this collection should claim. This measures keyword overlap with trigger descriptions only - it is not an LLM evaluation.",
+  "positive": [
+    {
+      "prompt": "Research this across Reddit, X, YouTube and GitHub",
+      "expected": "agent-reach-research"
+    },
+    {
+      "prompt": "Brainstorm this with me before building",
+      "expected": "brainstorming-design-first"
+    },
+    {
+      "prompt": "Score this job against my CV",
+      "expected": "career-ops-job-search"
+    },
+    {
+      "prompt": "Caveman mode, be brief",
+      "expected": "caveman-terse-mode"
+    },
+    {
+      "prompt": "Review this diff against the spec and standards",
+      "expected": "code-review-two-axis"
+    },
+    {
+      "prompt": "Map this codebase so I can ask questions about it",
+      "expected": "codebase-knowledge-graph"
+    },
+    {
+      "prompt": "Learn from this session and save the lesson",
+      "expected": "continuous-learning-instincts"
+    },
+    {
+      "prompt": "Write a handoff so another agent can continue",
+      "expected": "conversation-handoff"
+    },
+    {
+      "prompt": "Design a clean interface for this module",
+      "expected": "deep-module-design"
+    },
+    {
+      "prompt": "Critique and polish this design",
+      "expected": "design-critique-polish"
+    },
+    {
+      "prompt": "Give this page real art direction",
+      "expected": "design-taste-art-direction"
+    },
+    {
+      "prompt": "Diagnose this bug properly before fixing",
+      "expected": "diagnosing-bugs"
+    },
+    {
+      "prompt": "Build a glossary and domain model for this project",
+      "expected": "domain-modeling"
+    },
+    {
+      "prompt": "Find a skill for X and check it is safe",
+      "expected": "find-and-vet-skills"
+    },
+    {
+      "prompt": "Redesign this landing page so it does not look generic",
+      "expected": "frontend-design"
+    },
+    {
+      "prompt": "Grill me on this business plan",
+      "expected": "grill-me-plan-stress-test"
+    },
+    {
+      "prompt": "Grill this design against our project docs",
+      "expected": "grill-with-docs"
+    },
+    {
+      "prompt": "Humanize this text, keep my voice",
+      "expected": "humanizer-writing"
+    },
+    {
+      "prompt": "Make a 15 second promo video from this script",
+      "expected": "hyperframes-html-video"
+    },
+    {
+      "prompt": "Scan this codebase for architecture improvements",
+      "expected": "improve-codebase-architecture"
+    },
+    {
+      "prompt": "Turn this system into an interactive diagram",
+      "expected": "interactive-architecture-diagrams"
+    },
+    {
+      "prompt": "Prototype this flow so I can click it",
+      "expected": "interactive-prototype"
+    },
+    {
+      "prompt": "Triage these bug reports into ready briefs",
+      "expected": "issue-triage"
+    },
+    {
+      "prompt": "Use Karpathy principles for this code change",
+      "expected": "karpathy-coding-principles"
+    },
+    {
+      "prompt": "What are people saying about this in the last 30 days",
+      "expected": "last30days-research"
+    },
+    {
+      "prompt": "Design my app idea as tappable screens",
+      "expected": "mobile-app-design"
+    },
+    {
+      "prompt": "Ponytail mode, smallest working solution",
+      "expected": "ponytail-minimal-code"
+    },
+    {
+      "prompt": "Make this React page faster and prove it",
+      "expected": "react-performance"
+    },
+    {
+      "prompt": "Find Reddit threads asking for this and draft replies",
+      "expected": "reddit-community-outreach"
+    },
+    {
+      "prompt": "Make a templated video with captions in Remotion",
+      "expected": "remotion-video"
+    },
+    {
+      "prompt": "Run a security audit on this project",
+      "expected": "security-audit-multi-agent"
+    },
+    {
+      "prompt": "Review, QA in the browser, then prepare to ship",
+      "expected": "ship-review-browser-qa"
+    },
+    {
+      "prompt": "Create a skill for this workflow and test it",
+      "expected": "skill-creator-evals"
+    },
+    {
+      "prompt": "Take this feature from spec to ship",
+      "expected": "spec-to-ship-lifecycle"
+    },
+    {
+      "prompt": "Teach me this step by step with practice",
+      "expected": "teach-me-workspace"
+    },
+    {
+      "prompt": "Build this feature test first",
+      "expected": "test-driven-development"
+    },
+    {
+      "prompt": "Turn this conversation into a PRD",
+      "expected": "to-prd-spec"
+    },
+    {
+      "prompt": "Create a design system for my app",
+      "expected": "ui-ux-design-system"
+    },
+    {
+      "prompt": "Help me understand this codebase",
+      "expected": "understand-unfamiliar-codebase"
+    },
+    {
+      "prompt": "Audit this interface for usability and accessibility",
+      "expected": "web-interface-audit"
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "What is the weather in Sydney tomorrow?",
+      "expected": null
+    },
+    {
+      "prompt": "Give me a recipe for banana bread",
+      "expected": null
+    },
+    {
+      "prompt": "Translate this sentence into French",
+      "expected": null
+    },
+    {
+      "prompt": "Book me a flight to Melbourne next Friday",
+      "expected": null
+    },
+    {
+      "prompt": "What time does the train to the airport leave?",
+      "expected": null
+    },
+    {
+      "prompt": "Remind me to call the dentist at 3pm",
+      "expected": null
+    },
+    {
+      "prompt": "How many calories are in an avocado?",
+      "expected": null
+    },
+    {
+      "prompt": "Play some jazz music in the living room",
+      "expected": null
+    },
+    {
+      "prompt": "What is the capital of Norway?",
+      "expected": null
+    },
+    {
+      "prompt": "Set a timer for ten minutes",
+      "expected": null
+    },
+    {
+      "prompt": "Who won the football last night?",
+      "expected": null
+    },
+    {
+      "prompt": "Convert 50 US dollars to Australian dollars",
+      "expected": null
+    }
+  ]
+}
