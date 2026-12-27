@@ -4,12 +4,12 @@
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
     "skill_count": 40,
-    "total_bytes": 72075,
-    "total_estimated_tokens": 18020,
+    "total_bytes": 81275,
+    "total_estimated_tokens": 20316,
     "per_skill_bytes": {
-      "min": 1492,
-      "median": 1726.5,
-      "max": 2480
+      "min": 1722,
+      "median": 1956.5,
+      "max": 2710
     },
     "description_chars": {
       "min": 100,
@@ -19,322 +19,322 @@
     "per_skill": [
       {
         "skill": "agent-reach-research",
-        "skill_md_bytes": 1443,
+        "skill_md_bytes": 1673,
         "skill_yaml_bytes": 252,
-        "total_bytes": 1695,
-        "estimated_tokens": 424,
+        "total_bytes": 1925,
+        "estimated_tokens": 481,
         "description_chars": 123
       },
       {
         "skill": "brainstorming-design-first",
-        "skill_md_bytes": 1399,
+        "skill_md_bytes": 1629,
         "skill_yaml_bytes": 248,
-        "total_bytes": 1647,
-        "estimated_tokens": 412,
+        "total_bytes": 1877,
+        "estimated_tokens": 469,
         "description_chars": 107
       },
       {
         "skill": "career-ops-job-search",
-        "skill_md_bytes": 1473,
+        "skill_md_bytes": 1703,
         "skill_yaml_bytes": 258,
-        "total_bytes": 1731,
-        "estimated_tokens": 433,
+        "total_bytes": 1961,
+        "estimated_tokens": 490,
         "description_chars": 127
       },
       {
         "skill": "caveman-terse-mode",
-        "skill_md_bytes": 1264,
+        "skill_md_bytes": 1494,
         "skill_yaml_bytes": 228,
-        "total_bytes": 1492,
-        "estimated_tokens": 373,
+        "total_bytes": 1722,
+        "estimated_tokens": 430,
         "description_chars": 108
       },
       {
         "skill": "code-review-two-axis",
-        "skill_md_bytes": 1541,
+        "skill_md_bytes": 1771,
         "skill_yaml_bytes": 242,
-        "total_bytes": 1783,
-        "estimated_tokens": 446,
+        "total_bytes": 2013,
+        "estimated_tokens": 503,
         "description_chars": 113
       },
       {
         "skill": "codebase-knowledge-graph",
-        "skill_md_bytes": 1429,
+        "skill_md_bytes": 1659,
         "skill_yaml_bytes": 238,
-        "total_bytes": 1667,
-        "estimated_tokens": 417,
+        "total_bytes": 1897,
+        "estimated_tokens": 474,
         "description_chars": 101
       },
       {
         "skill": "continuous-learning-instincts",
-        "skill_md_bytes": 1470,
+        "skill_md_bytes": 1700,
         "skill_yaml_bytes": 273,
-        "total_bytes": 1743,
-        "estimated_tokens": 436,
+        "total_bytes": 1973,
+        "estimated_tokens": 493,
         "description_chars": 118
       },
       {
         "skill": "conversation-handoff",
-        "skill_md_bytes": 1616,
+        "skill_md_bytes": 1846,
         "skill_yaml_bytes": 259,
-        "total_bytes": 1875,
-        "estimated_tokens": 469,
+        "total_bytes": 2105,
+        "estimated_tokens": 526,
         "description_chars": 130
       },
       {
         "skill": "deep-module-design",
-        "skill_md_bytes": 1469,
+        "skill_md_bytes": 1699,
         "skill_yaml_bytes": 234,
-        "total_bytes": 1703,
-        "estimated_tokens": 426,
+        "total_bytes": 1933,
+        "estimated_tokens": 483,
         "description_chars": 109
       },
       {
         "skill": "design-critique-polish",
-        "skill_md_bytes": 1386,
+        "skill_md_bytes": 1616,
         "skill_yaml_bytes": 245,
-        "total_bytes": 1631,
-        "estimated_tokens": 408,
+        "total_bytes": 1861,
+        "estimated_tokens": 465,
         "description_chars": 118
       },
       {
         "skill": "design-taste-art-direction",
-        "skill_md_bytes": 1401,
+        "skill_md_bytes": 1631,
         "skill_yaml_bytes": 239,
-        "total_bytes": 1640,
-        "estimated_tokens": 410,
+        "total_bytes": 1870,
+        "estimated_tokens": 468,
         "description_chars": 108
       },
       {
         "skill": "diagnosing-bugs",
-        "skill_md_bytes": 1603,
+        "skill_md_bytes": 1833,
         "skill_yaml_bytes": 220,
-        "total_bytes": 1823,
-        "estimated_tokens": 456,
+        "total_bytes": 2053,
+        "estimated_tokens": 513,
         "description_chars": 101
       },
       {
         "skill": "domain-modeling",
-        "skill_md_bytes": 1456,
+        "skill_md_bytes": 1686,
         "skill_yaml_bytes": 243,
-        "total_bytes": 1699,
-        "estimated_tokens": 425,
+        "total_bytes": 1929,
+        "estimated_tokens": 482,
         "description_chars": 124
       },
       {
         "skill": "find-and-vet-skills",
-        "skill_md_bytes": 2205,
+        "skill_md_bytes": 2435,
         "skill_yaml_bytes": 275,
-        "total_bytes": 2480,
-        "estimated_tokens": 620,
+        "total_bytes": 2710,
+        "estimated_tokens": 678,
         "description_chars": 140
       },
       {
         "skill": "frontend-design",
-        "skill_md_bytes": 1836,
+        "skill_md_bytes": 2066,
         "skill_yaml_bytes": 243,
-        "total_bytes": 2079,
-        "estimated_tokens": 520,
+        "total_bytes": 2309,
+        "estimated_tokens": 577,
         "description_chars": 134
       },
       {
         "skill": "grill-me-plan-stress-test",
-        "skill_md_bytes": 1789,
+        "skill_md_bytes": 2019,
         "skill_yaml_bytes": 292,
-        "total_bytes": 2081,
-        "estimated_tokens": 520,
+        "total_bytes": 2311,
+        "estimated_tokens": 578,
         "description_chars": 153
       },
       {
         "skill": "grill-with-docs",
-        "skill_md_bytes": 1654,
+        "skill_md_bytes": 1884,
         "skill_yaml_bytes": 244,
-        "total_bytes": 1898,
-        "estimated_tokens": 474,
+        "total_bytes": 2128,
+        "estimated_tokens": 532,
         "description_chars": 125
       },
       {
         "skill": "humanizer-writing",
-        "skill_md_bytes": 1368,
+        "skill_md_bytes": 1598,
         "skill_yaml_bytes": 222,
-        "total_bytes": 1590,
-        "estimated_tokens": 398,
+        "total_bytes": 1820,
+        "estimated_tokens": 455,
         "description_chars": 110
       },
       {
         "skill": "hyperframes-html-video",
-        "skill_md_bytes": 2035,
+        "skill_md_bytes": 2265,
         "skill_yaml_bytes": 267,
-        "total_bytes": 2302,
-        "estimated_tokens": 576,
+        "total_bytes": 2532,
+        "estimated_tokens": 633,
         "description_chars": 141
       },
       {
         "skill": "improve-codebase-architecture",
-        "skill_md_bytes": 1864,
+        "skill_md_bytes": 2094,
         "skill_yaml_bytes": 289,
-        "total_bytes": 2153,
-        "estimated_tokens": 538,
+        "total_bytes": 2383,
+        "estimated_tokens": 596,
         "description_chars": 142
       },
       {
         "skill": "interactive-architecture-diagrams",
-        "skill_md_bytes": 1447,
+        "skill_md_bytes": 1677,
         "skill_yaml_bytes": 245,
-        "total_bytes": 1692,
-        "estimated_tokens": 423,
+        "total_bytes": 1922,
+        "estimated_tokens": 480,
         "description_chars": 100
       },
       {
         "skill": "interactive-prototype",
-        "skill_md_bytes": 1448,
+        "skill_md_bytes": 1678,
         "skill_yaml_bytes": 227,
-        "total_bytes": 1675,
-        "estimated_tokens": 419,
+        "total_bytes": 1905,
+        "estimated_tokens": 476,
         "description_chars": 106
       },
       {
         "skill": "issue-triage",
-        "skill_md_bytes": 1536,
+        "skill_md_bytes": 1766,
         "skill_yaml_bytes": 217,
-        "total_bytes": 1753,
-        "estimated_tokens": 438,
+        "total_bytes": 1983,
+        "estimated_tokens": 496,
         "description_chars": 104
       },
       {
         "skill": "karpathy-coding-principles",
-        "skill_md_bytes": 1444,
+        "skill_md_bytes": 1674,
         "skill_yaml_bytes": 278,
-        "total_bytes": 1722,
-        "estimated_tokens": 430,
+        "total_bytes": 1952,
+        "estimated_tokens": 488,
         "description_chars": 137
       },
       {
         "skill": "last30days-research",
-        "skill_md_bytes": 1356,
+        "skill_md_bytes": 1586,
         "skill_yaml_bytes": 236,
-        "total_bytes": 1592,
-        "estimated_tokens": 398,
+        "total_bytes": 1822,
+        "estimated_tokens": 456,
         "description_chars": 117
       },
       {
         "skill": "mobile-app-design",
-        "skill_md_bytes": 1872,
+        "skill_md_bytes": 2102,
         "skill_yaml_bytes": 234,
-        "total_bytes": 2106,
-        "estimated_tokens": 526,
+        "total_bytes": 2336,
+        "estimated_tokens": 584,
         "description_chars": 121
       },
       {
         "skill": "ponytail-minimal-code",
-        "skill_md_bytes": 1468,
+        "skill_md_bytes": 1698,
         "skill_yaml_bytes": 253,
-        "total_bytes": 1721,
-        "estimated_tokens": 430,
+        "total_bytes": 1951,
+        "estimated_tokens": 488,
         "description_chars": 122
       },
       {
         "skill": "react-performance",
-        "skill_md_bytes": 1568,
+        "skill_md_bytes": 1798,
         "skill_yaml_bytes": 240,
-        "total_bytes": 1808,
-        "estimated_tokens": 452,
+        "total_bytes": 2038,
+        "estimated_tokens": 510,
         "description_chars": 117
       },
       {
         "skill": "reddit-community-outreach",
-        "skill_md_bytes": 1763,
+        "skill_md_bytes": 1993,
         "skill_yaml_bytes": 278,
-        "total_bytes": 2041,
-        "estimated_tokens": 510,
+        "total_bytes": 2271,
+        "estimated_tokens": 568,
         "description_chars": 149
       },
       {
         "skill": "remotion-video",
-        "skill_md_bytes": 1738,
+        "skill_md_bytes": 1968,
         "skill_yaml_bytes": 242,
-        "total_bytes": 1980,
-        "estimated_tokens": 495,
+        "total_bytes": 2210,
+        "estimated_tokens": 552,
         "description_chars": 138
       },
       {
         "skill": "security-audit-multi-agent",
-        "skill_md_bytes": 1507,
+        "skill_md_bytes": 1737,
         "skill_yaml_bytes": 254,
-        "total_bytes": 1761,
-        "estimated_tokens": 440,
+        "total_bytes": 1991,
+        "estimated_tokens": 498,
         "description_chars": 113
       },
       {
         "skill": "ship-review-browser-qa",
-        "skill_md_bytes": 1437,
+        "skill_md_bytes": 1667,
         "skill_yaml_bytes": 247,
-        "total_bytes": 1684,
-        "estimated_tokens": 421,
+        "total_bytes": 1914,
+        "estimated_tokens": 478,
         "description_chars": 110
       },
       {
         "skill": "skill-creator-evals",
-        "skill_md_bytes": 1519,
+        "skill_md_bytes": 1749,
         "skill_yaml_bytes": 244,
-        "total_bytes": 1763,
-        "estimated_tokens": 441,
+        "total_bytes": 1993,
+        "estimated_tokens": 498,
         "description_chars": 104
       },
       {
         "skill": "spec-to-ship-lifecycle",
-        "skill_md_bytes": 1326,
+        "skill_md_bytes": 1556,
         "skill_yaml_bytes": 233,
-        "total_bytes": 1559,
-        "estimated_tokens": 390,
+        "total_bytes": 1789,
+        "estimated_tokens": 447,
         "description_chars": 100
       },
       {
         "skill": "teach-me-workspace",
-        "skill_md_bytes": 1538,
+        "skill_md_bytes": 1768,
         "skill_yaml_bytes": 241,
-        "total_bytes": 1779,
-        "estimated_tokens": 445,
+        "total_bytes": 2009,
+        "estimated_tokens": 502,
         "description_chars": 101
       },
       {
         "skill": "test-driven-development",
-        "skill_md_bytes": 1686,
+        "skill_md_bytes": 1916,
         "skill_yaml_bytes": 270,
-        "total_bytes": 1956,
-        "estimated_tokens": 489,
+        "total_bytes": 2186,
+        "estimated_tokens": 546,
         "description_chars": 135
       },
       {
         "skill": "to-prd-spec",
-        "skill_md_bytes": 1481,
+        "skill_md_bytes": 1711,
         "skill_yaml_bytes": 224,
-        "total_bytes": 1705,
-        "estimated_tokens": 426,
+        "total_bytes": 1935,
+        "estimated_tokens": 484,
         "description_chars": 113
       },
       {
         "skill": "ui-ux-design-system",
-        "skill_md_bytes": 1473,
+        "skill_md_bytes": 1703,
         "skill_yaml_bytes": 241,
-        "total_bytes": 1714,
-        "estimated_tokens": 428,
+        "total_bytes": 1944,
+        "estimated_tokens": 486,
         "description_chars": 124
       },
       {
         "skill": "understand-unfamiliar-codebase",
-        "skill_md_bytes": 1403,
+        "skill_md_bytes": 1633,
         "skill_yaml_bytes": 260,
-        "total_bytes": 1663,
-        "estimated_tokens": 416,
+        "total_bytes": 1893,
+        "estimated_tokens": 473,
         "description_chars": 111
       },
       {
         "skill": "web-interface-audit",
-        "skill_md_bytes": 1446,
+        "skill_md_bytes": 1676,
         "skill_yaml_bytes": 243,
-        "total_bytes": 1689,
-        "estimated_tokens": 422,
+        "total_bytes": 1919,
+        "estimated_tokens": 480,
         "description_chars": 126
       }
     ]
@@ -728,8 +728,8 @@
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 49.29,
-    "index_build_ms": 4.28,
-    "install_copy_ms": 11.54
+    "validation_ms": 48.64,
+    "index_build_ms": 4.0,
+    "install_copy_ms": 8.51
   }
 }
