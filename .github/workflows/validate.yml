@@ -18,3 +18,12 @@ jobs:
           python-version: "3.12"
       - name: Validate skill format and safety rules
         run: python3 scripts/validate_skills.py
+        
+      - name: Run test suite
+        run: python3 -m unittest discover -s tests -v
+      - name: Run benchmarks (smoke check, results not committed by CI)
+        run: python3 benchmarks/run_benchmarks.py --stdout > /dev/null
+
+
+
+
