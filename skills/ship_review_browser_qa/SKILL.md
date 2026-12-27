@@ -1,3 +1,9 @@
+---
+name: ship-review-browser-qa
+description: "Run a founder style review, real browser QA and ship checklist with evidence before a release or pull request."
+license: MIT
+---
+
 # Ship review and browser QA
 
 ## Review like an owner

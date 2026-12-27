@@ -1,3 +1,9 @@
+---
+name: grill-me-plan-stress-test
+description: "Interview the user relentlessly about a plan or design until every branch of the decision tree is resolved, when they ask to be grilled or stress tested."
+license: MIT
+---
+
 # Grill me plan stress test
 
 ## Map the decision tree

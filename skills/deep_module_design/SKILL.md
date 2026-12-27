@@ -1,3 +1,9 @@
+---
+name: deep-module-design
+description: "Design modules with small interfaces hiding significant complexity so code stays testable and easy to change."
+license: MIT
+---
+
 # Deep module design
 
 ## Design the interface first

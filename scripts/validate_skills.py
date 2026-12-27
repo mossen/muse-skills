@@ -56,6 +56,19 @@ for skill in skill_dirs:
     seen_descriptions[description_key] = skill.name
 
     skill_md = (skill / "SKILL.md").read_text(encoding="utf-8")
+    frontmatter = re.match(r"^---\n(.*?)\n---\n", skill_md, re.S)
+    if not frontmatter:
+        errors.append(f"{skill.name}: SKILL.md must start with YAML frontmatter for npx skills discovery")
+    else:
+        fm = dict(re.findall(r"^([a-z_]+):\s*(.*)$", frontmatter.group(1), re.M))
+        if fm.get("name") != skill.name.replace("_", "-"):
+            errors.append(f"{skill.name}: SKILL.md frontmatter name must be the kebab-case folder name")
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", fm.get("name", "")):
+            errors.append(f"{skill.name}: frontmatter name must be kebab-case")
+        if not fm.get("description", "").strip('\"'):
+            errors.append(f"{skill.name}: SKILL.md frontmatter missing description")
+        if len(fm.get("description", "")) > 1024:
+            errors.append(f"{skill.name}: SKILL.md frontmatter description over 1024 chars")
     if len(skill_md.strip()) < 300:
         errors.append(f"{skill.name}: SKILL.md is too short")
     if f"`{skill.name}`" not in readme:

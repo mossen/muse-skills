@@ -1,3 +1,9 @@
+---
+name: continuous-learning-instincts
+description: "Capture lessons from finished work as small confidence scored instincts and evolve repeated ones into reusable skills."
+license: MIT
+---
+
 # Continuous learning instincts
 
 ## Capture the lesson

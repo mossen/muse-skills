@@ -1,3 +1,9 @@
+---
+name: caveman-terse-mode
+description: "Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost."
+license: MIT
+---
+
 # Caveman terse mode
 
 ## Answer first

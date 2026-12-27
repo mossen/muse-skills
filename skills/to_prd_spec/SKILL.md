@@ -1,3 +1,9 @@
+---
+name: to-prd-spec
+description: "Turn the current conversation and project context into a clear product requirements document ready to build from."
+license: MIT
+---
+
 # To PRD spec
 
 ## Synthesise, do not re-interview

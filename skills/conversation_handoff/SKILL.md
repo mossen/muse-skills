@@ -1,3 +1,9 @@
+---
+name: conversation-handoff
+description: "Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking."
+license: MIT
+---
+
 # Conversation handoff
 
 ## Capture state, not transcript

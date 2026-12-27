@@ -1,3 +1,9 @@
+---
+name: find-and-vet-skills
+description: "Find, compare, safety-check and adapt agent skills from GitHub or skills.sh when the user wants a new capability Muse does not already have."
+license: MIT
+---
+
 # Find and vet skills
 
 ## Check Muse first

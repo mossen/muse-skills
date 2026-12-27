@@ -1,3 +1,9 @@
+---
+name: issue-triage
+description: "Move issues, bug reports and requests through clear triage states and turn them into agent ready briefs."
+license: MIT
+---
+
 # Issue triage
 
 ## Sort into states

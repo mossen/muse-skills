@@ -1,3 +1,9 @@
+---
+name: improve-codebase-architecture
+description: "Scan a codebase for deepening opportunities and present them as a visual report before refactoring, when the user wants architecture improved."
+license: MIT
+---
+
 # Improve codebase architecture
 
 ## Read before judging

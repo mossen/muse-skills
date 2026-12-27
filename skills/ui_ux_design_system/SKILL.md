@@ -1,3 +1,9 @@
+---
+name: ui-ux-design-system
+description: "Generate a coherent design system of style, colour palette, typography and components for a product before building screens."
+license: MIT
+---
+
 # UI UX design system
 
 ## Choose the system inputs

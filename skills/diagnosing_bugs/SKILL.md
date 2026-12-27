@@ -1,3 +1,9 @@
+---
+name: diagnosing-bugs
+description: "Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops."
+license: MIT
+---
+
 # Diagnosing bugs
 
 ## Reproduce first

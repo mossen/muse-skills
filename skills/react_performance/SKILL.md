@@ -1,3 +1,9 @@
+---
+name: react-performance
+description: "Apply prioritised React and Next.js performance rules covering waterfalls, bundle size, re-renders and data fetching."
+license: MIT
+---
+
 # React performance
 
 ## Measure before optimising

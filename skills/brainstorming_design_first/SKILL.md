@@ -1,3 +1,9 @@
+---
+name: brainstorming-design-first
+description: "Explore intent, alternatives and tradeoffs and agree a design before building anything creative or complex."
+license: MIT
+---
+
 # Brainstorming design first
 
 ## Understand before proposing

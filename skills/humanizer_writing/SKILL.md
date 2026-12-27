@@ -1,3 +1,9 @@
+---
+name: humanizer-writing
+description: "Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact."
+license: MIT
+---
+
 # Humanizer writing
 
 ## Find the tells

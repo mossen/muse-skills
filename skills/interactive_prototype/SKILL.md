@@ -1,3 +1,9 @@
+---
+name: interactive-prototype
+description: "Build a throwaway interactive prototype to validate a UI design or state logic before full implementation."
+license: MIT
+---
+
 # Interactive prototype
 
 ## Name the question

@@ -1,3 +1,9 @@
+---
+name: codebase-knowledge-graph
+description: "Turn a codebase with its docs and schemas into a queryable map of modules, dependencies and concepts."
+license: MIT
+---
+
 # Codebase knowledge graph
 
 ## Inventory the sources

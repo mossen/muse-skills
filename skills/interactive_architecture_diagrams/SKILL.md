@@ -1,3 +1,9 @@
+---
+name: interactive-architecture-diagrams
+description: "Turn a description, plan or codebase into an explorable HTML diagram the user can inspect and share."
+license: MIT
+---
+
 # Interactive architecture diagrams
 
 ## Choose the diagram type

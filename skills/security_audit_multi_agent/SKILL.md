@@ -1,3 +1,9 @@
+---
+name: security-audit-multi-agent
+description: "Audit code and configuration for security flaws in phases with independently checked findings ranked by severity."
+license: MIT
+---
+
 # Security audit multi agent
 
 ## Scope the audit

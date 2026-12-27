@@ -1,3 +1,9 @@
+---
+name: hyperframes-html-video
+description: "Turn an HTML composition with timed scenes into a rendered MP4 video when the user wants a promo, explainer or motion graphic made from code."
+license: MIT
+---
+
 # HyperFrames style HTML video
 
 ## Plan the composition

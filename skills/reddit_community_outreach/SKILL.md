@@ -1,3 +1,9 @@
+---
+name: reddit-community-outreach
+description: "Find Reddit threads where people genuinely ask for what the user offers and draft helpful disclosed replies, with approval before anything is posted."
+license: MIT
+---
+
 # Reddit community outreach
 
 ## Find real demand

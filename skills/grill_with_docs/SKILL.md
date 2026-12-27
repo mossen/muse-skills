@@ -1,3 +1,9 @@
+---
+name: grill-with-docs
+description: "Stress test a plan against the project glossary and decision records while updating those documents as decisions crystallise."
+license: MIT
+---
+
 # Grill with docs
 
 ## Load the project language

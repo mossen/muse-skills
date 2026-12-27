@@ -1,3 +1,9 @@
+---
+name: web-interface-audit
+description: "Audit a web interface against spacing, typography, interaction and accessibility guidelines and fix the highest impact issues."
+license: MIT
+---
+
 # Web interface audit
 
 ## Inspect the real interface

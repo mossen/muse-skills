@@ -1,3 +1,9 @@
+---
+name: last30days-research
+description: "Research what people said about a topic in the last 30 days across social and community platforms with dated sources."
+license: MIT
+---
+
 # Last 30 days research
 
 ## Set the window and sources

@@ -1,3 +1,9 @@
+---
+name: skill-creator-evals
+description: "Create or improve a Muse skill and test whether it triggers and performs better than working without it."
+license: MIT
+---
+
 # Skill creator with evals
 
 ## Define the job

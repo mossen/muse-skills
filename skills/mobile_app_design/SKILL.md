@@ -1,3 +1,9 @@
+---
+name: mobile-app-design
+description: "Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built."
+license: MIT
+---
+
 # Mobile app design
 
 ## Frame the product

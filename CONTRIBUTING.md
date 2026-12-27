@@ -32,7 +32,7 @@ category: "Category"
 include_in_prompt: false
 ```
 
-The folder name and `name` must match. Do not add scripts, binaries, symlinks or supporting files to a skill folder.
+The folder name and the `skill.yaml` `name` must match. `SKILL.md` must also start with YAML frontmatter containing `name` (the kebab-case form of the folder name — hyphens, not underscores — following the Agent Skills standard so `npx skills add mossen/muse-skills` can discover it), `description` and `license: MIT`. Do not add scripts, binaries, symlinks or supporting files to a skill folder.
 
 ## Before opening a pull request
 

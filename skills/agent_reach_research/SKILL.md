@@ -1,3 +1,9 @@
+---
+name: agent-reach-research
+description: "Search and read across web, social, video, code and feed sources by routing each platform to the best available Muse route."
+license: MIT
+---
+
 # Agent reach research
 
 ## Route by platform

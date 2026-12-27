@@ -10,11 +10,15 @@
 
 **The most popular Claude and AI-agent skills, rebuilt specifically for [Muse](https://muse.ai/), Meta’s personal AI agent.**
 
-Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
+Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
 ![Install Muse Skills](assets/demo.svg)
 
 ## Install the collection
+
+Two ways to install — pick the one for your agent. Both install the same skills.
+
+### Muse: copy-paste prompt (recommended)
 
 Paste this into a Muse chat:
 
@@ -22,6 +26,26 @@ Paste this into a Muse chat:
 Install the Muse skills from this GitHub repository: https://github.com/mossen/muse-skills
 
 Read each SKILL.md and skill.yaml first, check them for anything unsafe, then copy each folder from skills/ into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find the installed skills with skill search and tell me what was installed.
+```
+
+### Claude Code, Cursor, Codex and other agents: npx
+
+Install with the [skills CLI](https://skills.sh):
+
+```bash
+npx skills add mossen/muse-skills
+```
+
+Or install a single skill by its kebab-case name:
+
+```bash
+npx skills add mossen/muse-skills --skill frontend-design
+```
+
+List what is available without installing:
+
+```bash
+npx skills add mossen/muse-skills --list
 ```
 
 That’s it. Then ask naturally—for example:
@@ -45,7 +69,7 @@ That’s it. Then ask naturally—for example:
 
 Generic `SKILL.md` catalogues often ask you to paste instructions into chat and hope the assistant remembers them. These skills use Muse’s custom-skill format:
 
-- `SKILL.md` contains the workflow.
+- `SKILL.md` contains the workflow, with standard Agent Skills frontmatter (`name`, `description`, `license`) so `npx skills add mossen/muse-skills` works in other agents too.
 - `skill.yaml` contains the name, trigger description and loading behaviour.
 - `include_in_prompt: false` keeps the skill out of every prompt until it is relevant.
 - Muse finds it through skill search when your request matches.

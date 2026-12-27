@@ -1,3 +1,9 @@
+---
+name: design-taste-art-direction
+description: "Give a page real art direction with references and a browser check so it stops looking average or generated."
+license: MIT
+---
+
 # Design taste art direction
 
 ## Set the art direction

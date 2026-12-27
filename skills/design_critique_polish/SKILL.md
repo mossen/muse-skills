@@ -1,3 +1,9 @@
+---
+name: design-critique-polish
+description: "Critique, audit and polish an interface with a shared design vocabulary and detectors for generic AI looking patterns."
+license: MIT
+---
+
 # Design critique and polish
 
 ## Critique with vocabulary

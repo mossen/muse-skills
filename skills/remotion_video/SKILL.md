@@ -1,3 +1,9 @@
+---
+name: remotion-video
+description: "Build programmatic videos with Remotion React compositions, captions and CLI rendering when the user wants data driven or templated video."
+license: MIT
+---
+
 # Remotion video
 
 ## Check the setup first

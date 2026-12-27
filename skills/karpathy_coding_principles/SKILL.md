@@ -1,3 +1,9 @@
+---
+name: karpathy-coding-principles
+description: "Apply four coding principles that prevent common agent mistakes, covering assumptions, simplicity, surgical changes and verifiable goals."
+license: MIT
+---
+
 # Karpathy coding principles
 
 ## Think before coding

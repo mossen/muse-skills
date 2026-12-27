@@ -1,3 +1,9 @@
+---
+name: career-ops-job-search
+description: "Score job postings against a real CV, tailor application documents and track applications without ever submitting for the user."
+license: MIT
+---
+
 # Career ops job search
 
 ## Set up the profile

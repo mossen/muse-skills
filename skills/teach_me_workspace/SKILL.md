@@ -1,3 +1,9 @@
+---
+name: teach-me-workspace
+description: "Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress."
+license: MIT
+---
+
 # Teach me in the workspace
 
 ## Start from the goal

@@ -1,3 +1,9 @@
+---
+name: spec-to-ship-lifecycle
+description: "Run software work through spec, plan, build, test, review and ship stages with a gate at each stage."
+license: MIT
+---
+
 # Spec to ship lifecycle
 
 ## Spec and plan

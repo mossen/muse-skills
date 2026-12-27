@@ -1,3 +1,9 @@
+---
+name: frontend-design
+description: "Design distinctive production grade interfaces that do not look templated, when building or reshaping a web UI, space or landing page."
+license: MIT
+---
+
 # Frontend design
 
 ## Commit to a direction

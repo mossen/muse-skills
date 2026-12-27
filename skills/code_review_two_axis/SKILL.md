@@ -1,3 +1,9 @@
+---
+name: code-review-two-axis
+description: "Review a diff on two axes in parallel, standards compliance and spec adherence, with findings ranked by severity."
+license: MIT
+---
+
 # Code review two axis
 
 ## Read the change in context

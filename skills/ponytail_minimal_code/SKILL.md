@@ -1,3 +1,9 @@
+---
+name: ponytail-minimal-code
+description: "Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions."
+license: MIT
+---
+
 # Ponytail minimal code
 
 ## Climb the ladder of less

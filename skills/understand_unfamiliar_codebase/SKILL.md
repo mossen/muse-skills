@@ -1,3 +1,9 @@
+---
+name: understand-unfamiliar-codebase
+description: "Build a guided map of an unfamiliar codebase so a new developer can explore, search and ask questions about it."
+license: MIT
+---
+
 # Understand unfamiliar codebase
 
 ## Orient first

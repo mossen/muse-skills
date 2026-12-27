@@ -1,3 +1,9 @@
+---
+name: domain-modeling
+description: "Build and refine a project domain model, glossary and decision records so names in code and conversation match the business."
+license: MIT
+---
+
 # Domain modeling
 
 ## Extract the language
