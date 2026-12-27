@@ -1,0 +1,49 @@
+# Muse Skills
+
+> Native Muse skills rebuilt from the most popular Claude and AI-agent skills. Install in Muse with the copy-paste prompt in the README, or in other agents with `npx skills add mossen/muse-skills`.
+
+Repository: https://github.com/mossen/muse-skills
+Catalogue: https://mossen.github.io/muse-skills/
+
+## Skills
+
+- [Agent reach research](https://mossen.github.io/muse-skills/skills/agent-reach-research/): Search and read across web, social, video, code and feed sources by routing each platform to the best available Muse route.
+- [Brainstorming design first](https://mossen.github.io/muse-skills/skills/brainstorming-design-first/): Explore intent, alternatives and tradeoffs and agree a design before building anything creative or complex.
+- [Career ops job search](https://mossen.github.io/muse-skills/skills/career-ops-job-search/): Score job postings against a real CV, tailor application documents and track applications without ever submitting for the user.
+- [Caveman terse mode](https://mossen.github.io/muse-skills/skills/caveman-terse-mode/): Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost.
+- [Code review two axis](https://mossen.github.io/muse-skills/skills/code-review-two-axis/): Review a diff on two axes in parallel, standards compliance and spec adherence, with findings ranked by severity.
+- [Codebase knowledge graph](https://mossen.github.io/muse-skills/skills/codebase-knowledge-graph/): Turn a codebase with its docs and schemas into a queryable map of modules, dependencies and concepts.
+- [Continuous learning instincts](https://mossen.github.io/muse-skills/skills/continuous-learning-instincts/): Capture lessons from finished work as small confidence scored instincts and evolve repeated ones into reusable skills.
+- [Conversation handoff](https://mossen.github.io/muse-skills/skills/conversation-handoff/): Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking.
+- [Deep module design](https://mossen.github.io/muse-skills/skills/deep-module-design/): Design modules with small interfaces hiding significant complexity so code stays testable and easy to change.
+- [Design critique and polish](https://mossen.github.io/muse-skills/skills/design-critique-polish/): Critique, audit and polish an interface with a shared design vocabulary and detectors for generic AI looking patterns.
+- [Design taste art direction](https://mossen.github.io/muse-skills/skills/design-taste-art-direction/): Give a page real art direction with references and a browser check so it stops looking average or generated.
+- [Diagnosing bugs](https://mossen.github.io/muse-skills/skills/diagnosing-bugs/): Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops.
+- [Domain modeling](https://mossen.github.io/muse-skills/skills/domain-modeling/): Build and refine a project domain model, glossary and decision records so names in code and conversation match the business.
+- [Find and vet skills](https://mossen.github.io/muse-skills/skills/find-and-vet-skills/): Find, compare, safety-check and adapt agent skills from GitHub or skills.sh when the user wants a new capability Muse does not already have.
+- [Frontend design](https://mossen.github.io/muse-skills/skills/frontend-design/): Design distinctive production grade interfaces that do not look templated, when building or reshaping a web UI, space or landing page.
+- [Grill me plan stress test](https://mossen.github.io/muse-skills/skills/grill-me-plan-stress-test/): Interview the user relentlessly about a plan or design until every branch of the decision tree is resolved, when they ask to be grilled or stress tested.
+- [Grill with docs](https://mossen.github.io/muse-skills/skills/grill-with-docs/): Stress test a plan against the project glossary and decision records while updating those documents as decisions crystallise.
+- [Humanizer writing](https://mossen.github.io/muse-skills/skills/humanizer-writing/): Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact.
+- [HyperFrames style HTML video](https://mossen.github.io/muse-skills/skills/hyperframes-html-video/): Turn an HTML composition with timed scenes into a rendered MP4 video when the user wants a promo, explainer or motion graphic made from code.
+- [Improve codebase architecture](https://mossen.github.io/muse-skills/skills/improve-codebase-architecture/): Scan a codebase for deepening opportunities and present them as a visual report before refactoring, when the user wants architecture improved.
+- [Interactive architecture diagrams](https://mossen.github.io/muse-skills/skills/interactive-architecture-diagrams/): Turn a description, plan or codebase into an explorable HTML diagram the user can inspect and share.
+- [Interactive prototype](https://mossen.github.io/muse-skills/skills/interactive-prototype/): Build a throwaway interactive prototype to validate a UI design or state logic before full implementation.
+- [Issue triage](https://mossen.github.io/muse-skills/skills/issue-triage/): Move issues, bug reports and requests through clear triage states and turn them into agent ready briefs.
+- [Karpathy coding principles](https://mossen.github.io/muse-skills/skills/karpathy-coding-principles/): Apply four coding principles that prevent common agent mistakes, covering assumptions, simplicity, surgical changes and verifiable goals.
+- [Last 30 days research](https://mossen.github.io/muse-skills/skills/last30days-research/): Research what people said about a topic in the last 30 days across social and community platforms with dated sources.
+- [Mobile app design](https://mossen.github.io/muse-skills/skills/mobile-app-design/): Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built.
+- [Ponytail minimal code](https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/): Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions.
+- [React performance](https://mossen.github.io/muse-skills/skills/react-performance/): Apply prioritised React and Next.js performance rules covering waterfalls, bundle size, re-renders and data fetching.
+- [Reddit community outreach](https://mossen.github.io/muse-skills/skills/reddit-community-outreach/): Find Reddit threads where people genuinely ask for what the user offers and draft helpful disclosed replies, with approval before anything is posted.
+- [Remotion video](https://mossen.github.io/muse-skills/skills/remotion-video/): Build programmatic videos with Remotion React compositions, captions and CLI rendering when the user wants data driven or templated video.
+- [Security audit multi agent](https://mossen.github.io/muse-skills/skills/security-audit-multi-agent/): Audit code and configuration for security flaws in phases with independently checked findings ranked by severity.
+- [Ship review and browser QA](https://mossen.github.io/muse-skills/skills/ship-review-browser-qa/): Run a founder style review, real browser QA and ship checklist with evidence before a release or pull request.
+- [Skill creator with evals](https://mossen.github.io/muse-skills/skills/skill-creator-evals/): Create or improve a Muse skill and test whether it triggers and performs better than working without it.
+- [Spec to ship lifecycle](https://mossen.github.io/muse-skills/skills/spec-to-ship-lifecycle/): Run software work through spec, plan, build, test, review and ship stages with a gate at each stage.
+- [Teach me in the workspace](https://mossen.github.io/muse-skills/skills/teach-me-workspace/): Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress.
+- [Test driven development](https://mossen.github.io/muse-skills/skills/test-driven-development/): Build features and fix bugs test first with a red green refactor loop in vertical slices, when the user wants TDD or a regression test.
+- [To PRD spec](https://mossen.github.io/muse-skills/skills/to-prd-spec/): Turn the current conversation and project context into a clear product requirements document ready to build from.
+- [UI UX design system](https://mossen.github.io/muse-skills/skills/ui-ux-design-system/): Generate a coherent design system of style, colour palette, typography and components for a product before building screens.
+- [Understand unfamiliar codebase](https://mossen.github.io/muse-skills/skills/understand-unfamiliar-codebase/): Build a guided map of an unfamiliar codebase so a new developer can explore, search and ask questions about it.
+- [Web interface audit](https://mossen.github.io/muse-skills/skills/web-interface-audit/): Audit a web interface against spacing, typography, interaction and accessibility guidelines and fix the highest impact issues.

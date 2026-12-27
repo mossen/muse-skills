@@ -10,7 +10,7 @@ Top Claude and AI agent skills rebuilt as native Muse skills — SKILL.md skills
 
 ## Website
 
-Leave blank until the searchable catalogue is live, then use its GitHub Pages URL.
+https://mossen.github.io/muse-skills/
 
 ## Topics (20)
 

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mossen.github.io/muse-skills/sitemap.xml

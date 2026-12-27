@@ -1,0 +1,58 @@
+
+:root{--paper:#faf6ef;--ink:#1c1a17;--muted:#6b6459;--line:#e3dacb;--card:#fffdf8;
+--accent:#0f766e;--accent-ink:#ffffff;--accent2:#c2410c;--code:#f1eadd;--radius:14px}
+@media(prefers-color-scheme:dark){:root{--paper:#16140f;--ink:#f2ecdf;--muted:#a89e8c;
+--line:#33302a;--card:#1e1b15;--accent:#2dd4bf;--accent-ink:#06231f;--accent2:#fb923c;--code:#262219}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.02em;color:var(--ink);font-size:1.05rem}
+.brand span{color:var(--accent)}
+.nav nav{display:flex;gap:18px;font-size:.95rem}
+.hero{padding:56px 0 28px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.02em;
+font-size:clamp(2.1rem,5.5vw,3.6rem);line-height:1.08;margin:0 0 16px;max-width:16ch}
+.hero h1 em{color:var(--accent);font-style:italic}
+.lede{font-size:1.15rem;color:var(--muted);max-width:62ch;margin:0 0 26px}
+.install{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}
+@media(max-width:720px){.install{grid-template-columns:1fr}}
+.install .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.install h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88rem}
+pre{background:var(--code);border-radius:10px;padding:12px;overflow-x:auto;margin:0 0 12px;white-space:pre-wrap;word-break:break-word}
+button.copy{background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;
+padding:9px 18px;font-weight:700;cursor:pointer;font-size:.92rem}
+button.copy:hover{filter:brightness(1.08)}
+button.copy.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.tools{position:sticky;top:0;background:var(--paper);padding:16px 0 12px;z-index:5;border-bottom:1px solid var(--line)}
+.search{width:100%;padding:14px 18px;font-size:1.05rem;border:1.5px solid var(--line);
+border-radius:999px;background:var(--card);color:var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+padding:6px 14px;cursor:pointer;font-size:.9rem;font-weight:600}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.count{color:var(--muted);font-size:.92rem;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:20px 0 56px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+display:flex;flex-direction:column;gap:8px}
+.card:hover{border-color:var(--accent)}
+.card .group{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent2)}
+.card h3{margin:0;font-size:1.12rem;letter-spacing:-.01em}
+.card h3 a{color:var(--ink)}
+.card .name{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;color:var(--muted)}
+.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.card .try{font-style:italic;color:var(--ink);font-size:.92rem}
+.card .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.card .row button{padding:7px 14px;font-size:.85rem}
+.empty{display:none;text-align:center;color:var(--muted);padding:48px 0 72px;font-size:1.05rem}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:.92rem}
+.skill-hero{padding:44px 0 8px}
+.skill-hero h1{font-family:Georgia,serif;font-weight:600;font-size:clamp(1.9rem,4.5vw,2.8rem);
+letter-spacing:-.02em;margin:6px 0 10px}
+.meta{color:var(--muted);display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem}
+.back{font-weight:600}

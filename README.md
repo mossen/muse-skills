@@ -14,6 +14,8 @@ Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml
 
 ![Install Muse Skills](assets/demo.svg)
 
+**Browse the searchable catalogue:** https://mossen.github.io/muse-skills/ — search every skill, filter by category, and copy a single-skill install prompt or npx command.
+
 ## Install the collection
 
 Two ways to install — pick the one for your agent. Both install the same skills.
