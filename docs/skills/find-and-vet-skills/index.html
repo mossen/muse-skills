@@ -59,7 +59,7 @@ Read skills/find-and-vet-skills/SKILL.md and skills/find-and-vet-skills/skill.ya
 <h2>Port to Muse</h2>
 <ul><li>Rewrite the method in your own words for Muse tools such as <code>browser.browse</code>, <code>muse.exec</code>, <code>subagent.spawn</code> and the artifact tools.</li><li>Save it under <code>~/workspace/custom-skills/&lt;name&gt;/</code> with a matching <code>skill.yaml</code> and <code>include_in_prompt</code> set to false unless it should load every turn.</li><li>Validate the files, test discovery with <code>muse.skill_search</code> and run one harmless smoke test before calling it working.</li></ul>
 <h2>Available connectors</h2>
-<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
 <h2>Alternatives for better results</h2>
 <ul><li>Offer to build a small original skill from the job itself when every outside candidate is unsafe, stale or vendor locked.</li></ul>
 </article>
