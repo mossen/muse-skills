@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Muse Skills, please cite it as below."
+title: "Muse Skills"
+abstract: "Curated agent skills rebuilt as native, installable skills for Muse, Meta's personal AI agent, with standard Agent Skills frontmatter for other agents."
+type: software
+authors:
+  - given-names: "Mohsen"
+    alias: "mossen"
+    website: "https://github.com/mossen"
+repository-code: "https://github.com/mossen/muse-skills"
+url: "https://mossen.github.io/muse-skills/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-27"
+keywords:
+  - muse
+  - claude-skills
+  - agent-skills
+  - ai-agents
+  - skill-md

@@ -12,9 +12,13 @@
 
 Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
+> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 26 automated tests and offline benchmarks run in CI on every push · trigger matching 87.5% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
+
 ![Install Muse Skills](assets/demo.svg)
 
 **Browse the searchable catalogue:** https://mossen.github.io/muse-skills/ — search every skill, filter by category, and copy a single-skill install prompt or npx command.
+
+**Machine-readable index:** [`skills.json`](skills.json) lists every skill with its category, example prompt, upstream credit and install commands, for tools and catalogues that want to ingest the collection.
 
 ## Install the collection
 
@@ -57,6 +61,17 @@ That’s it. Then ask naturally—for example:
 - “What are people saying about this in the last 30 days?”
 - “Make a 15-second promo video from this script.”
 - “Humanize this text, keep my voice.”
+
+## Compatibility — honest labels
+
+| Agent / tool | Status | How to use |
+|---|---|---|
+| Meta Muse | **Native (primary)** | One copy-paste prompt installs every skill as a real Muse custom skill (`SKILL.md` + `skill.yaml` in `~/workspace/custom-skills/`), loaded on demand via skill search — no pasting instructions into chat and hoping they are remembered |
+| Claude Code, Cursor, Codex and other Agent Skills tools | **Format-compatible** | `npx skills add mossen/muse-skills` (standard kebab-case `SKILL.md` frontmatter) |
+| Other `SKILL.md` agents | **Manual copy** | Copy a folder from [`skills/`](skills/) where your tool expects skills |
+| Anything else | **Not yet tested** | Read first; adapt trigger wording and tool names |
+
+"Format-compatible" means the open Agent Skills format installs there — it is not a guarantee every workflow fits every agent. Skills that use Muse-only tools say so in their instructions.
 
 ## Start here
 
@@ -185,6 +200,12 @@ prompts no skill should claim), and validation/index/install timings. The
 trigger numbers are a lexical proxy, not a measure of LLM routing. See
 [benchmarks/README.md](benchmarks/README.md) for methodology and the
 committed [baseline results](benchmarks/results/RESULTS.md).
+
+## Contributors
+
+Built and maintained by [Mohsen (@mossen)](https://github.com/mossen), with Muse. Upstream projects that inspired each skill are credited in the tables above and in [`skills.json`](skills.json).
+
+Contributions are welcome and credited here and in the release notes. The fastest way in: request a skill, report a trigger that misfires, or open a pull request following the quality rules below.
 
 ## Contributing
 

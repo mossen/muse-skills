@@ -478,6 +478,34 @@ Claude Code, Cursor, Codex and other agents.</p>
         '<p class="lede"><a href="/muse-skills/">Browse the catalogue</a> instead.</p></section></main>',
         not_found=True),
         encoding="utf-8")
+    index = {
+        "name": "muse-skills",
+        "title": "Muse Skills",
+        "description": "Curated agent skills rebuilt as native, installable Muse skills.",
+        "repository": REPO,
+        "catalogue": BASE + "/",
+        "license": "MIT",
+        "install": {
+            "muse": "Paste the install prompt from the README into a Muse chat.",
+            "npx": "npx skills add mossen/muse-skills",
+        },
+        "skills": [
+            {
+                "name": s["name"],
+                "title": s["title"],
+                "description": s["description"],
+                "category": s["group"],
+                "example_prompt": s["try"],
+                "inspired_by": s["inspired"],
+                "page": f"{BASE}/skills/{s['name']}/",
+                "source": f"{REPO}/tree/main/skills/{s['name']}",
+                "install_npx": f"npx skills add mossen/muse-skills --skill {s['name']}",
+            }
+            for s in skills
+        ],
+    }
+    (ROOT / "skills.json").write_text(
+        json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Built catalogue site: {len(skills)} skills, {len(groups)} groups -> docs/")
 
 
