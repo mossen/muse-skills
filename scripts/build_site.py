@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 BASE = "https://mossen.github.io/muse-skills"
 REPO = "https://github.com/mossen/muse-skills"
+# Google Search Console ownership token; empty until the property is created.
+GOOGLE_SITE_VERIFICATION = "UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU"
 
 CSS = """
 :root{--paper:#faf6ef;--ink:#1c1a17;--muted:#6b6459;--line:#e3dacb;--card:#fffdf8;
@@ -161,6 +163,7 @@ def page(title, description, canonical, body, depth=0):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{esc(canonical)}">
 <meta name="twitter:card" content="summary">
+{('<meta name="google-site-verification" content="' + GOOGLE_SITE_VERIFICATION + '">') if GOOGLE_SITE_VERIFICATION else ''}
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
 <body>
