@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Conversation handoff (conversation-handoff) — Muse Skills</title>
+<title>Conversation handoff skill for Muse | Muse Skills</title>
 <meta name="description" content="Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/conversation-handoff/">
-<meta property="og:title" content="Conversation handoff (conversation-handoff) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/conversation-handoff/">
+<meta property="og:title" content="Conversation handoff skill for Muse | Muse Skills">
 <meta property="og:description" content="Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/conversation-handoff/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking.</p>
 <div class="meta"><span><code>conversation-handoff</code></span>
 <span>Try saying: “Write a handoff so another agent can continue”</span>
-<span>Inspired by mattpocock/skills handoff</span>
+<span>Inspired by <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> handoff</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/conversation-handoff/SKILL.md and skills/conversation-handoff/skill.
 <pre>npx skills add mossen/muse-skills --skill conversation-handoff</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill conversation-handoff">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Capture state, not transcript</h2>
+<ul><li>State the goal, what is done, what is in progress and what is blocked.</li><li>Record decisions with the reason behind each one and who made the call.</li><li>List exact file paths, links, identifiers and commands that the next agent needs.</li><li>Separate verified facts from assumptions and label every assumption.</li></ul>
+<h2>Make it resumable</h2>
+<ul><li>Write the next three concrete steps in order with the first one ready to start.</li><li>Name open questions and who can answer each one.</li><li>Record limits the user set, such as approvals needed before sending, spending or deleting.</li><li>Keep secrets, codes and card details out of the handoff entirely.</li></ul>
+<h2>Deliver and point to it</h2>
+<ul><li>Save the handoff beside the project work and link it in your reply.</li><li>Keep it short enough to read in two minutes and link detail instead of pasting it.</li><li>Update the same handoff file on the next handoff rather than creating competing copies.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Add a one paragraph version at the top when the handoff will be pasted into another chat.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/conversation-handoff/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/conversation-handoff">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Productivity &amp; everyday skills</h2><ul><li><a href="../career-ops-job-search/">Career ops job search</a></li><li><a href="../caveman-terse-mode/">Caveman terse mode</a></li><li><a href="../continuous-learning-instincts/">Continuous learning instincts</a></li><li><a href="../teach-me-workspace/">Teach me in the workspace</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Conversation handoff", "item": "https://mossen.github.io/muse-skills/skills/conversation-handoff/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

@@ -30,7 +30,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 :focus-visible{outline:3px solid var(--accent2);outline-offset:2px;border-radius:4px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px;flex-wrap:wrap}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;gap:16px;flex-wrap:wrap}
 .brand{font-weight:800;letter-spacing:-.02em;color:var(--ink);font-size:1.05rem}
 .brand span{color:var(--accent)}
 .nav nav{display:flex;gap:18px;font-size:.95rem}
@@ -38,7 +38,20 @@ header{border-bottom:1px solid var(--line)}
 .hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.02em;
 font-size:clamp(2.1rem,5.5vw,3.6rem);line-height:1.08;margin:0 0 16px;max-width:16ch}
 .hero h1 em{color:var(--accent);font-style:italic}
-.lede{font-size:1.15rem;color:var(--muted);max-width:62ch;margin:0 0 26px}
+.lede{font-size:1.15rem;color:var(--muted);max-width:52ch;margin:0 0 26px}
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.intro h1{max-width:none;font-size:clamp(2.1rem,4.4vw,3.25rem)}
+.intro h1 em{display:block}
+.intro h1 .kicker{display:block;font-size:.46em;line-height:1.3;color:var(--muted);letter-spacing:0;margin-bottom:12px}
+.hero-art{width:100%;height:auto;max-width:420px;justify-self:end;margin-bottom:26px}
+.hero-art .ink{fill:var(--ink)}.hero-art .paper{fill:var(--paper)}.hero-art .muted{fill:var(--muted)}
+.hero-art .accent{fill:var(--accent)}.hero-art .on-accent{stroke:var(--accent-ink)}
+.hero-art .card-bg{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.hero-art .flow{fill:none;stroke:var(--accent2);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.hero-art .rule{stroke:var(--line);stroke-width:1.5}
+.hero-art text{font-size:15px}
+.hero-art .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:700}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.hero-art{display:none}}
 .install{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 14px}
 @media(max-width:720px){.install{grid-template-columns:1fr}}
 .install .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
@@ -76,28 +89,146 @@ footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);f
 letter-spacing:-.02em;margin:6px 0 10px}
 .meta{color:var(--muted);display:flex;gap:16px;flex-wrap:wrap;font-size:.94rem}
 .back{font-weight:600}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+code{overflow-wrap:anywhere}
+.doc{max-width:72ch;padding:8px 0 8px}
+.doc h2{font-size:1.25rem;margin:28px 0 8px}
+.doc li{margin:0 0 6px}
+.doc table{display:block;overflow-x:auto;border-collapse:collapse}
+.doc th,.doc td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.related{padding:8px 0 40px}
+.related ul{display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;list-style:none}
+@media(max-width:720px){.filters{flex-wrap:nowrap;overflow-x:auto;padding:4px}.chip{flex:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
 
 JS = """
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],
 chips=[...document.querySelectorAll('.chip')],count=document.getElementById('count'),
 empty=document.getElementById('empty');let group='All';
-function apply(){const term=q.value.trim().toLowerCase();let shown=0;
+function apply(){const words=q.value.trim().toLowerCase().split(' ').filter(Boolean);let shown=0;
 for(const c of cards){const ok=(group==='All'||c.dataset.group===group)&&
-(!term||c.dataset.search.includes(term));c.style.display=ok?'':'none';if(ok)shown++}
+words.every(w=>c.dataset.search.includes(w));c.style.display=ok?'':'none';if(ok)shown++}
 count.textContent=shown+' of '+cards.length+' skills';empty.style.display=shown?'none':'block'}
-q.addEventListener('input',apply);
+if(q){q.addEventListener('input',apply);
 for(const chip of chips)chip.addEventListener('click',()=>{group=chip.dataset.group;
 chips.forEach(c=>c.setAttribute('aria-pressed',c===chip?'true':'false'));apply()});
+apply();}
 document.addEventListener('click',async e=>{const b=e.target.closest('button.copy');if(!b)return;
 try{await navigator.clipboard.writeText(b.dataset.copy);const old=b.textContent;
 b.textContent='Copied';setTimeout(()=>b.textContent=old,1600)}catch(_){b.textContent='Copy failed'}});
-apply();
 """
+
+
+FAVICON = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+           '<rect width="64" height="64" rx="14" fill="#0f766e"/>'
+           '<path d="M14 46V18l18 18 18-18v28" fill="none" stroke="#faf6ef" stroke-width="7" '
+           'stroke-linecap="round" stroke-linejoin="round"/></svg>\n')
+
+
+def hero_step(y, label):
+    return (f'<circle class="accent" cx="56" cy="{y}" r="10"/>'
+            f'<path class="on-accent" d="M51 {y}l3.5 3.5 6.5-7" fill="none" stroke-width="2.2" '
+            'stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<text class="ink" x="76" y="{y + 5}">{label}</text>')
+
+
+# Shows the product in one picture: a plain-words request loads a matching skill.
+# The three steps are the real section headings of that skill.
+HERO_ART = (
+    '<svg class="hero-art" viewBox="0 0 420 360" role="img" '
+    'aria-label="You ask Muse to grill you on a business plan, and it loads the matching skill">'
+    '<rect class="ink" x="96" y="8" width="316" height="52" rx="26"/>'
+    '<text class="paper" x="254" y="39" text-anchor="middle">“Grill me on this business plan”</text>'
+    '<path class="flow" d="M254 72v44" stroke-dasharray="2 8"/>'
+    '<path class="flow" d="M245 110l9 10 9-10"/>'
+    '<text class="muted" x="238" y="100" text-anchor="end">Muse finds the skill</text>'
+    '<rect class="card-bg" x="44" y="128" width="332" height="200" rx="16" transform="rotate(4 210 228)"/>'
+    '<rect class="card-bg" x="36" y="132" width="348" height="208" rx="16" transform="rotate(-2 210 236)"/>'
+    '<rect class="card-bg" x="28" y="136" width="364" height="216" rx="16"/>'
+    '<text class="accent mono" x="48" y="170">grill-me-plan-stress-test</text>'
+    '<text class="muted" x="372" y="170" text-anchor="end">SKILL.md</text>'
+    '<path class="rule" d="M48 188h324"/>'
+    + hero_step(222, "Map the decision tree")
+    + hero_step(264, "Ask one sharp question at a time")
+    + hero_step(306, "Close every branch")
+    + '</svg>')
 
 
 def esc(text):
     return html.escape(str(text), quote=True)
+
+
+def json_ld(data):
+    return ('<script type="application/ld+json">'
+            + json.dumps(data).replace("<", "\\u003c") + "</script>")
+
+
+def inline(text):
+    out = esc(text)
+    out = re.sub(r"`([^`]+)`", r"<code>\1</code>", out)
+    out = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', out)
+    # Other targets are paths inside Muse; show the label only, not a dead link.
+    return re.sub(r"\[([^\]]+)\]\([^)\s]+\)", r"\1", out)
+
+
+def render_markdown(text):
+    """Render the Markdown subset used in SKILL.md bodies.
+
+    Covers headings, bullet lists, pipe tables, fenced code and paragraphs.
+    The level-one heading is skipped because the page already has an h1.
+    """
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    out, items, rows, para, code = [], [], [], [], None
+
+    def flush():
+        if items:
+            out.append("<ul>" + "".join(f"<li>{inline(i)}</li>" for i in items) + "</ul>")
+        if rows:
+            head, *rest = rows
+            out.append("<table><tr>" + "".join(f"<th>{inline(c)}</th>" for c in head) + "</tr>"
+                       + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>"
+                                 for r in rest) + "</table>")
+        if para:
+            out.append(f"<p>{inline(' '.join(para))}</p>")
+        items.clear(), rows.clear(), para.clear()
+
+    for line in text.splitlines():
+        heading = re.match(r"^(#{1,4}) (.+)$", line)
+        if code is not None:
+            if line.startswith("```"):
+                out.append(f"<pre>{esc(chr(10).join(code))}</pre>")
+                code = None
+            else:
+                code.append(line)
+        elif line.startswith("```"):
+            flush()
+            code = []
+        elif heading:
+            flush()
+            level = len(heading[1])
+            if level > 1:
+                out.append(f"<h{level}>{inline(heading[2])}</h{level}>")
+        elif line.startswith("- "):
+            if rows or para:
+                flush()
+            items.append(line[2:])
+        elif line.startswith("|"):
+            if items or para:
+                flush()
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not all(re.fullmatch(r":?-+:?", c) for c in cells):
+                rows.append(cells)
+        elif not line.strip():
+            # Blank lines between bullets keep them in one list.
+            if rows or para:
+                flush()
+        else:
+            if items or rows:
+                flush()
+            para.append(line.strip())
+    flush()
+    return "\n".join(out)
 
 
 def parse_skills():
@@ -129,6 +260,7 @@ def parse_skills():
             "name": name,
             "title": fields.get("title", name.replace("-", " ").title()),
             "description": fields.get("description", ""),
+            "body": render_markdown((folder / "SKILL.md").read_text(encoding="utf-8")),
             **extra.get(name, {"group": "Skills", "try": "", "inspired": ""}),
         })
     return skills
@@ -148,8 +280,14 @@ def muse_prompt(name=None):
             "was installed.")
 
 
-def page(title, description, canonical, body, depth=0):
-    prefix = "../" * depth
+def page(title, description, canonical, body, depth=0, not_found=False):
+    # GitHub Pages serves 404.html at any depth, so it needs root-relative paths.
+    prefix = "/muse-skills/" if not_found else "../" * depth
+    if not_found:
+        address = '<meta name="robots" content="noindex">'
+    else:
+        address = (f'<link rel="canonical" href="{esc(canonical)}">\n'
+                   f'<meta property="og:url" content="{esc(canonical)}">')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -157,12 +295,17 @@ def page(title, description, canonical, body, depth=0):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
-<link rel="canonical" href="{esc(canonical)}">
+{address}
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="{esc(canonical)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="{BASE}/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
 {('<meta name="google-site-verification" content="' + GOOGLE_SITE_VERIFICATION + '">') if GOOGLE_SITE_VERIFICATION else ''}
 <link rel="stylesheet" href="{prefix}assets/style.css">
 </head>
@@ -174,7 +317,7 @@ def page(title, description, canonical, body, depth=0):
 </div></header>
 {body}
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="{REPO}">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>
@@ -196,6 +339,7 @@ def build():
     (DOCS / "assets").mkdir(parents=True, exist_ok=True)
     (DOCS / "assets" / "style.css").write_text(CSS, encoding="utf-8")
     (DOCS / "assets" / "app.js").write_text(JS, encoding="utf-8")
+    (DOCS / "assets" / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
     chips = "".join(
@@ -212,11 +356,11 @@ def build():
 <p>{esc(s['description'])}</p>
 {f'<div class="try">“{esc(s["try"])}”</div>' if s['try'] else ''}
 <div class="row">
-<button class="copy" data-copy="{esc(muse_prompt(s['name']))}">Copy Muse prompt</button>
-<button class="copy ghost" data-copy="npx skills add mossen/muse-skills --skill {s['name']}">Copy npx</button>
+<button class="copy" aria-label="Copy Muse prompt for {esc(s['title'])}" data-copy="{esc(muse_prompt(s['name']))}">Copy Muse prompt</button>
+<button class="copy ghost" aria-label="Copy npx command for {esc(s['title'])}" data-copy="npx skills add mossen/muse-skills --skill {s['name']}">Copy npx</button>
 </div></article>""")
 
-    item_list = json.dumps({
+    item_list = json_ld({
         "@context": "https://schema.org", "@type": "ItemList",
         "name": "Muse Skills catalogue",
         "itemListElement": [
@@ -224,13 +368,19 @@ def build():
              "url": f"{BASE}/skills/{s['name']}/"}
             for i, s in enumerate(skills)],
     })
+    website = json_ld({"@context": "https://schema.org", "@type": "WebSite",
+                       "name": "Muse Skills", "url": BASE + "/"})
     body = f"""<main class="wrap">
 <section class="hero">
-<h1>Not thousands of random skills. The best agent skills, <em>rebuilt for Muse</em>.</h1>
-<p class="lede">The most popular Claude and AI-agent skills, rewritten as native, tested,
-installable skills for Muse, Meta's personal AI agent. Search the catalogue, then install
-the whole collection or a single skill — in Muse with one prompt, or in Claude Code, Cursor,
-Codex and other agents with npx.</p>
+<div class="intro">
+<div>
+<h1><span class="kicker">Not thousands of random skills.</span> Curated agent skills, <em>rebuilt for Muse.</em></h1>
+<p class="lede">The most popular Claude and AI-agent skills, rewritten for Muse, Meta's
+personal AI agent. Install all of them or just one: with a prompt in Muse, or with npx in
+Claude Code, Cursor, Codex and other agents.</p>
+</div>
+{HERO_ART}
+</div>
 <div class="install">
 <div class="box"><h2>Install in Muse</h2>
 <pre>{esc(muse_prompt())}</pre>
@@ -241,24 +391,39 @@ Codex and other agents with npx.</p>
 </div>
 </section>
 <section class="tools" id="catalogue">
+<h2 class="sr-only">Skill catalogue</h2>
 <input class="search" id="q" type="search" placeholder="Search skills — try “security”, “video”, “grill me”…" aria-label="Search skills">
 <div class="filters">{chips}</div>
-<p class="count" id="count"></p>
+<p class="count" id="count" aria-live="polite"></p>
 </section>
 <section class="grid">{''.join(cards)}</section>
 <p class="empty" id="empty">No skills match that search yet. Try a shorter word, or
 <a href="{REPO}/issues">request the skill</a>.</p>
 </main>
-<script type="application/ld+json">{item_list}</script>"""
+{item_list}
+{website}"""
     (DOCS / "index.html").write_text(page(
         "Muse Skills — Top Claude & AI Agent Skills Rebuilt for Muse",
-        "Searchable catalogue of native Muse skills rebuilt from the most popular Claude and "
-        "AI-agent skills. Install in Muse with one prompt or anywhere with npx skills add.",
+        "Searchable catalogue of Muse skills rebuilt from popular Claude and AI-agent "
+        "skills. Install in Muse with one prompt, or elsewhere with npx skills add.",
         BASE + "/", body), encoding="utf-8")
 
     for s in skills:
         folder = DOCS / "skills" / s["name"]
         folder.mkdir(parents=True, exist_ok=True)
+        source = re.match(r"^([\w.-]+/[\w.-]+)(.*)$", s["inspired"])
+        inspired = (f'<a href="https://github.com/{source[1]}">{esc(source[1])}</a>{esc(source[2])}'
+                    if source else esc(s["inspired"]))
+        related = "".join(
+            f'<li><a href="../{o["name"]}/">{esc(o["title"])}</a></li>'
+            for o in skills if o["group"] == s["group"] and o["name"] != s["name"])
+        crumbs = json_ld({
+            "@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": BASE + "/"},
+                {"@type": "ListItem", "position": 2, "name": s["title"],
+                 "item": f"{BASE}/skills/{s['name']}/"}],
+        })
         body = f"""<main class="wrap">
 <section class="skill-hero">
 <a class="back" href="../../#catalogue">← All skills</a>
@@ -267,7 +432,7 @@ Codex and other agents with npx.</p>
 <p class="lede">{esc(s['description'])}</p>
 <div class="meta"><span><code>{esc(s['name'])}</code></span>
 {f"<span>Try saying: “{esc(s['try'])}”</span>" if s['try'] else ''}
-{f"<span>Inspired by {esc(s['inspired'])}</span>" if s['inspired'] else ''}
+{f"<span>Inspired by {inspired}</span>" if s['inspired'] else ''}
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -278,12 +443,17 @@ Codex and other agents with npx.</p>
 <pre>npx skills add mossen/muse-skills --skill {s['name']}</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill {s['name']}">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+{s['body']}
+</article>
+<p>Source:
 <a href="{REPO}/blob/main/skills/{s['name']}/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="{REPO}/tree/main/skills/{s['name']}">skill folder</a></p>
-</main>"""
+<nav class="related" aria-label="Related skills"><h2>More {esc(s['group'])} skills</h2><ul>{related}</ul></nav>
+</main>
+{crumbs}"""
         (folder / "index.html").write_text(page(
-            f"{s['title']} ({s['name']}) — Muse Skills",
+            f"{s['title']} skill for Muse | Muse Skills",
             s["description"], f"{BASE}/skills/{s['name']}/", body, depth=2), encoding="utf-8")
 
     urls = [BASE + "/"] + [f"{BASE}/skills/{s['name']}/" for s in skills]
@@ -305,7 +475,8 @@ Codex and other agents with npx.</p>
         "Not found — Muse Skills", "That page does not exist.",
         BASE + "/404.html",
         '<main class="wrap"><section class="hero"><h1>That skill wandered off.</h1>'
-        '<p class="lede"><a href="./">Browse the catalogue</a> instead.</p></section></main>'),
+        '<p class="lede"><a href="/muse-skills/">Browse the catalogue</a> instead.</p></section></main>',
+        not_found=True),
         encoding="utf-8")
     print(f"Built catalogue site: {len(skills)} skills, {len(groups)} groups -> docs/")
 

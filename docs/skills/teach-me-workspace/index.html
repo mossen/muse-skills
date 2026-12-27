@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teach me in the workspace (teach-me-workspace) — Muse Skills</title>
+<title>Teach me in the workspace skill for Muse | Muse Skills</title>
 <meta name="description" content="Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/teach-me-workspace/">
-<meta property="og:title" content="Teach me in the workspace (teach-me-workspace) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/teach-me-workspace/">
+<meta property="og:title" content="Teach me in the workspace skill for Muse | Muse Skills">
 <meta property="og:description" content="Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/teach-me-workspace/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress.</p>
 <div class="meta"><span><code>teach-me-workspace</code></span>
 <span>Try saying: “Teach me this step by step with practice”</span>
-<span>Inspired by mattpocock/skills teach</span>
+<span>Inspired by <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> teach</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/teach-me-workspace/SKILL.md and skills/teach-me-workspace/skill.yaml
 <pre>npx skills add mossen/muse-skills --skill teach-me-workspace</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill teach-me-workspace">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Start from the goal</h2>
+<ul><li>Ask what the user wants to be able to do and by when, in one question.</li><li>Check what they already know with a small practical probe rather than a quiz about theory.</li><li>Agree the lesson size and language, matching the language the user is writing in.</li></ul>
+<h2>Teach in small loops</h2>
+<ul><li>Teach one idea, show one worked example, then have the user try a small task.</li><li>Correct the attempt specifically and name what was right before what to fix.</li><li>Use the user real project or files as practice material where possible.</li><li>Keep each lesson short enough to finish and end with one clear next step.</li></ul>
+<h2>Save progress</h2>
+<ul><li>Keep a learning note in the workspace with lessons done, mistakes to revisit and next lesson.</li><li>Space repetition of earlier ideas into later lessons instead of only moving forward.</li><li>Adjust pace from results rather than from a fixed syllabus.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Offer a one page cheat sheet after the first lesson when the user wants a reference to keep.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/teach-me-workspace/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/teach-me-workspace">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Productivity &amp; everyday skills</h2><ul><li><a href="../career-ops-job-search/">Career ops job search</a></li><li><a href="../caveman-terse-mode/">Caveman terse mode</a></li><li><a href="../continuous-learning-instincts/">Continuous learning instincts</a></li><li><a href="../conversation-handoff/">Conversation handoff</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Teach me in the workspace", "item": "https://mossen.github.io/muse-skills/skills/teach-me-workspace/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

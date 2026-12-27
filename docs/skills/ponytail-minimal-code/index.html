@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ponytail minimal code (ponytail-minimal-code) — Muse Skills</title>
+<title>Ponytail minimal code skill for Muse | Muse Skills</title>
 <meta name="description" content="Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/">
-<meta property="og:title" content="Ponytail minimal code (ponytail-minimal-code) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/">
+<meta property="og:title" content="Ponytail minimal code skill for Muse | Muse Skills">
 <meta property="og:description" content="Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Write only the code a task needs by preferring deletion, the standard library and existing features over new abstractions.</p>
 <div class="meta"><span><code>ponytail-minimal-code</code></span>
 <span>Try saying: “Ponytail mode, smallest working solution”</span>
-<span>Inspired by DietrichGebert/ponytail</span>
+<span>Inspired by <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/ponytail-minimal-code/SKILL.md and skills/ponytail-minimal-code/skil
 <pre>npx skills add mossen/muse-skills --skill ponytail-minimal-code</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill ponytail-minimal-code">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Climb the ladder of less</h2>
+<ul><li>Ask whether the feature needs to exist at all before building it.</li><li>Prefer the standard library, then platform features, then an installed dependency, then new code.</li><li>Reuse code already in the project before adding a parallel implementation.</li></ul>
+<h2>Protect the non-negotiables</h2>
+<ul><li>Never cut validation, security, error handling for real failure modes or tests to save lines.</li><li>Keep accessibility and data safety intact while removing bloat.</li><li>Flag any shortcut that trades safety for brevity and let the user decide.</li></ul>
+<h2>Prove it is enough</h2>
+<ul><li>Run the tests and show the smaller change still meets the requirement.</li><li>Report lines removed or avoided only when you actually measured them.</li><li>Review the diff for abstractions with one caller and inline them.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Audit a finished change for deletable code when a first version came out larger than expected.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/ponytail-minimal-code/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/ponytail-minimal-code">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Developer &amp; engineering skills</h2><ul><li><a href="../code-review-two-axis/">Code review two axis</a></li><li><a href="../codebase-knowledge-graph/">Codebase knowledge graph</a></li><li><a href="../deep-module-design/">Deep module design</a></li><li><a href="../diagnosing-bugs/">Diagnosing bugs</a></li><li><a href="../domain-modeling/">Domain modeling</a></li><li><a href="../find-and-vet-skills/">Find and vet skills</a></li><li><a href="../improve-codebase-architecture/">Improve codebase architecture</a></li><li><a href="../issue-triage/">Issue triage</a></li><li><a href="../karpathy-coding-principles/">Karpathy coding principles</a></li><li><a href="../react-performance/">React performance</a></li><li><a href="../security-audit-multi-agent/">Security audit multi agent</a></li><li><a href="../ship-review-browser-qa/">Ship review and browser QA</a></li><li><a href="../skill-creator-evals/">Skill creator with evals</a></li><li><a href="../spec-to-ship-lifecycle/">Spec to ship lifecycle</a></li><li><a href="../test-driven-development/">Test driven development</a></li><li><a href="../understand-unfamiliar-codebase/">Understand unfamiliar codebase</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Ponytail minimal code", "item": "https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

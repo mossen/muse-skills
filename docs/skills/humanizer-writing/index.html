@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Humanizer writing (humanizer-writing) — Muse Skills</title>
+<title>Humanizer writing skill for Muse | Muse Skills</title>
 <meta name="description" content="Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/humanizer-writing/">
-<meta property="og:title" content="Humanizer writing (humanizer-writing) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/humanizer-writing/">
+<meta property="og:title" content="Humanizer writing skill for Muse | Muse Skills">
 <meta property="og:description" content="Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/humanizer-writing/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact.</p>
 <div class="meta"><span><code>humanizer-writing</code></span>
 <span>Try saying: “Humanize this text, keep my voice”</span>
-<span>Inspired by blader/humanizer</span>
+<span>Inspired by <a href="https://github.com/blader/humanizer">blader/humanizer</a></span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/humanizer-writing/SKILL.md and skills/humanizer-writing/skill.yaml f
 <pre>npx skills add mossen/muse-skills --skill humanizer-writing</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill humanizer-writing">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Find the tells</h2>
+<ul><li>Flag inflated claims, filler transitions, uniform sentence rhythm and generic conclusions.</li><li>Flag overused AI vocabulary and structures that repeat across paragraphs.</li><li>Check every factual claim stays supported after rewriting.</li></ul>
+<h2>Rewrite like a person</h2>
+<ul><li>Vary sentence length and structure the way the author naturally writes.</li><li>Replace abstractions with concrete details already present in the text.</li><li>Cut throat clearing and summary sentences that add nothing.</li></ul>
+<h2>Protect voice and meaning</h2>
+<ul><li>Keep the author tone, terminology and stance unchanged.</li><li>Never invent anecdotes, opinions or facts to sound human.</li><li>Show the rewrite cleanly and note any meaning you had to interpret.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Humanize only the introduction and conclusion when the body already sounds like the author.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/humanizer-writing/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/humanizer-writing">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Design &amp; creator skills</h2><ul><li><a href="../design-critique-polish/">Design critique and polish</a></li><li><a href="../design-taste-art-direction/">Design taste art direction</a></li><li><a href="../frontend-design/">Frontend design</a></li><li><a href="../hyperframes-html-video/">HyperFrames style HTML video</a></li><li><a href="../interactive-architecture-diagrams/">Interactive architecture diagrams</a></li><li><a href="../interactive-prototype/">Interactive prototype</a></li><li><a href="../mobile-app-design/">Mobile app design</a></li><li><a href="../remotion-video/">Remotion video</a></li><li><a href="../ui-ux-design-system/">UI UX design system</a></li><li><a href="../web-interface-audit/">Web interface audit</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Humanizer writing", "item": "https://mossen.github.io/muse-skills/skills/humanizer-writing/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

@@ -1,6 +1,6 @@
 # Muse Skills
 
-### Not thousands of random skills. The best agent skills, rebuilt as native, tested, installable Muse skills.
+### Not thousands of random skills. Curated agent skills, rebuilt as native, installable Muse skills.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-curated-blue.svg)](#the-skills)

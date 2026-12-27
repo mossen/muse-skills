@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brainstorming design first (brainstorming-design-first) — Muse Skills</title>
+<title>Brainstorming design first skill for Muse | Muse Skills</title>
 <meta name="description" content="Explore intent, alternatives and tradeoffs and agree a design before building anything creative or complex.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/brainstorming-design-first/">
-<meta property="og:title" content="Brainstorming design first (brainstorming-design-first) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/brainstorming-design-first/">
+<meta property="og:title" content="Brainstorming design first skill for Muse | Muse Skills">
 <meta property="og:description" content="Explore intent, alternatives and tradeoffs and agree a design before building anything creative or complex.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/brainstorming-design-first/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Explore intent, alternatives and tradeoffs and agree a design before building anything creative or complex.</p>
 <div class="meta"><span><code>brainstorming-design-first</code></span>
 <span>Try saying: “Brainstorm this with me before building”</span>
-<span>Inspired by obra/superpowers brainstorming</span>
+<span>Inspired by <a href="https://github.com/obra/superpowers">obra/superpowers</a> brainstorming</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/brainstorming-design-first/SKILL.md and skills/brainstorming-design-
 <pre>npx skills add mossen/muse-skills --skill brainstorming-design-first</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill brainstorming-design-first">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Understand before proposing</h2>
+<ul><li>Ask what outcome matters, who it is for and what constraints are fixed.</li><li>Check memory and existing project work so settled choices are not reopened.</li><li>Name the real problem behind the requested solution.</li></ul>
+<h2>Explore alternatives</h2>
+<ul><li>Present two or three genuinely different approaches with tradeoffs in cost, time and risk.</li><li>Recommend one approach and say why in plain terms.</li><li>Use <code>muse.create_options</code> when the user must pick a direction.</li></ul>
+<h2>Agree the design</h2>
+<ul><li>Play back the chosen design in sections and let the user correct each one.</li><li>Record decisions, open questions and the first build step.</li><li>Start building only after the design is agreed or the user says to proceed.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Run a ten minute version with one alternative when the task is small but the direction is unclear.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/brainstorming-design-first/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/brainstorming-design-first">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Product, research &amp; growth skills</h2><ul><li><a href="../agent-reach-research/">Agent reach research</a></li><li><a href="../grill-me-plan-stress-test/">Grill me plan stress test</a></li><li><a href="../grill-with-docs/">Grill with docs</a></li><li><a href="../last30days-research/">Last 30 days research</a></li><li><a href="../reddit-community-outreach/">Reddit community outreach</a></li><li><a href="../to-prd-spec/">To PRD spec</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Brainstorming design first", "item": "https://mossen.github.io/muse-skills/skills/brainstorming-design-first/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

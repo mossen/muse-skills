@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mobile app design (mobile-app-design) — Muse Skills</title>
+<title>Mobile app design skill for Muse | Muse Skills</title>
 <meta name="description" content="Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/mobile-app-design/">
-<meta property="og:title" content="Mobile app design (mobile-app-design) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/mobile-app-design/">
+<meta property="og:title" content="Mobile app design skill for Muse | Muse Skills">
 <meta property="og:description" content="Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/mobile-app-design/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built.</p>
 <div class="meta"><span><code>mobile-app-design</code></span>
 <span>Try saying: “Design my app idea as tappable screens”</span>
-<span>Inspired by designed-by-ai/skills design-mobile-apps</span>
+<span>Inspired by <a href="https://github.com/designed-by-ai/skills">designed-by-ai/skills</a> design-mobile-apps</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,28 @@ Read skills/mobile-app-design/SKILL.md and skills/mobile-app-design/skill.yaml f
 <pre>npx skills add mossen/muse-skills --skill mobile-app-design</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill mobile-app-design">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Frame the product</h2>
+<ul><li>Name the one user, the one job the app does first and the screen they should land on.</li><li>List the core flow in five steps or fewer and park secondary features for a later pass.</li><li>Ask only about choices that change the design such as platform, audience and whether it is a consumer or work tool.</li></ul>
+<h2>Design the screens</h2>
+<ul><li>Design home, the main task screen, an empty state, a detail screen and one success or error state.</li><li>Keep one primary action per screen and put it within easy thumb reach.</li><li>Use a consistent type scale, spacing rhythm and colour system across every screen.</li><li>Write real copy with real looking data instead of lorem ipsum or placeholder labels.</li></ul>
+<h2>Make it tappable</h2>
+<ul><li>Build the mockup as a Muse space or an HTML widget so the user can tap through the flow.</li><li>Check it at a narrow phone width and a wider width so nothing overflows or clips.</li><li>Show the flow to the user and ask which screen feels wrong before adding more screens.</li></ul>
+<h2>Hand over for building</h2>
+<ul><li>Record the screen list, components, colours, type sizes and open decisions in a short design note.</li><li>Name what is still undecided such as accounts, payments or offline behaviour.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Design one screen in three visual directions first when the user cannot yet describe the look they want.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/mobile-app-design/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/mobile-app-design">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Design &amp; creator skills</h2><ul><li><a href="../design-critique-polish/">Design critique and polish</a></li><li><a href="../design-taste-art-direction/">Design taste art direction</a></li><li><a href="../frontend-design/">Frontend design</a></li><li><a href="../humanizer-writing/">Humanizer writing</a></li><li><a href="../hyperframes-html-video/">HyperFrames style HTML video</a></li><li><a href="../interactive-architecture-diagrams/">Interactive architecture diagrams</a></li><li><a href="../interactive-prototype/">Interactive prototype</a></li><li><a href="../remotion-video/">Remotion video</a></li><li><a href="../ui-ux-design-system/">UI UX design system</a></li><li><a href="../web-interface-audit/">Web interface audit</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Mobile app design", "item": "https://mossen.github.io/muse-skills/skills/mobile-app-design/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

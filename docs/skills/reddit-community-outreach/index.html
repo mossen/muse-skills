@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reddit community outreach (reddit-community-outreach) — Muse Skills</title>
+<title>Reddit community outreach skill for Muse | Muse Skills</title>
 <meta name="description" content="Find Reddit threads where people genuinely ask for what the user offers and draft helpful disclosed replies, with approval before anything is posted.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/reddit-community-outreach/">
-<meta property="og:title" content="Reddit community outreach (reddit-community-outreach) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/reddit-community-outreach/">
+<meta property="og:title" content="Reddit community outreach skill for Muse | Muse Skills">
 <meta property="og:description" content="Find Reddit threads where people genuinely ask for what the user offers and draft helpful disclosed replies, with approval before anything is posted.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/reddit-community-outreach/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Find Reddit threads where people genuinely ask for what the user offers and draft helpful disclosed replies, with approval before anything is posted.</p>
 <div class="meta"><span><code>reddit-community-outreach</code></span>
 <span>Try saying: “Find Reddit threads asking for this and draft replies”</span>
-<span>Inspired by flowkit-labs/skills reddit-automation</span>
+<span>Inspired by <a href="https://github.com/flowkit-labs/skills">flowkit-labs/skills</a> reddit-automation</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/reddit-community-outreach/SKILL.md and skills/reddit-community-outre
 <pre>npx skills add mossen/muse-skills --skill reddit-community-outreach</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill reddit-community-outreach">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Find real demand</h2>
+<ul><li>Search Reddit with <code>browser.search</code> for the exact problem words buyers use rather than product words.</li><li>Prefer recent threads with an unanswered or poorly answered question.</li><li>Read the subreddit rules before drafting and drop any community that bans self promotion.</li></ul>
+<h2>Draft a genuinely helpful reply</h2>
+<ul><li>Answer the question fully first so the reply helps even if nobody clicks anything.</li><li>Disclose the connection to the product or business in the reply itself.</li><li>Write in the voice of that community and avoid marketing copy, superlatives and link stuffing.</li><li>Draft two lengths, a short answer and a fuller one, so the user can pick.</li></ul>
+<h2>Post only with approval</h2>
+<ul><li>Show the exact reply text and the thread link and wait for the user to approve that exact text.</li><li>Post through <code>browser.browse</code> in the signed in browser only after approval.</li><li>Never mass post, never use multiple accounts and never reply to threads that do not fit.</li><li>Record where replies were posted and check back once for responses if the user asks.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Turn repeated Reddit questions into a help page or FAQ when the same problem keeps appearing.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/reddit-community-outreach/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/reddit-community-outreach">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Product, research &amp; growth skills</h2><ul><li><a href="../agent-reach-research/">Agent reach research</a></li><li><a href="../brainstorming-design-first/">Brainstorming design first</a></li><li><a href="../grill-me-plan-stress-test/">Grill me plan stress test</a></li><li><a href="../grill-with-docs/">Grill with docs</a></li><li><a href="../last30days-research/">Last 30 days research</a></li><li><a href="../to-prd-spec/">To PRD spec</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Reddit community outreach", "item": "https://mossen.github.io/muse-skills/skills/reddit-community-outreach/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

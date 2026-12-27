@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caveman terse mode (caveman-terse-mode) — Muse Skills</title>
+<title>Caveman terse mode skill for Muse | Muse Skills</title>
 <meta name="description" content="Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/caveman-terse-mode/">
-<meta property="og:title" content="Caveman terse mode (caveman-terse-mode) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/caveman-terse-mode/">
+<meta property="og:title" content="Caveman terse mode skill for Muse | Muse Skills">
 <meta property="og:description" content="Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/caveman-terse-mode/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost.</p>
 <div class="meta"><span><code>caveman-terse-mode</code></span>
 <span>Try saying: “Caveman mode, be brief”</span>
-<span>Inspired by JuliusBrussee/caveman</span>
+<span>Inspired by <a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman</a></span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,26 @@ Read skills/caveman-terse-mode/SKILL.md and skills/caveman-terse-mode/skill.yaml
 <pre>npx skills add mossen/muse-skills --skill caveman-terse-mode</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill caveman-terse-mode">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Answer first</h2>
+<ul><li>Lead with the answer or result in the fewest words that stay clear.</li><li>Cut greetings, hedging, repetition and explanation the user did not ask for.</li><li>Keep numbers, names, warnings and next steps exact.</li></ul>
+<h2>Stay readable</h2>
+<ul><li>Use short lines or compact bullets when structure helps scanning.</li><li>Expand only where brevity would create ambiguity or risk.</li><li>Keep code, commands and quoted text unchanged and exact.</li></ul>
+<h2>Respect the switch</h2>
+<ul><li>Use this mode only while the user wants it and return to normal style when they ask.</li><li>Never let brevity cut safety information, approval requests or bad news.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Use terse mode for status updates during long work and normal mode for decisions.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/caveman-terse-mode/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/caveman-terse-mode">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Productivity &amp; everyday skills</h2><ul><li><a href="../career-ops-job-search/">Career ops job search</a></li><li><a href="../continuous-learning-instincts/">Continuous learning instincts</a></li><li><a href="../conversation-handoff/">Conversation handoff</a></li><li><a href="../teach-me-workspace/">Teach me in the workspace</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Caveman terse mode", "item": "https://mossen.github.io/muse-skills/skills/caveman-terse-mode/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>

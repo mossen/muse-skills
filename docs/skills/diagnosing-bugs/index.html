@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diagnosing bugs (diagnosing-bugs) — Muse Skills</title>
+<title>Diagnosing bugs skill for Muse | Muse Skills</title>
 <meta name="description" content="Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops.">
 <link rel="canonical" href="https://mossen.github.io/muse-skills/skills/diagnosing-bugs/">
-<meta property="og:title" content="Diagnosing bugs (diagnosing-bugs) — Muse Skills">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/diagnosing-bugs/">
+<meta property="og:title" content="Diagnosing bugs skill for Muse | Muse Skills">
 <meta property="og:description" content="Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/diagnosing-bugs/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
 <link rel="stylesheet" href="../../assets/style.css">
 </head>
@@ -28,7 +34,7 @@
 <p class="lede">Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops.</p>
 <div class="meta"><span><code>diagnosing-bugs</code></span>
 <span>Try saying: “Diagnose this bug properly before fixing”</span>
-<span>Inspired by mattpocock/skills diagnosing-bugs</span>
+<span>Inspired by <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> diagnosing-bugs</span>
 <span>MIT licensed</span></div>
 </section>
 <section class="install" style="margin-top:26px">
@@ -43,12 +49,28 @@ Read skills/diagnosing-bugs/SKILL.md and skills/diagnosing-bugs/skill.yaml first
 <pre>npx skills add mossen/muse-skills --skill diagnosing-bugs</pre>
 <button class="copy" data-copy="npx skills add mossen/muse-skills --skill diagnosing-bugs">Copy npx command</button></div>
 </section>
-<p style="padding-bottom:48px">Read the full skill:
+<article class="doc">
+<h2>Reproduce first</h2>
+<ul><li>Get a reliable reproduction or the closest failing signal before changing code.</li><li>Record exact steps, inputs, environment and the observed versus expected result.</li><li>Shrink the reproduction to the smallest case that still fails.</li></ul>
+<h2>Hypothesise and instrument</h2>
+<ul><li>Write two or three competing explanations and what evidence would separate them.</li><li>Add targeted logging or a failing test that distinguishes the hypotheses.</li><li>Change one variable at a time and keep notes on what each test ruled out.</li></ul>
+<h2>Fix and lock it in</h2>
+<ul><li>Fix the root cause rather than the symptom and explain the mechanism in plain words.</li><li>Add a regression test that fails without the fix and passes with it.</li><li>Run the nearby test suite and report what was verified and what remains uncertain.</li></ul>
+<h2>When stuck</h2>
+<ul><li>Bisect recent changes or compare against a known good version.</li><li>Ask the user for the one missing fact that blocks progress instead of guessing in circles.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>Timebox the first loop and report findings when a bug cannot be reproduced on demand.</li></ul>
+</article>
+<p>Source:
 <a href="https://github.com/mossen/muse-skills/blob/main/skills/diagnosing-bugs/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="https://github.com/mossen/muse-skills/tree/main/skills/diagnosing-bugs">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Developer &amp; engineering skills</h2><ul><li><a href="../code-review-two-axis/">Code review two axis</a></li><li><a href="../codebase-knowledge-graph/">Codebase knowledge graph</a></li><li><a href="../deep-module-design/">Deep module design</a></li><li><a href="../domain-modeling/">Domain modeling</a></li><li><a href="../find-and-vet-skills/">Find and vet skills</a></li><li><a href="../improve-codebase-architecture/">Improve codebase architecture</a></li><li><a href="../issue-triage/">Issue triage</a></li><li><a href="../karpathy-coding-principles/">Karpathy coding principles</a></li><li><a href="../ponytail-minimal-code/">Ponytail minimal code</a></li><li><a href="../react-performance/">React performance</a></li><li><a href="../security-audit-multi-agent/">Security audit multi agent</a></li><li><a href="../ship-review-browser-qa/">Ship review and browser QA</a></li><li><a href="../skill-creator-evals/">Skill creator with evals</a></li><li><a href="../spec-to-ship-lifecycle/">Spec to ship lifecycle</a></li><li><a href="../test-driven-development/">Test driven development</a></li><li><a href="../understand-unfamiliar-codebase/">Understand unfamiliar codebase</a></li></ul></nav>
 </main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Diagnosing bugs", "item": "https://mossen.github.io/muse-skills/skills/diagnosing-bugs/"}]}</script>
 <footer><div class="wrap">
-<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed.
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
 </div></footer>
