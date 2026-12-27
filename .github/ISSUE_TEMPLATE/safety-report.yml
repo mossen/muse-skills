@@ -1,0 +1,22 @@
+name: Safety concern
+description: Report unsafe instructions, prompt-injection risk or missing approval gates
+title: "[Safety] "
+labels: ["safety"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+    validations:
+      required: true
+  - type: textarea
+    id: concern
+    attributes:
+      label: Safety concern
+      description: Do not include real passwords, tokens, private keys or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix

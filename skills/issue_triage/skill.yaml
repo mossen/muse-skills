@@ -1,5 +1,5 @@
 name: issue_triage
 title: "Issue triage"
-description: "Use when the user asks to triage, sort or prioritise bug reports, issues, feature requests or a backlog."
+description: "Move issues, bug reports and requests through clear triage states and turn them into agent ready briefs."
 category: "Work and knowledge"
 include_in_prompt: false

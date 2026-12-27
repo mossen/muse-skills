@@ -1,5 +1,5 @@
 name: ui_ux_design_system
 title: "UI UX design system"
-description: "Use when the user asks for a design system, colour palette, typography or component styles for an app or site."
+description: "Generate a coherent design system of style, colour palette, typography and components for a product before building screens."
 category: "Creation"
 include_in_prompt: false

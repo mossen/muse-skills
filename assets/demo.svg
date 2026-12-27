@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Install Muse Skills in four steps">
+<style>
+  .bg{fill:#12121c}.card{fill:#1f1f30;stroke:#8b5cf6;stroke-width:4}.kicker{font:700 28px Arial,sans-serif;fill:#a78bfa;letter-spacing:3px}
+  .title{font:700 54px Arial,sans-serif;fill:#fff}.body{font:38px Arial,sans-serif;fill:#dcdceb}.foot{font:700 27px Arial,sans-serif;fill:#a78bfa}
+  .step{opacity:0;animation:cycle 12s infinite}.s2{animation-delay:3s}.s3{animation-delay:6s}.s4{animation-delay:9s}
+  @keyframes cycle{0%{opacity:0}4%{opacity:1}21%{opacity:1}25%{opacity:0}100%{opacity:0}}
+</style>
+<rect class="bg" width="1200" height="675"/><rect class="card" x="55" y="55" width="1090" height="565" rx="36"/>
+<text class="kicker" x="90" y="115">MUSE SKILLS</text>
+<g class="step s1"><text class="title" x="90" y="215">1  Paste one prompt into Muse</text><text class="body" x="90" y="330">Install the Muse skills from</text><text class="body" x="90" y="390">github.com/mossen/muse-skills</text></g>
+<g class="step s2"><text class="title" x="90" y="215">2  Muse safety-checks every skill</text><text class="body" x="90" y="330">SKILL.md + skill.yaml only</text><text class="body" x="90" y="390">No scripts. No binaries. No copied imports.</text></g>
+<g class="step s3"><text class="title" x="90" y="215">3  Skills install natively</text><text class="body" x="90" y="330">Copied to ~/workspace/custom-skills/</text><text class="body" x="90" y="390">Verified with skill search</text></g>
+<g class="step s4"><text class="title" x="90" y="215">4  Ask naturally</text><text class="body" x="90" y="330">“Grill me on this business plan.”</text><text class="body" x="90" y="390">The right skill loads on demand.</text></g>
+<text class="foot" x="90" y="560">Native Muse skills  •  MIT  •  github.com/mossen/muse-skills</text>
+</svg>

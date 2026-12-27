@@ -1,5 +1,5 @@
 name: code_review_two_axis
 title: "Code review two axis"
-description: "Use when the user asks to review a diff, pull request or branch, especially whether it matches the spec and follows project standards."
+description: "Review a diff on two axes in parallel, standards compliance and spec adherence, with findings ranked by severity."
 category: "Work and knowledge"
 include_in_prompt: false

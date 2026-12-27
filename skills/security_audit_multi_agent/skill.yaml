@@ -1,5 +1,5 @@
 name: security_audit_multi_agent
 title: "Security audit multi agent"
-description: "Use when the user asks for a security audit or vulnerability check, or whether a project is safe to release."
+description: "Audit code and configuration for security flaws in phases with independently checked findings ranked by severity."
 category: "Work and knowledge"
 include_in_prompt: false

@@ -1,5 +1,5 @@
 name: humanizer_writing
 title: "Humanizer writing"
-description: "Use when the user says humanize this, make it sound less like AI, or make this read like I wrote it."
+description: "Rewrite text to remove tell-tale AI writing patterns while keeping meaning, facts and the author voice intact."
 category: "Writing"
 include_in_prompt: false

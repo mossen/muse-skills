@@ -1,5 +1,5 @@
 name: grill_with_docs
 title: "Grill with docs"
-description: "Use when the user wants to be grilled on a plan or design and the project already has a glossary, decision records or design docs."
+description: "Stress test a plan against the project glossary and decision records while updating those documents as decisions crystallise."
 category: "Work and knowledge"
 include_in_prompt: false

@@ -1,5 +1,5 @@
 name: design_taste_art_direction
 title: "Design taste art direction"
-description: "Use when the user asks for art direction, a mood or visual style, or says a page looks bland, average or has no character."
+description: "Give a page real art direction with references and a browser check so it stops looking average or generated."
 category: "Creation"
 include_in_prompt: false

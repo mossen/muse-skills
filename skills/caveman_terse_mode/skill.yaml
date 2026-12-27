@@ -1,5 +1,5 @@
 name: caveman_terse_mode
 title: "Caveman terse mode"
-description: "Use when the user says caveman mode, be brief, shorter answers, stop explaining or save tokens."
+description: "Reply in clipped, answer-first sentences that keep every technical fact while cutting filler and token cost."
 category: "Communication"
 include_in_prompt: false

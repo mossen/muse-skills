@@ -1,5 +1,5 @@
 name: grill_me_plan_stress_test
 title: "Grill me plan stress test"
-description: "Use when the user says grill me, stress test this plan, poke holes in this idea or ask me hard questions."
+description: "Interview the user relentlessly about a plan or design until every branch of the decision tree is resolved, when they ask to be grilled or stress tested."
 category: "Work and knowledge"
 include_in_prompt: false

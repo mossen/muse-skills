@@ -1,5 +1,5 @@
 name: improve_codebase_architecture
 title: "Improve codebase architecture"
-description: "Use when the user asks what to refactor, how to improve the architecture, or says the code is tangled and hard to change."
+description: "Scan a codebase for deepening opportunities and present them as a visual report before refactoring, when the user wants architecture improved."
 category: "Work and knowledge"
 include_in_prompt: false

@@ -1,5 +1,5 @@
 name: diagnosing_bugs
 title: "Diagnosing bugs"
-description: "Use when the user reports a bug, crash, flaky test or slowdown that is hard to pin down, or asks why something is failing."
+description: "Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops."
 category: "Work and knowledge"
 include_in_prompt: false

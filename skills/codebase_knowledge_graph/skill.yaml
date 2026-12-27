@@ -1,5 +1,5 @@
 name: codebase_knowledge_graph
 title: "Codebase knowledge graph"
-description: "Use when the user asks to map a codebase, show what depends on what, or find what a change would break."
+description: "Turn a codebase with its docs and schemas into a queryable map of modules, dependencies and concepts."
 category: "Work and knowledge"
 include_in_prompt: false

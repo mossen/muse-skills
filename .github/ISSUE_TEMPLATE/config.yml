@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md
+    about: Read the quality bar before proposing a new skill.

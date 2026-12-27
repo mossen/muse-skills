@@ -1,5 +1,5 @@
 name: continuous_learning_instincts
 title: "Continuous learning instincts"
-description: "Use when the user says learn from this, remember this lesson, do not make that mistake again or save what worked."
+description: "Capture lessons from finished work as small confidence scored instincts and evolve repeated ones into reusable skills."
 category: "Learning and customization"
 include_in_prompt: false

@@ -1,5 +1,5 @@
 name: agent_reach_research
 title: "Agent reach research"
-description: "Use when the user asks to research or check what is being said across Reddit, X, YouTube, GitHub, feeds or the web, and wants sources from each."
+description: "Search and read across web, social, video, code and feed sources by routing each platform to the best available Muse route."
 category: "Work and knowledge"
 include_in_prompt: false

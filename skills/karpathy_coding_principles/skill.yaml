@@ -1,5 +1,5 @@
 name: karpathy_coding_principles
 title: "Karpathy coding principles"
-description: "Use when the user mentions Karpathy principles, or asks you to stop assuming, overcomplicating or changing unrelated code."
+description: "Apply four coding principles that prevent common agent mistakes, covering assumptions, simplicity, surgical changes and verifiable goals."
 category: "Work and knowledge"
 include_in_prompt: false

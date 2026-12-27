@@ -1,5 +1,5 @@
 name: teach_me_workspace
 title: "Teach me in the workspace"
-description: "Use when the user says teach me, help me learn or walk me through this so I can do it myself."
+description: "Teach the user a new skill or concept inside the workspace with lessons, practice and saved progress."
 category: "Learning and customization"
 include_in_prompt: false

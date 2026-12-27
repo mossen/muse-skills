@@ -1,5 +1,5 @@
 name: remotion_video
 title: "Remotion video"
-description: "Use when the user mentions Remotion, or asks for templated, data driven or captioned video built with React."
+description: "Build programmatic videos with Remotion React compositions, captions and CLI rendering when the user wants data driven or templated video."
 category: "Media"
 include_in_prompt: false

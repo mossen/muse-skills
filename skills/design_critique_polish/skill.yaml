@@ -1,5 +1,5 @@
 name: design_critique_polish
 title: "Design critique and polish"
-description: "Use when the user asks to critique or polish an existing design, or says it feels unfinished, off or AI generated."
+description: "Critique, audit and polish an interface with a shared design vocabulary and detectors for generic AI looking patterns."
 category: "Creation"
 include_in_prompt: false

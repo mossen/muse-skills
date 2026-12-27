@@ -1,5 +1,5 @@
 name: domain_modeling
 title: "Domain modeling"
-description: "Use when the user asks for a glossary or domain model, or when the same thing has different names in the code and the business."
+description: "Build and refine a project domain model, glossary and decision records so names in code and conversation match the business."
 category: "Work and knowledge"
 include_in_prompt: false
