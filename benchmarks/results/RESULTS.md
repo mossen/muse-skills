@@ -8,17 +8,17 @@ wall-clock medians — compare only runs on the same machine.
 
 | Metric | Value |
 |---|---|
-| Skills measured | 41 |
-| Total size | 86,568 bytes |
-| Total estimated tokens (chars/4) | 21,636 |
-| Per-skill bytes (min / median / max) | 1,722 / 1,961 / 5,293 |
-| Trigger top-1 accuracy (lexical proxy) | 87.8% of 41 prompts |
+| Skills measured | 42 |
+| Total size | 93,028 bytes |
+| Total estimated tokens (chars/4) | 23,246 |
+| Per-skill bytes (min / median / max) | 1,722 / 1,967 / 6,460 |
+| Trigger top-1 accuracy (lexical proxy) | 88.1% of 42 prompts |
 | Trigger top-3 accuracy (lexical proxy) | 100.0% |
-| Mean prompt keyword coverage | 59.8% |
+| Mean prompt keyword coverage | 60.7% |
 | Negative-prompt false-positive rate | 16.7% of 12 prompts |
-| Validation runtime (median) | 53.02 ms |
-| Discovery index build (median) | 7.05 ms |
-| Install-copy simulation (median) | 11.31 ms |
+| Validation runtime (median) | 49.57 ms |
+| Discovery index build (median) | 4.83 ms |
+| Install-copy simulation (median) | 12.02 ms |
 
 Trigger accuracy is a deterministic keyword-overlap proxy for how well
 each skill's name, title and trigger description match the README
@@ -32,7 +32,7 @@ each skill's name, title and trigger description match the README
 | Diagnose this bug properly before fixing | `diagnosing-bugs` | `test-driven-development` | 3 |
 | Ponytail mode, smallest working solution | `ponytail-minimal-code` | `caveman-terse-mode` | 2 |
 | Make this React page faster and prove it | `react-performance` | `design-taste-art-direction` | 3 |
-| Create a design system for my app | `ui-ux-design-system` | `mobile-app-design` | 2 |
+| Create a design system for my app | `ui-ux-design-system` | `create-logo` | 2 |
 
 ## Negative prompts above the no-match threshold
 

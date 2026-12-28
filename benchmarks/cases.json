@@ -30,6 +30,10 @@
       "expected": "continuous-learning-instincts"
     },
     {
+      "prompt": "Create a logo for my business and give me three options",
+      "expected": "create-logo"
+    },
+    {
       "prompt": "Write a handoff so another agent can continue",
       "expected": "conversation-handoff"
     },

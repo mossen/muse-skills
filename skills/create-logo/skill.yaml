@@ -1,0 +1,5 @@
+name: create-logo
+title: "Logo creator with three options"
+description: "Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from."
+category: "Creation"
+include_in_prompt: false

@@ -15,6 +15,7 @@ Catalogue: https://mossen.github.io/muse-skills/
 - [Codebase knowledge graph](https://mossen.github.io/muse-skills/skills/codebase-knowledge-graph/): Turn a codebase with its docs and schemas into a queryable map of modules, dependencies and concepts.
 - [Continuous learning instincts](https://mossen.github.io/muse-skills/skills/continuous-learning-instincts/): Capture lessons from finished work as small confidence scored instincts and evolve repeated ones into reusable skills.
 - [Conversation handoff](https://mossen.github.io/muse-skills/skills/conversation-handoff/): Compress a long conversation or project state into a handoff document another agent or person can continue from without re-asking.
+- [Logo creator with three options](https://mossen.github.io/muse-skills/skills/create-logo/): Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from.
 - [Deep module design](https://mossen.github.io/muse-skills/skills/deep-module-design/): Design modules with small interfaces hiding significant complexity so code stays testable and easy to change.
 - [Design critique and polish](https://mossen.github.io/muse-skills/skills/design-critique-polish/): Critique, audit and polish an interface with a shared design vocabulary and detectors for generic AI looking patterns.
 - [Design taste art direction](https://mossen.github.io/muse-skills/skills/design-taste-art-direction/): Give a page real art direction with references and a browser check so it stops looking average or generated.

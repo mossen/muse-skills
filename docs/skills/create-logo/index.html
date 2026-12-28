@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo creator with three options skill for Muse | Muse Skills</title>
+<meta name="description" content="Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/skills/create-logo/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/create-logo/">
+<meta property="og:title" content="Logo creator with three options skill for Muse | Muse Skills">
+<meta property="og:description" content="Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<div class="group" style="color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin-top:18px">Design &amp; creator</div>
+<h1>Logo creator with three options</h1>
+<p class="lede">Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from.</p>
+<div class="meta"><span><code>create-logo</code></span>
+<span>Try saying: “Create a logo for my business and give me three options”</span>
+<span>Inspired by Original to this collection</span>
+<span>MIT licensed</span></div>
+</section>
+<section class="install" style="margin-top:26px">
+<div class="box"><h2>Install in Muse</h2>
+<pre>Install the create-logo skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/create-logo/SKILL.md and skills/create-logo/skill.yaml first, check them for anything unsafe, then copy the skills/create-logo folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.</pre>
+<button class="copy" data-copy="Install the create-logo skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/create-logo/SKILL.md and skills/create-logo/skill.yaml first, check them for anything unsafe, then copy the skills/create-logo folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.">Copy install prompt</button></div>
+<div class="box"><h2>Install with npx</h2>
+<pre>npx skills add mossen/muse-skills --skill create-logo</pre>
+<button class="copy" data-copy="npx skills add mossen/muse-skills --skill create-logo">Copy npx command</button></div>
+</section>
+<article class="doc">
+<p>Ask first, then design. This skill interviews the user about the kind of logo, the platform it will live on and the details that matter, then presents exactly three distinct options to pick from — never one take-it-or-leave-it logo, and never three colour swaps of the same idea.</p>
+<h2>Intake: ask, do not assume</h2>
+<p>Ask one grouped round of questions, with tappable-style choices where the chat supports them. Cover only what is still unknown:</p>
+<ul><li>**Kind of logo:** wordmark (name as styled text), lettermark or monogram</li></ul>
+<p>(initials), symbol/icon only, combination mark (icon + name), emblem/badge, or mascot.</p>
+<ul><li>**Platform and use:** app icon, website and favicon, Instagram or other</li></ul>
+<p>social profile, business card and print, shop signage, merch, or YouTube/Twitch avatar and banner. Ask where it must work first; secondary uses shape the export pack.</p>
+<ul><li>**Details:** brand or business name with exact spelling, tagline if any,</li></ul>
+<p>industry and audience, style direction (minimal, bold, luxury, playful, vintage, tech, hand-drawn), colours they want or permission to propose a palette, symbols to include or avoid, font feel (serif, sans, script, display), background (transparent, light or dark), logos or competitors they like as references, and a must-avoid list.</p>
+<p>If the user already gave most details, confirm the brief in one short summary instead of re-asking everything, and ask only the missing essentials. One round of questions maximum before designing; do not interrogate.</p>
+<h2>Platform specs shape the design</h2>
+<p>Design for the primary platform first, then check the others:</p>
+<ul><li>**App icon:** 1024×1024 master, no transparency, keep the mark inside the</li></ul>
+<p>rounded-mask safe area, bold shapes that survive home-screen size.</p>
+<ul><li>**Website/favicon:** must read at 16–32 px; simple silhouette, no fine</li></ul>
+<p>detail or thin lines; deliver 16, 32, 48, 180 and 512 px sizes.</p>
+<ul><li>**Social profile:** circular crop — centre the mark with padding, test the</li></ul>
+<p>circle before delivery, no important detail near the corners.</p>
+<ul><li>**Print and business card:** vector preferred; note CMYK colour shift and</li></ul>
+<p>minimum print size; a raster file is not print-ready, say so.</p>
+<ul><li>**Signage:** legible at distance, high contrast, few words, thick strokes.</li><li>**Merch:** needs a single-colour version that works on fabric.</li></ul>
+<p>Be honest about tool limits. Image generation can misspell names: verify the spelling letter by letter on every option and regenerate or fix any error before showing it. Generated images are raster, not true vector. For simple geometric marks and wordmarks, offer to build a real SVG in code instead; for complex marks, deliver transparent PNG where the tool supports it and state exactly what was delivered (sizes, formats, background).</p>
+<h2>Create three distinct options</h2>
+<ul><li>Produce exactly three options in genuinely different directions — for</li></ul>
+<p>example one minimal/geometric, one bold/characterful, one classic/emblem — matched to the brief, not three recolours of one concept.</p>
+<ul><li>Generate each option as its own square master image so they can be compared</li></ul>
+<p>side by side at the same size.</p>
+<ul><li>Name each one (Option A, B, C with a short direction name), give a one-line</li></ul>
+<p>rationale tied to the brief, and note which platform each suits best.</p>
+<ul><li>Present all three together and ask the user to pick one, mix elements from</li></ul>
+<p>two, or redirect the style. Do not pick for them.</p>
+<h2>Refine the winner</h2>
+<ul><li>Iterate on the chosen direction: shape, spacing, weight, colour.</li><li>Produce colourways: full colour, light-on-dark, dark-on-light and</li></ul>
+<p>single-colour mono.</p>
+<ul><li>Produce lockups: icon only, horizontal (icon + name) and stacked, plus the</li></ul>
+<p>profile-safe circular version when social is a use.</p>
+<ul><li>Deliver an export pack list matched to the platforms named in intake:</li></ul>
+<p>sizes, formats (SVG when built as code, transparent PNG, JPG for social), and which file goes where.</p>
+<h2>Quality gate before showing options</h2>
+<p>Check every option and fix failures before delivery:</p>
+<ul><li>Name spelled exactly right, letter by letter; tagline too.</li><li>Legible at favicon and profile-thumbnail size; silhouette recognisable.</li><li>Works in one colour; contrast passes on light and dark backgrounds.</li><li>Balanced negative space, aligned geometry, no accidental shapes or</li></ul>
+<p>awkward gaps; circular-crop test passed for social use.</p>
+<ul><li>No clip-art clichés (generic swoosh, lightbulb, handshake, globe with</li></ul>
+<p>orbit) unless the user explicitly asked for that symbol.</p>
+<ul><li>Distinct from the competitors and references named in intake.</li></ul>
+<h2>Rights and honesty</h2>
+<ul><li>Design original marks; never copy or closely imitate an existing logo,</li></ul>
+<p>trademark or famous brand identity, even if the user asks for &quot;like X&quot; — take the style lesson, not the mark.</p>
+<ul><li>Tell the user a trademark search is their responsibility before commercial</li></ul>
+<p>use, and that generated logos may not be registrable everywhere.</p>
+<ul><li>Note font licensing: a generated wordmark is artwork, not a licensed font;</li></ul>
+<p>if they need the exact typeface, it must be licensed separately.</p>
+<ul><li>Upload or set the logo anywhere (profile picture, app store, website) only</li></ul>
+<p>after the user approves the exact final file.</p>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+<h2>Alternatives for better results</h2>
+<ul><li>If the user cannot choose, mock the finalists in context — app icon row,</li></ul>
+<p>profile circle, business card — and let the context decide.</p>
+<ul><li>Pair the winning logo with a mini brand kit: palette hex codes, font</li></ul>
+<p>pairing and usage do/don&#x27;ts, so later content stays consistent.</p>
+</article>
+<p>Source:
+<a href="https://github.com/mossen/muse-skills/blob/main/skills/create-logo/SKILL.md">SKILL.md on GitHub</a> ·
+<a href="https://github.com/mossen/muse-skills/tree/main/skills/create-logo">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Design &amp; creator skills</h2><ul><li><a href="../design-critique-polish/">Design critique and polish</a></li><li><a href="../design-taste-art-direction/">Design taste art direction</a></li><li><a href="../frontend-design/">Frontend design</a></li><li><a href="../humanizer-writing/">Humanizer writing</a></li><li><a href="../hyperframes-html-video/">HyperFrames style HTML video</a></li><li><a href="../ig-post/">Instagram post creator</a></li><li><a href="../interactive-architecture-diagrams/">Interactive architecture diagrams</a></li><li><a href="../interactive-prototype/">Interactive prototype</a></li><li><a href="../mobile-app-design/">Mobile app design</a></li><li><a href="../remotion-video/">Remotion video</a></li><li><a href="../ui-ux-design-system/">UI UX design system</a></li><li><a href="../web-interface-audit/">Web interface audit</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Logo creator with three options", "item": "https://mossen.github.io/muse-skills/skills/create-logo/"}]}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

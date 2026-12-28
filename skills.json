@@ -99,6 +99,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill conversation-handoff"
     },
     {
+      "name": "create-logo",
+      "title": "Logo creator with three options",
+      "description": "Create a logo for a business, app or brand: ask the kind, platform and details, then present three logo options to pick from.",
+      "category": "Design & creator",
+      "example_prompt": "Create a logo for my business and give me three options",
+      "inspired_by": "Original to this collection",
+      "page": "https://mossen.github.io/muse-skills/skills/create-logo/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/create-logo",
+      "install_npx": "npx skills add mossen/muse-skills --skill create-logo"
+    },
+    {
       "name": "deep-module-design",
       "title": "Deep module design",
       "description": "Design modules with small interfaces hiding significant complexity so code stays testable and easy to change.",
