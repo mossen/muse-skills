@@ -220,6 +220,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill hyperframes-html-video"
     },
     {
+      "name": "ig-post",
+      "title": "Instagram post creator",
+      "description": "Create an Instagram post, reel or carousel with image or video, caption and hashtags that earns saves, shares and follows.",
+      "category": "Design & creator",
+      "example_prompt": "Make me an Instagram post with caption and hashtags",
+      "inspired_by": "Original to this collection",
+      "page": "https://mossen.github.io/muse-skills/skills/ig-post/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/ig-post",
+      "install_npx": "npx skills add mossen/muse-skills --skill ig-post"
+    },
+    {
       "name": "improve-codebase-architecture",
       "title": "Improve codebase architecture",
       "description": "Scan a codebase for deepening opportunities and present them as a visual report before refactoring, when the user wants architecture improved.",

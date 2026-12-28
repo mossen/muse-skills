@@ -12,7 +12,7 @@
 
 Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
-> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 26 automated tests and offline benchmarks run in CI on every push · trigger matching 87.5% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
+> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 26 automated tests and offline benchmarks run in CI on every push · trigger matching 87.8% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
 
 ![Install Muse Skills](assets/demo.svg)
 
@@ -78,7 +78,7 @@ That’s it. Then ask naturally—for example:
 | If you are… | Try first |
 |---|---|
 | A developer | `diagnosing-bugs`, `code-review-two-axis`, `security-audit-multi-agent`, `test-driven-development` |
-| A creator | `hyperframes-html-video`, `frontend-design`, `design-taste-art-direction`, `humanizer-writing` |
+| A creator | `ig-post`, `hyperframes-html-video`, `frontend-design`, `humanizer-writing` |
 | A founder/product builder | `grill-me-plan-stress-test`, `to-prd-spec`, `brainstorming-design-first`, `last30days-research` |
 | A Muse power user | `find-and-vet-skills`, `skill-creator-evals`, `conversation-handoff`, `continuous-learning-instincts` |
 
@@ -143,6 +143,7 @@ Every skill in this repository must:
 | [`remotion-video`](skills/remotion-video/SKILL.md) | “Make a templated video with captions in Remotion” | remotion-dev/skills remotion-best-practices |
 | [`interactive-architecture-diagrams`](skills/interactive-architecture-diagrams/SKILL.md) | “Turn this system into an interactive diagram” | tt-a1i/archify |
 | [`humanizer-writing`](skills/humanizer-writing/SKILL.md) | “Humanize this text, keep my voice” | blader/humanizer |
+| [`ig-post`](skills/ig-post/SKILL.md) | “Make me an Instagram post with caption and hashtags” | Original to this collection |
 
 ### Product, research & growth
 

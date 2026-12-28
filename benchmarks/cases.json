@@ -78,6 +78,10 @@
       "expected": "hyperframes-html-video"
     },
     {
+      "prompt": "Make me an Instagram post with caption and hashtags",
+      "expected": "ig-post"
+    },
+    {
       "prompt": "Scan this codebase for architecture improvements",
       "expected": "improve-codebase-architecture"
     },
