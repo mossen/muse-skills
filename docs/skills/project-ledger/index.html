@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project ledger: one project, one truth skill for Muse | Muse Skills</title>
+<meta name="description" content="Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/skills/project-ledger/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/project-ledger/">
+<meta property="og:title" content="Project ledger: one project, one truth skill for Muse | Muse Skills">
+<meta property="og:description" content="Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<div class="group" style="color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin-top:18px">Productivity &amp; everyday</div>
+<h1>Project ledger: one project, one truth</h1>
+<p class="lede">Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes.</p>
+<div class="meta"><span><code>project-ledger</code></span>
+<span>Try saying: “Start a project ledger for this and keep it updated across chats”</span>
+<span>Inspired by Original to this collection</span>
+<span>MIT licensed</span></div>
+</section>
+<section class="install" style="margin-top:26px">
+<div class="box"><h2>Install in Muse</h2>
+<pre>Install the project-ledger skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/project-ledger/SKILL.md and skills/project-ledger/skill.yaml first, check them for anything unsafe, then copy the skills/project-ledger folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.</pre>
+<button class="copy" data-copy="Install the project-ledger skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/project-ledger/SKILL.md and skills/project-ledger/skill.yaml first, check them for anything unsafe, then copy the skills/project-ledger folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.">Copy install prompt</button></div>
+<div class="box"><h2>Install with npx</h2>
+<pre>npx skills add mossen/muse-skills --skill project-ledger</pre>
+<button class="copy" data-copy="npx skills add mossen/muse-skills --skill project-ledger">Copy npx command</button></div>
+</section>
+<article class="doc">
+<p>Long projects outlive a single conversation. Context gets compacted, work splits across chats, subagents and scheduled runs, and decisions end up scattered across summaries and memory. This skill keeps one structured, versioned ledger per project so every chat reads the same truth instead of reconstructing state from memory and hoping.</p>
+<p>Try saying: &quot;Start a project ledger for this and keep it updated across chats.&quot;</p>
+<h2>The ledger</h2>
+<p>One folder per project, by default <code>~/workspace/projects/&lt;slug&gt;/</code>, holding:</p>
+<ul><li><code>ledger.yaml</code> — the machine-readable record (the source of truth).</li><li><code>LEDGER.md</code> — a human-readable rendering of the same record.</li></ul>
+<p>The schema has seven parts:</p>
+<ul><li><code>project</code>, <code>goal</code>, <code>status</code> (<code>active</code>, <code>paused</code> or <code>done</code>).</li><li><code>constraints</code> — hard rules. Each carries <code>rule</code>, <code>set_by</code>, <code>date</code> and</li></ul>
+<p><code>source</code> (the user&#x27;s words or a message reference). Provenance is required; a constraint without a source is a guess.</p>
+<ul><li><code>decisions</code> — <code>choice</code>, <code>alternatives</code> considered, <code>decided_by</code>, <code>date</code>,</li></ul>
+<p>and whether the decision is <code>reversible</code>.</p>
+<ul><li><code>state</code> — current facts that change: head commit, live URLs, versions,</li></ul>
+<p>counts. Every entry carries <code>value</code>, <code>verified_at</code> and <code>how</code> (the command or URL that proved it). State without evidence does not go in.</p>
+<ul><li><code>open_items</code> — <code>task</code>, <code>owner</code> (<code>user</code> or <code>agent</code>), <code>blocked_by</code> and</li></ul>
+<p><code>next_step</code>.</p>
+<ul><li><code>approvals</code> — <code>what</code> was approved, its <code>scope</code>, <code>date</code> and <code>expires</code>.</li></ul>
+<p>An approval covers exactly its scope and nothing wider.</p>
+<ul><li><code>log</code> — append-only entries: <code>at</code>, <code>actor</code> (which chat, agent or the</li></ul>
+<p>user), <code>change</code>, and <code>evidence</code> (commit, URL or file).</p>
+<p>Tooling for the format — template, renderer and validator, standard library only — lives in the <code>ledger/</code> folder of the muse-skills repository: https://github.com/mossen/muse-skills/tree/main/ledger</p>
+<h2>Before starting work on a known project</h2>
+<p>1. Find the project&#x27;s ledger and read it first, before searching memory or chat history. If the user names a project and no ledger exists, offer to create one; do not silently start a second record of the same project. 2. Treat constraints as binding. If the current request conflicts with a recorded constraint, flag the conflict and ask — never silently violate the constraint, and never silently ignore the new request. If the user overrides a constraint, record the override as a new decision and update the constraint with its new provenance. 3. Check <code>state</code> for drift before relying on it: if the ledger says the repo head is commit X, verify the live head. If reality has moved, report the drift, update the ledger with the verified value, and log who or what changed it if known. Never assume the ledger is current, and never assume it is wrong — verify. 4. Respect open items and approvals: do not redo finished work, do not start blocked work without naming the blocker, and do not treat an old approval as covering new scope.</p>
+<h2>After finishing a unit of work</h2>
+<p>1. Append a log entry: timestamp, actor, what changed, evidence. The log is append-only; correct mistakes with a new entry, never by rewriting history. 2. Update <code>state</code> with verified facts only, each with <code>verified_at</code> and <code>how</code>. A plan, an intention or a queued task is not state. Never record work as done before its evidence exists — a commit hash, a live URL returning 200, a test run&#x27;s output. 3. Close open items that finished, open new ones the work created, and record any new decision or constraint with provenance. 4. Re-render <code>LEDGER.md</code> from <code>ledger.yaml</code> so the two never disagree, and run the validator if it is available. Fix schema errors before finishing; report stale-state warnings instead of hiding them. 5. Keep the update small. The agent does the writing; the user only approves. If updating the ledger takes longer than the work, the schema is being misused — record decisions, constraints and verified state, not a diary.</p>
+<h2>After compaction or in a new chat</h2>
+<p>Rebuild context from the ledger first: goal, constraints, latest state, open items, last log entries. That should take under a minute and replaces memory archaeology. Use memory search only to fill gaps the ledger does not cover, and when memory and the ledger disagree, say so and verify against reality rather than picking the more convenient one.</p>
+<h2>Creating a ledger</h2>
+<ul><li>Seed it only with verified facts. Unknowns become open items, not</li></ul>
+<p>invented values. Mark anything unconfirmed as such in <code>how</code>.</p>
+<ul><li>Ask the user to confirm the constraints and decisions you extracted;</li></ul>
+<p>they are the authority on what they actually decided.</p>
+<ul><li>One ledger per project. If two ledgers for the same project appear,</li></ul>
+<p>merge them explicitly and log the merge.</p>
+<h2>Honesty rules</h2>
+<ul><li>Never backdate, never invent provenance, never record an approval the</li></ul>
+<p>user did not give.</p>
+<ul><li>Stale state is labelled stale, not quietly trusted.</li><li>The ledger is the user&#x27;s record: show it, export it or delete it on</li></ul>
+<p>request, and never put secrets or credentials in it.</p>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+</article>
+<p>Source:
+<a href="https://github.com/mossen/muse-skills/blob/main/skills/project-ledger/SKILL.md">SKILL.md on GitHub</a> ·
+<a href="https://github.com/mossen/muse-skills/tree/main/skills/project-ledger">skill folder</a></p>
+<nav class="related" aria-label="Related skills"><h2>More Productivity &amp; everyday skills</h2><ul><li><a href="../career-ops-job-search/">Career ops job search</a></li><li><a href="../caveman-terse-mode/">Caveman terse mode</a></li><li><a href="../continuous-learning-instincts/">Continuous learning instincts</a></li><li><a href="../conversation-handoff/">Conversation handoff</a></li><li><a href="../teach-me-workspace/">Teach me in the workspace</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Project ledger: one project, one truth", "item": "https://mossen.github.io/muse-skills/skills/project-ledger/"}]}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

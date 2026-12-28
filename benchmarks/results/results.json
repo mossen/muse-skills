@@ -3,18 +3,18 @@
   "note": "Baseline for the collection as committed; rerun after changes and compare.",
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
-    "skill_count": 42,
-    "total_bytes": 93028,
-    "total_estimated_tokens": 23246,
+    "skill_count": 43,
+    "total_bytes": 99275,
+    "total_estimated_tokens": 24801,
     "per_skill_bytes": {
       "min": 1722,
-      "median": 1967.0,
+      "median": 1973,
       "max": 6460
     },
     "description_chars": {
       "min": 100,
-      "median": 118.0,
-      "max": 153
+      "median": 118,
+      "max": 198
     },
     "per_skill": [
       {
@@ -250,6 +250,14 @@
         "description_chars": 122
       },
       {
+        "skill": "project-ledger",
+        "skill_md_bytes": 5908,
+        "skill_yaml_bytes": 339,
+        "total_bytes": 6247,
+        "estimated_tokens": 1555,
+        "description_chars": 198
+      },
+      {
         "skill": "react-performance",
         "skill_md_bytes": 1798,
         "skill_yaml_bytes": 240,
@@ -357,11 +365,11 @@
   },
   "trigger": {
     "method": "IDF-weighted keyword overlap of prompt vs name+title+description (lexical proxy, not LLM routing)",
-    "positive_cases": 42,
+    "positive_cases": 43,
     "negative_cases": 12,
-    "top1_accuracy": 0.881,
+    "top1_accuracy": 0.8837,
     "top3_accuracy": 1.0,
-    "mean_keyword_coverage": 0.6071,
+    "mean_keyword_coverage": 0.613,
     "negative_false_positive_rate": 0.1667,
     "no_match_threshold": 0.2,
     "misses": [
@@ -377,7 +385,7 @@
         "prompt": "Diagnose this bug properly before fixing",
         "expected": "diagnosing-bugs",
         "top1": "test-driven-development",
-        "top1_score": 0.4638,
+        "top1_score": 0.464,
         "expected_rank": 3,
         "keyword_coverage": 0.25
       },
@@ -385,7 +393,7 @@
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2071,
+        "top1_score": 0.2094,
         "expected_rank": 2,
         "keyword_coverage": 0.0
       },
@@ -393,7 +401,7 @@
         "prompt": "Make this React page faster and prove it",
         "expected": "react-performance",
         "top1": "design-taste-art-direction",
-        "top1_score": 0.1875,
+        "top1_score": 0.1876,
         "expected_rank": 3,
         "keyword_coverage": 0.2
       },
@@ -401,7 +409,7 @@
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5188,
+        "top1_score": 0.5187,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       }
@@ -423,7 +431,7 @@
         "prompt": "Research this across Reddit, X, YouTube and GitHub",
         "expected": "agent-reach-research",
         "top1": "agent-reach-research",
-        "top1_score": 0.3751,
+        "top1_score": 0.3659,
         "expected_rank": 1,
         "keyword_coverage": 0.2
       },
@@ -455,7 +463,7 @@
         "prompt": "Review this diff against the spec and standards",
         "expected": "code-review-two-axis",
         "top1": "code-review-two-axis",
-        "top1_score": 0.811,
+        "top1_score": 0.8109,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -471,9 +479,17 @@
         "prompt": "Learn from this session and save the lesson",
         "expected": "continuous-learning-instincts",
         "top1": "continuous-learning-instincts",
-        "top1_score": 0.4872,
+        "top1_score": 0.4873,
         "expected_rank": 1,
         "keyword_coverage": 0.25
+      },
+      {
+        "prompt": "Write a handoff so another agent can continue",
+        "expected": "conversation-handoff",
+        "top1": "conversation-handoff",
+        "top1_score": 0.787,
+        "expected_rank": 1,
+        "keyword_coverage": 0.8
       },
       {
         "prompt": "Create a logo for my business and give me three options",
@@ -484,18 +500,10 @@
         "keyword_coverage": 1.0
       },
       {
-        "prompt": "Write a handoff so another agent can continue",
-        "expected": "conversation-handoff",
-        "top1": "conversation-handoff",
-        "top1_score": 0.7869,
-        "expected_rank": 1,
-        "keyword_coverage": 0.8
-      },
-      {
         "prompt": "Design a clean interface for this module",
         "expected": "deep-module-design",
         "top1": "deep-module-design",
-        "top1_score": 0.4578,
+        "top1_score": 0.458,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -519,7 +527,7 @@
         "prompt": "Diagnose this bug properly before fixing",
         "expected": "diagnosing-bugs",
         "top1": "test-driven-development",
-        "top1_score": 0.4638,
+        "top1_score": 0.464,
         "expected_rank": 3,
         "keyword_coverage": 0.25
       },
@@ -535,7 +543,7 @@
         "prompt": "Find a skill for X and check it is safe",
         "expected": "find-and-vet-skills",
         "top1": "find-and-vet-skills",
-        "top1_score": 0.7147,
+        "top1_score": 0.7149,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -543,7 +551,7 @@
         "prompt": "Redesign this landing page so it does not look generic",
         "expected": "frontend-design",
         "top1": "frontend-design",
-        "top1_score": 0.6448,
+        "top1_score": 0.6449,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -551,7 +559,7 @@
         "prompt": "Grill me on this business plan",
         "expected": "grill-me-plan-stress-test",
         "top1": "grill-me-plan-stress-test",
-        "top1_score": 0.6504,
+        "top1_score": 0.6505,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -559,7 +567,7 @@
         "prompt": "Grill this design against our project docs",
         "expected": "grill-with-docs",
         "top1": "grill-with-docs",
-        "top1_score": 0.6797,
+        "top1_score": 0.6768,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -567,7 +575,7 @@
         "prompt": "Humanize this text, keep my voice",
         "expected": "humanizer-writing",
         "top1": "humanizer-writing",
-        "top1_score": 0.7436,
+        "top1_score": 0.7389,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -575,7 +583,7 @@
         "prompt": "Make a 15 second promo video from this script",
         "expected": "hyperframes-html-video",
         "top1": "hyperframes-html-video",
-        "top1_score": 0.3073,
+        "top1_score": 0.3075,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -591,7 +599,7 @@
         "prompt": "Scan this codebase for architecture improvements",
         "expected": "improve-codebase-architecture",
         "top1": "improve-codebase-architecture",
-        "top1_score": 0.7279,
+        "top1_score": 0.728,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -599,7 +607,7 @@
         "prompt": "Turn this system into an interactive diagram",
         "expected": "interactive-architecture-diagrams",
         "top1": "interactive-architecture-diagrams",
-        "top1_score": 0.7245,
+        "top1_score": 0.7247,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -615,7 +623,7 @@
         "prompt": "Triage these bug reports into ready briefs",
         "expected": "issue-triage",
         "top1": "issue-triage",
-        "top1_score": 0.8224,
+        "top1_score": 0.8225,
         "expected_rank": 1,
         "keyword_coverage": 0.8333
       },
@@ -623,7 +631,7 @@
         "prompt": "Use Karpathy principles for this code change",
         "expected": "karpathy-coding-principles",
         "top1": "karpathy-coding-principles",
-        "top1_score": 0.5466,
+        "top1_score": 0.5463,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -647,15 +655,23 @@
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2071,
+        "top1_score": 0.2094,
         "expected_rank": 2,
         "keyword_coverage": 0.0
+      },
+      {
+        "prompt": "Start a project ledger for this and keep it updated across chats",
+        "expected": "project-ledger",
+        "top1": "project-ledger",
+        "top1_score": 0.8436,
+        "expected_rank": 1,
+        "keyword_coverage": 0.8571
       },
       {
         "prompt": "Make this React page faster and prove it",
         "expected": "react-performance",
         "top1": "design-taste-art-direction",
-        "top1_score": 0.1875,
+        "top1_score": 0.1876,
         "expected_rank": 3,
         "keyword_coverage": 0.2
       },
@@ -671,7 +687,7 @@
         "prompt": "Make a templated video with captions in Remotion",
         "expected": "remotion-video",
         "top1": "remotion-video",
-        "top1_score": 0.7814,
+        "top1_score": 0.7816,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -679,7 +695,7 @@
         "prompt": "Run a security audit on this project",
         "expected": "security-audit-multi-agent",
         "top1": "security-audit-multi-agent",
-        "top1_score": 0.5328,
+        "top1_score": 0.5396,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -687,7 +703,7 @@
         "prompt": "Review, QA in the browser, then prepare to ship",
         "expected": "ship-review-browser-qa",
         "top1": "ship-review-browser-qa",
-        "top1_score": 0.6448,
+        "top1_score": 0.6449,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -695,7 +711,7 @@
         "prompt": "Create a skill for this workflow and test it",
         "expected": "skill-creator-evals",
         "top1": "skill-creator-evals",
-        "top1_score": 0.7001,
+        "top1_score": 0.7004,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -703,7 +719,7 @@
         "prompt": "Take this feature from spec to ship",
         "expected": "spec-to-ship-lifecycle",
         "top1": "spec-to-ship-lifecycle",
-        "top1_score": 0.4638,
+        "top1_score": 0.464,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -719,7 +735,7 @@
         "prompt": "Build this feature test first",
         "expected": "test-driven-development",
         "top1": "test-driven-development",
-        "top1_score": 0.6816,
+        "top1_score": 0.6821,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -735,7 +751,7 @@
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5188,
+        "top1_score": 0.5187,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       },
@@ -751,7 +767,7 @@
         "prompt": "Audit this interface for usability and accessibility",
         "expected": "web-interface-audit",
         "top1": "web-interface-audit",
-        "top1_score": 0.7319,
+        "top1_score": 0.732,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       }
@@ -760,8 +776,8 @@
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 49.57,
-    "index_build_ms": 4.83,
-    "install_copy_ms": 12.02
+    "validation_ms": 50.41,
+    "index_build_ms": 4.22,
+    "install_copy_ms": 9.84
   }
 }

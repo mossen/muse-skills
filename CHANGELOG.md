@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `project-ledger`, an original skill plus `ledger/` tooling: one structured record per project (binding constraints with provenance, decisions, verified state with evidence, open items, scoped approvals, append-only log) that every chat reads first and updates last, with drift detection, a template, a renderer (`ledger.yaml` to `LEDGER.md`) and a validator (schema, provenance, stale-state and expired-approval warnings) — standard library only, with tests.
 - Added `create-logo`, an original logo skill: intake questions on logo kind, platform and details, platform specs (app icon, favicon, social crop, print, signage, merch), exactly three distinct options to pick from, winner refinement with colourways and lockups, a quality gate, and trademark/font-licensing honesty.
 - Added `ig-post`, an original Instagram content skill: research-first post, reel and carousel creation with hook, media production, caption and hashtag system, a scored quality gate, approval before publishing, and a measure-and-learn loop.
 

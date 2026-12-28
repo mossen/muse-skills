@@ -12,7 +12,7 @@
 
 Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
-> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 26 automated tests and offline benchmarks run in CI on every push · trigger matching 88.1% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
+> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 40 automated tests and offline benchmarks run in CI on every push · trigger matching 88.4% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
 
 ![Install Muse Skills](assets/demo.svg)
 
@@ -80,7 +80,7 @@ That’s it. Then ask naturally—for example:
 | A developer | `diagnosing-bugs`, `code-review-two-axis`, `security-audit-multi-agent`, `test-driven-development` |
 | A creator | `ig-post`, `create-logo`, `hyperframes-html-video`, `frontend-design`, `humanizer-writing` |
 | A founder/product builder | `grill-me-plan-stress-test`, `to-prd-spec`, `brainstorming-design-first`, `last30days-research` |
-| A Muse power user | `find-and-vet-skills`, `skill-creator-evals`, `conversation-handoff`, `continuous-learning-instincts` |
+| A Muse power user | `project-ledger`, `find-and-vet-skills`, `skill-creator-evals`, `conversation-handoff`, `continuous-learning-instincts` |
 
 ## Why native matters
 
@@ -162,11 +162,22 @@ Every skill in this repository must:
 
 | Skill | Try saying | Inspired by |
 |---|---|---|
+| [`project-ledger`](skills/project-ledger/SKILL.md) | “Start a project ledger for this and keep it updated across chats” | Original to this collection |
 | [`conversation-handoff`](skills/conversation-handoff/SKILL.md) | “Write a handoff so another agent can continue” | mattpocock/skills handoff |
 | [`continuous-learning-instincts`](skills/continuous-learning-instincts/SKILL.md) | “Learn from this session and save the lesson” | affaan-m/ECC continuous-learning-v2 |
 | [`teach-me-workspace`](skills/teach-me-workspace/SKILL.md) | “Teach me this step by step with practice” | mattpocock/skills teach |
 | [`career-ops-job-search`](skills/career-ops-job-search/SKILL.md) | “Score this job against my CV” | career-ops-hq/career-ops |
 | [`caveman-terse-mode`](skills/caveman-terse-mode/SKILL.md) | “Caveman mode, be brief” | JuliusBrussee/caveman |
+
+## Project ledger
+
+Long projects outlive one conversation: context compacts, work splits across
+chats, and decisions scatter. The [`project-ledger`](skills/project-ledger/SKILL.md)
+skill keeps one structured record per project — binding constraints with
+provenance, decisions, verified state, open items, approvals and an
+append-only log — that every chat reads first and updates last, with drift
+checks against reality. The format, template, renderer and validator
+(standard library only) live in [`ledger/`](ledger/README.md).
 
 ## How skills are selected
 

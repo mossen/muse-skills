@@ -30,12 +30,12 @@
       "expected": "continuous-learning-instincts"
     },
     {
-      "prompt": "Create a logo for my business and give me three options",
-      "expected": "create-logo"
-    },
-    {
       "prompt": "Write a handoff so another agent can continue",
       "expected": "conversation-handoff"
+    },
+    {
+      "prompt": "Create a logo for my business and give me three options",
+      "expected": "create-logo"
     },
     {
       "prompt": "Design a clean interface for this module",
@@ -116,6 +116,10 @@
     {
       "prompt": "Ponytail mode, smallest working solution",
       "expected": "ponytail-minimal-code"
+    },
+    {
+      "prompt": "Start a project ledger for this and keep it updated across chats",
+      "expected": "project-ledger"
     },
     {
       "prompt": "Make this React page faster and prove it",

@@ -1,0 +1,53 @@
+# Project ledger template. Copy to ~/workspace/projects/<slug>/ledger.yaml,
+# replace the example values with verified facts, then render and validate:
+#   python3 ledger/render_ledger.py ~/workspace/projects/<slug>/ledger.yaml
+#   python3 ledger/validate_ledger.py ~/workspace/projects/<slug>/ledger.yaml
+#
+# Rules: constraints and decisions need provenance (who, when, source).
+# State entries need evidence (verified_at + how). Unknowns become open
+# items, never invented values. The log is append-only. No secrets here.
+
+project: "Example project"
+goal: "One line: what done looks like"
+status: active
+
+constraints:
+  - rule: "Public copy must not use a fixed count that will go stale"
+    set_by: "Project owner"
+    date: 2026-01-01
+    source: "Owner instruction in chat, quoted or referenced here"
+
+decisions:
+  - choice: "Ship the smallest version first"
+    alternatives: "Big launch; wait for a platform feature"
+    decided_by: "Project owner"
+    date: 2026-01-01
+    reversible: true
+
+state:
+  repo_head:
+    value: "abc1234"
+    verified_at: 2026-01-01
+    how: "git log -1 on the live repository"
+  live_url:
+    value: "https://example.com/"
+    verified_at: 2026-01-01
+    how: "Fetched the URL and checked it returns 200"
+
+open_items:
+  - task: "Decide the next milestone"
+    owner: user
+    blocked_by: ""
+    next_step: "Owner picks from the options in the latest log entry"
+
+approvals:
+  - what: "Push to the main branch"
+    scope: "This feature only; not releases or settings"
+    date: 2026-01-01
+    expires: ""
+
+log:
+  - at: 2026-01-01
+    actor: "agent (main chat)"
+    change: "Created the ledger from verified facts"
+    evidence: "This file; template from the muse-skills ledger/ folder"

@@ -330,6 +330,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill ponytail-minimal-code"
     },
     {
+      "name": "project-ledger",
+      "title": "Project ledger: one project, one truth",
+      "description": "Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes.",
+      "category": "Productivity & everyday",
+      "example_prompt": "Start a project ledger for this and keep it updated across chats",
+      "inspired_by": "Original to this collection",
+      "page": "https://mossen.github.io/muse-skills/skills/project-ledger/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/project-ledger",
+      "install_npx": "npx skills add mossen/muse-skills --skill project-ledger"
+    },
+    {
       "name": "react-performance",
       "title": "React performance",
       "description": "Apply prioritised React and Next.js performance rules covering waterfalls, bundle size, re-renders and data fetching.",
