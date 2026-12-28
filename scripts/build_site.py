@@ -457,11 +457,15 @@ Claude Code, Cursor, Codex and other agents.</p>
             s["description"], f"{BASE}/skills/{s['name']}/", body, depth=2), encoding="utf-8")
 
     urls = [BASE + "/"] + [f"{BASE}/skills/{s['name']}/" for s in skills]
-    (DOCS / "sitemap.xml").write_text(
+    sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n",
-        encoding="utf-8")
+        + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    (DOCS / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    # Extra addresses to submit when Search Console cannot read sitemap.xml.
+    (DOCS / "sitemap").mkdir(exist_ok=True)
+    (DOCS / "sitemap" / "sitemap.xml").write_text(sitemap, encoding="utf-8")
+    (DOCS / "sitemap.txt").write_text("".join(f"{u}\n" for u in urls), encoding="utf-8")
     (DOCS / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     llms = ["# Muse Skills", "",

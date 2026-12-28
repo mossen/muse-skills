@@ -250,6 +250,14 @@ class TestCatalogueSite(unittest.TestCase):
                 self.assertIn(f"<loc>{self.BASE}/skills/{skill.name}/</loc>", sitemap)
                 self.assertIn(f"({self.BASE}/skills/{skill.name}/)", llms)
 
+    def test_alternate_sitemaps_match_the_main_one(self):
+        sitemap = (self.DOCS / "sitemap.xml").read_text(encoding="utf-8")
+        urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
+        text = (self.DOCS / "sitemap.txt").read_text(encoding="utf-8")
+        self.assertEqual(text.splitlines(), urls)
+        nested = (self.DOCS / "sitemap" / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertEqual(nested, sitemap)
+
     def test_build_site_regenerates_committed_docs(self):
         # build_site.py embeds no timestamps, so a rebuild in a temp copy
         # must reproduce the committed generated files byte for byte.
