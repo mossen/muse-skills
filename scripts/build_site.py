@@ -312,7 +312,7 @@ def page(title, description, canonical, body, depth=0, not_found=False):
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="{prefix}">Muse <span>Skills</span></a>
-<nav><a href="{prefix}#catalogue">Catalogue</a><a href="{REPO}">GitHub</a>
+<nav><a href="{prefix}#catalogue">Catalogue</a><a href="{prefix}guides/install-muse-skills/">Guides</a><a href="{REPO}">GitHub</a>
 <a href="{REPO}/blob/main/CONTRIBUTING.md">Contribute</a></nav>
 </div></header>
 {body}
@@ -320,11 +320,152 @@ def page(title, description, canonical, body, depth=0, not_found=False):
 <p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
 <a href="{REPO}">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
 <code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="{prefix}guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="{prefix}guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="{prefix}guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
 </div></footer>
 <script src="{prefix}assets/app.js"></script>
 </body>
 </html>
 """
+
+GUIDES = [
+    {
+        "slug": "install-muse-skills",
+        "title": "How to install Muse skills",
+        "description": "Install native skills in Meta's Muse agent with one copy-paste prompt, or in Claude Code, Cursor and Codex with npx skills add. Step by step, with safety checks.",
+        "body": """## The short answer
+
+There are two ways to install skills from this collection, and both take about a minute.
+
+- In Muse (Meta's personal AI agent): paste one install prompt into a chat. Muse reads each skill first, checks it for anything unsafe, copies it into `~/workspace/custom-skills/`, and verifies it can find the skill with skill search.
+- In Claude Code, Cursor, Codex and other agents that support the Agent Skills format: run `npx skills add mossen/muse-skills`.
+
+## Install in Muse, step by step
+
+- Open the [catalogue](https://mossen.github.io/muse-skills/) and pick a skill, for example the [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) or [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/).
+- Copy the install prompt from that skill's page (or the install-all prompt on the homepage).
+- Paste it into a Muse chat and send it. The prompt tells Muse to read `SKILL.md` and `skill.yaml` first, check for anything unsafe, copy the folder into `~/workspace/custom-skills/` without deleting your existing skills, and verify discovery with skill search.
+- Ask for the task in plain words, for example the "try saying" example on the skill page. Muse loads the matching skill on demand; skills are not plugins and there is no marketplace step.
+
+## Install with npx
+
+- All skills: `npx skills add mossen/muse-skills`
+- One skill: `npx skills add mossen/muse-skills --skill ig-post`
+- List first: `npx skills add mossen/muse-skills --list`
+
+Folder and frontmatter names are standard kebab-case, so the npx route works in agents that follow the Agent Skills format.
+
+## What gets installed
+
+Each skill is exactly two files: `SKILL.md` (the instructions Muse follows) and `skill.yaml` (name, title, description). There are no scripts, no binaries and no copied imports in this collection, and every skill is MIT licensed, so you can read everything before it runs. See [Are community Muse skills safe?](https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/) for the checks worth doing on any collection, including this one.
+
+## Updating
+
+Re-run the same install prompt or npx command. Both fetch the latest `main`, so updates overwrite the old copies. A versioned release ZIP is also published on GitHub for manual or offline installs; it is a frozen snapshot and does not auto-update.
+""",
+    },
+    {
+        "slug": "native-vs-paste-in-chat",
+        "title": "Native Muse skills vs paste-in-chat",
+        "description": "Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.",
+        "body": """## The short answer
+
+Many Muse skill catalogues tell you to copy a skill's text and paste it into a chat. That works for a one-off, but the instructions live and die inside that conversation. A native Muse skill is installed as a folder (`SKILL.md` plus `skill.yaml`) under `~/workspace/custom-skills/`, is discovered by skill search when your request matches, and keeps working across chats, side chats and scheduled runs.
+
+## Side by side
+
+| | Paste in chat | Native skill (this collection) |
+| --- | --- | --- |
+| Setup | Copy text into every new chat | One install prompt, once |
+| Triggering | Only while the text is in context | Skill search loads it when the task matches |
+| Updates | Re-paste and hope you got the new version | Re-run the install; latest main overwrites |
+| Safety review | You eyeball a wall of text | Muse audits the files before copying; two files per skill, no scripts or binaries |
+| Approval gates | Whatever the pasted text remembers to say | Built into every skill: vet first, wait for explicit approval before posting, pushing, purchasing or connecting |
+| Portability | Muse chat only | Also installs with `npx skills add` in Claude Code, Cursor, Codex and other Agent Skills tools |
+
+## When paste-in-chat is fine
+
+Trying an idea once, or using a skill from a catalogue that has no native install route. Just treat pasted instructions like any third-party text: read them first, and check for shell commands, credential requests or hidden instructions. The [safety guide](https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/) lists what to look for.
+
+## When native matters
+
+Anything you will use twice. A skill like [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/) only works because it is there in every chat, reading the same ledger. The [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) carries its approval-before-publishing gate every time, not just in the chat where you pasted it.
+
+## Install the native way
+
+Follow [How to install Muse skills](https://mossen.github.io/muse-skills/guides/install-muse-skills/) — one prompt in Muse, or `npx skills add mossen/muse-skills` elsewhere. Browse the [catalogue](https://mossen.github.io/muse-skills/) first if you want to see what is available.
+""",
+    },
+    {
+        "slug": "are-muse-skills-safe",
+        "title": "Are community Muse skills safe?",
+        "description": "How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.",
+        "body": """## The short answer
+
+A skill is instructions your agent will follow, so treat community skills like untrusted code until you have read them. The good news: a well-formed skill is short, readable text. Five checks catch almost everything.
+
+## The five checks
+
+- Files: a skill should be `SKILL.md` plus metadata such as `skill.yaml`. Be wary of bundled scripts, binaries, installers or archives you cannot read. In this collection every skill folder contains exactly those two files — no scripts, no binaries, no copied imports.
+- Credentials: a skill should never ask you to paste API keys, passwords or tokens into chat, and should not send your data to unknown servers. If it needs a service, it should use a proper connector or secure vault flow.
+- Approval gates: before posting publicly, pushing code, purchasing, deploying, or installing and connecting other tools, the skill should stop and wait for your explicit approval. Every skill here vets any API or MCP server it finds (publisher, code and docs, access needed, where data goes), tells you what it found, and waits for approval before installing, connecting or building anything.
+- Licence and provenance: check the licence covers the skill text, and that adapted work credits its source. This collection is MIT licensed original rewrites, with upstream projects credited in the README and `skills.json`.
+- Tests and transparency: look for a validator, tests in CI, and a public catalogue you can read before installing. This repo runs its test suite and benchmarks in CI on every push, and every skill page shows the full `SKILL.md`.
+
+## How the install prompt protects you
+
+The Muse install prompt in this collection tells Muse to read each `SKILL.md` and `skill.yaml` first and check for anything unsafe before copying anything into `~/workspace/custom-skills/`. That audit step is the point: installation is reviewed, not blind. See [How to install Muse skills](https://mossen.github.io/muse-skills/guides/install-muse-skills/).
+
+## Red flags in any catalogue
+
+- Skills that run shell commands without explaining why
+- Instructions to disable safety checks or approval prompts
+- No licence, or mixed licences with no per-skill attribution
+- Thousands of imported skills with no curation, tests or review
+- Pressure to install everything at once instead of one skill at a time
+
+## Start with one
+
+Pick a single skill from the [catalogue](https://mossen.github.io/muse-skills/) — [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/) or the [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) are good first installs — read its page, install it, and watch how it behaves before adding more.
+""",
+    },
+]
+
+
+def skill_faq(s):
+    """FAQ entries for a skill page: install, safety, and what it produces."""
+    try_line = f' Try saying: \u201c{s["try"]}\u201d.' if s["try"] else ""
+    return [
+        (f"How do I install the {s['title']} skill in Muse?",
+         f"Copy the install prompt on this page and paste it into a Muse chat. Muse reads "
+         f"skills/{s['name']}/SKILL.md and skill.yaml first, checks them for anything unsafe, copies "
+         f"the folder into ~/workspace/custom-skills/ without deleting your existing skills, and "
+         f"verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other "
+         f"Agent Skills tools, run: npx skills add mossen/muse-skills --skill {s['name']}. "
+         f"Full walkthrough: {BASE}/guides/install-muse-skills/"),
+        (f"Is the {s['name']} skill safe to install?",
+         "The skill folder contains exactly two readable files, SKILL.md and skill.yaml — no scripts, "
+         "no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before "
+         "posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse "
+         "vets what it found, tells you, and waits for your explicit approval. "
+         f"See {BASE}/guides/are-muse-skills-safe/ for the checks to run on any community skill."),
+        (f"What does the {s['title']} skill do?",
+         s["description"] + try_line),
+    ]
+
+
+def faq_section(faqs, heading="Frequently asked questions"):
+    items = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in faqs)
+    schema = json_ld({
+        "@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in faqs],
+    })
+    return f'<section class="doc faq"><h2>{esc(heading)}</h2>{items}</section>' + chr(10) + schema
+
 
 
 def build():
@@ -390,6 +531,14 @@ Claude Code, Cursor, Codex and other agents.</p>
 <button class="copy" data-copy="npx skills add mossen/muse-skills">Copy npx command</button></div>
 </div>
 </section>
+<section class="doc" style="padding-bottom:28px">
+<h2>Guides</h2>
+<ul>
+<li><a href="guides/install-muse-skills/">How to install Muse skills</a> — one prompt in Muse, or npx elsewhere.</li>
+<li><a href="guides/native-vs-paste-in-chat/">Native Muse skills vs paste-in-chat</a> — why installed skills beat pasted text.</li>
+<li><a href="guides/are-muse-skills-safe/">Are community Muse skills safe?</a> — the five checks before you install.</li>
+</ul>
+</section>
 <section class="tools" id="catalogue">
 <h2 class="sr-only">Skill catalogue</h2>
 <input class="search" id="q" type="search" placeholder="Search skills — try “security”, “video”, “grill me”…" aria-label="Search skills">
@@ -449,6 +598,7 @@ Claude Code, Cursor, Codex and other agents.</p>
 <p>Source:
 <a href="{REPO}/blob/main/skills/{s['name']}/SKILL.md">SKILL.md on GitHub</a> ·
 <a href="{REPO}/tree/main/skills/{s['name']}">skill folder</a></p>
+{faq_section(skill_faq(s))}
 <nav class="related" aria-label="Related skills"><h2>More {esc(s['group'])} skills</h2><ul>{related}</ul></nav>
 </main>
 {crumbs}"""
@@ -456,7 +606,46 @@ Claude Code, Cursor, Codex and other agents.</p>
             f"{s['title']} skill for Muse | Muse Skills",
             s["description"], f"{BASE}/skills/{s['name']}/", body, depth=2), encoding="utf-8")
 
-    urls = [BASE + "/"] + [f"{BASE}/skills/{s['name']}/" for s in skills]
+    if (DOCS / "guides").exists():
+        shutil.rmtree(DOCS / "guides")
+    for g in GUIDES:
+        folder = DOCS / "guides" / g["slug"]
+        folder.mkdir(parents=True, exist_ok=True)
+        crumbs = json_ld({
+            "@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": BASE + "/"},
+                {"@type": "ListItem", "position": 2, "name": g["title"],
+                 "item": f"{BASE}/guides/{g['slug']}/"}],
+        })
+        article = json_ld({
+            "@context": "https://schema.org", "@type": "Article",
+            "headline": g["title"], "description": g["description"],
+            "url": f"{BASE}/guides/{g['slug']}/",
+            "author": {"@type": "Person", "name": "Mohsen", "url": "https://github.com/mossen"},
+        })
+        others = "".join(
+            f'<li><a href="../{o["slug"]}/">{esc(o["title"])}</a></li>'
+            for o in GUIDES if o["slug"] != g["slug"])
+        body = f"""<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">\u2190 All skills</a>
+<h1>{esc(g['title'])}</h1>
+<p class="lede">{esc(g['description'])}</p>
+</section>
+<article class="doc">
+{render_markdown(g['body'])}
+</article>
+<nav class="related" aria-label="More guides"><h2>More guides</h2><ul>{others}</ul></nav>
+</main>
+{crumbs}
+{article}"""
+        (folder / "index.html").write_text(page(
+            f"{g['title']} | Muse Skills", g["description"],
+            f"{BASE}/guides/{g['slug']}/", body, depth=2), encoding="utf-8")
+
+    urls = ([BASE + "/"] + [f"{BASE}/guides/{g['slug']}/" for g in GUIDES]
+            + [f"{BASE}/skills/{s['name']}/" for s in skills])
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -467,12 +656,14 @@ Claude Code, Cursor, Codex and other agents.</p>
     (DOCS / "sitemap" / "sitemap.xml").write_text(sitemap, encoding="utf-8")
     (DOCS / "sitemap.txt").write_text("".join(f"{u}\n" for u in urls), encoding="utf-8")
     (DOCS / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+        f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     llms = ["# Muse Skills", "",
             "> Native Muse skills rebuilt from the most popular Claude and AI-agent skills. "
             "Install in Muse with the copy-paste prompt in the README, or in other agents with "
             "`npx skills add mossen/muse-skills`.", "",
-            f"Repository: {REPO}", f"Catalogue: {BASE}/", "", "## Skills", ""]
+            f"Repository: {REPO}", f"Catalogue: {BASE}/", "", "## Guides", ""]
+    llms += [f"- [{g['title']}]({BASE}/guides/{g['slug']}/): {g['description']}" for g in GUIDES]
+    llms += ["", "## Skills", ""]
     llms += [f"- [{s['title']}]({BASE}/skills/{s['name']}/): {s['description']}" for s in skills]
     (DOCS / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     (DOCS / "404.html").write_text(page(

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are community Muse skills safe? | Muse Skills</title>
+<meta name="description" content="How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/">
+<meta property="og:title" content="Are community Muse skills safe? | Muse Skills">
+<meta property="og:description" content="How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="../../guides/install-muse-skills/">Guides</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<h1>Are community Muse skills safe?</h1>
+<p class="lede">How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.</p>
+</section>
+<article class="doc">
+<h2>The short answer</h2>
+<p>A skill is instructions your agent will follow, so treat community skills like untrusted code until you have read them. The good news: a well-formed skill is short, readable text. Five checks catch almost everything.</p>
+<h2>The five checks</h2>
+<ul><li>Files: a skill should be <code>SKILL.md</code> plus metadata such as <code>skill.yaml</code>. Be wary of bundled scripts, binaries, installers or archives you cannot read. In this collection every skill folder contains exactly those two files — no scripts, no binaries, no copied imports.</li><li>Credentials: a skill should never ask you to paste API keys, passwords or tokens into chat, and should not send your data to unknown servers. If it needs a service, it should use a proper connector or secure vault flow.</li><li>Approval gates: before posting publicly, pushing code, purchasing, deploying, or installing and connecting other tools, the skill should stop and wait for your explicit approval. Every skill here vets any API or MCP server it finds (publisher, code and docs, access needed, where data goes), tells you what it found, and waits for approval before installing, connecting or building anything.</li><li>Licence and provenance: check the licence covers the skill text, and that adapted work credits its source. This collection is MIT licensed original rewrites, with upstream projects credited in the README and <code>skills.json</code>.</li><li>Tests and transparency: look for a validator, tests in CI, and a public catalogue you can read before installing. This repo runs its test suite and benchmarks in CI on every push, and every skill page shows the full <code>SKILL.md</code>.</li></ul>
+<h2>How the install prompt protects you</h2>
+<p>The Muse install prompt in this collection tells Muse to read each <code>SKILL.md</code> and <code>skill.yaml</code> first and check for anything unsafe before copying anything into <code>~/workspace/custom-skills/</code>. That audit step is the point: installation is reviewed, not blind. See <a href="https://mossen.github.io/muse-skills/guides/install-muse-skills/">How to install Muse skills</a>.</p>
+<h2>Red flags in any catalogue</h2>
+<ul><li>Skills that run shell commands without explaining why</li><li>Instructions to disable safety checks or approval prompts</li><li>No licence, or mixed licences with no per-skill attribution</li><li>Thousands of imported skills with no curation, tests or review</li><li>Pressure to install everything at once instead of one skill at a time</li></ul>
+<h2>Start with one</h2>
+<p>Pick a single skill from the <a href="https://mossen.github.io/muse-skills/">catalogue</a> — <a href="https://mossen.github.io/muse-skills/skills/project-ledger/">project-ledger</a> or the <a href="https://mossen.github.io/muse-skills/skills/ig-post/">Instagram post creator</a> are good first installs — read its page, install it, and watch how it behaves before adding more.</p>
+</article>
+<nav class="related" aria-label="More guides"><h2>More guides</h2><ul><li><a href="../install-muse-skills/">How to install Muse skills</a></li><li><a href="../native-vs-paste-in-chat/">Native Muse skills vs paste-in-chat</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Are community Muse skills safe?", "item": "https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Are community Muse skills safe?", "description": "How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.", "url": "https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/", "author": {"@type": "Person", "name": "Mohsen", "url": "https://github.com/mossen"}}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="../../guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="../../guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="../../guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

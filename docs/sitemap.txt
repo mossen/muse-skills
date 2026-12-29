@@ -1,4 +1,7 @@
 https://mossen.github.io/muse-skills/
+https://mossen.github.io/muse-skills/guides/install-muse-skills/
+https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/
+https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/
 https://mossen.github.io/muse-skills/skills/agent-reach-research/
 https://mossen.github.io/muse-skills/skills/brainstorming-design-first/
 https://mossen.github.io/muse-skills/skills/career-ops-job-search/

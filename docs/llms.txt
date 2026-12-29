@@ -5,6 +5,12 @@
 Repository: https://github.com/mossen/muse-skills
 Catalogue: https://mossen.github.io/muse-skills/
 
+## Guides
+
+- [How to install Muse skills](https://mossen.github.io/muse-skills/guides/install-muse-skills/): Install native skills in Meta's Muse agent with one copy-paste prompt, or in Claude Code, Cursor and Codex with npx skills add. Step by step, with safety checks.
+- [Native Muse skills vs paste-in-chat](https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/): Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.
+- [Are community Muse skills safe?](https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/): How to safety-check a community Muse or agent skill before installing: scripts and binaries, credential requests, approval gates, licence, and what this collection does differently.
+
 ## Skills
 
 - [Agent reach research](https://mossen.github.io/muse-skills/skills/agent-reach-research/): Search and read across web, social, video, code and feed sources by routing each platform to the best available Muse route.

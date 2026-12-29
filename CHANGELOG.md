@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- SEO/indexing: every skill page now carries an FAQ section (how to install in Muse and with npx, safety, what it produces) with FAQPage schema, and three guide pages were added — How to install Muse skills, Native Muse skills vs paste-in-chat, and Are community Muse skills safe? — linked from the homepage, nav and footer, and included in the sitemap and llms.txt.
+
 - Added `project-ledger`, an original skill plus `ledger/` tooling: one structured record per project (binding constraints with provenance, decisions, verified state with evidence, open items, scoped approvals, append-only log) that every chat reads first and updates last, with drift detection, a template, a renderer (`ledger.yaml` to `LEDGER.md`) and a validator (schema, provenance, stale-state and expired-approval warnings) — standard library only, with tests.
 - Added `create-logo`, an original logo skill: intake questions on logo kind, platform and details, platform specs (app icon, favicon, social crop, print, signage, merch), exactly three distinct options to pick from, winner refinement with colourways and lockups, a quality gate, and trademark/font-licensing honesty.
 - Added `ig-post`, an original Instagram content skill: research-first post, reel and carousel creation with hook, media production, caption and hashtag system, a scored quality gate, approval before publishing, and a measure-and-learn loop.

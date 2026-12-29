@@ -258,6 +258,30 @@ class TestCatalogueSite(unittest.TestCase):
         nested = (self.DOCS / "sitemap" / "sitemap.xml").read_text(encoding="utf-8")
         self.assertEqual(nested, sitemap)
 
+    def test_skill_pages_have_faq_and_schema(self):
+        for skill in SKILLS:
+            text = (self.DOCS / "skills" / skill.name / "index.html").read_text(encoding="utf-8")
+            with self.subTest(skill=skill.name):
+                self.assertIn("Frequently asked questions", text)
+                self.assertIn('"@type": "FAQPage"', text)
+                self.assertIn("How do I install", text)
+                self.assertIn("safe to install", text)
+
+    def test_guide_pages_exist_and_are_linked(self):
+        sitemap = (self.DOCS / "sitemap.xml").read_text(encoding="utf-8")
+        llms = (self.DOCS / "llms.txt").read_text(encoding="utf-8")
+        index = (self.DOCS / "index.html").read_text(encoding="utf-8")
+        for slug in ("install-muse-skills", "native-vs-paste-in-chat", "are-muse-skills-safe"):
+            with self.subTest(guide=slug):
+                page = self.DOCS / "guides" / slug / "index.html"
+                self.assertTrue(page.is_file(), f"missing guide {slug}")
+                text = page.read_text(encoding="utf-8")
+                self.assertIn(f"{self.BASE}/guides/{slug}/", text)
+                self.assertIn('"@type": "Article"', text)
+                self.assertIn(f"<loc>{self.BASE}/guides/{slug}/</loc>", sitemap)
+                self.assertIn(f"({self.BASE}/guides/{slug}/)", llms)
+                self.assertIn(f"guides/{slug}/", index)
+
     def test_build_site_regenerates_committed_docs(self):
         # build_site.py embeds no timestamps, so a rebuild in a temp copy
         # must reproduce the committed generated files byte for byte.

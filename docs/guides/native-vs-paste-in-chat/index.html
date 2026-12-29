@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Native Muse skills vs paste-in-chat | Muse Skills</title>
+<meta name="description" content="Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/">
+<meta property="og:title" content="Native Muse skills vs paste-in-chat | Muse Skills">
+<meta property="og:description" content="Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="../../guides/install-muse-skills/">Guides</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<h1>Native Muse skills vs paste-in-chat</h1>
+<p class="lede">Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.</p>
+</section>
+<article class="doc">
+<h2>The short answer</h2>
+<p>Many Muse skill catalogues tell you to copy a skill&#x27;s text and paste it into a chat. That works for a one-off, but the instructions live and die inside that conversation. A native Muse skill is installed as a folder (<code>SKILL.md</code> plus <code>skill.yaml</code>) under <code>~/workspace/custom-skills/</code>, is discovered by skill search when your request matches, and keeps working across chats, side chats and scheduled runs.</p>
+<h2>Side by side</h2>
+<table><tr><th></th><th>Paste in chat</th><th>Native skill (this collection)</th></tr><tr><td>Setup</td><td>Copy text into every new chat</td><td>One install prompt, once</td></tr><tr><td>Triggering</td><td>Only while the text is in context</td><td>Skill search loads it when the task matches</td></tr><tr><td>Updates</td><td>Re-paste and hope you got the new version</td><td>Re-run the install; latest main overwrites</td></tr><tr><td>Safety review</td><td>You eyeball a wall of text</td><td>Muse audits the files before copying; two files per skill, no scripts or binaries</td></tr><tr><td>Approval gates</td><td>Whatever the pasted text remembers to say</td><td>Built into every skill: vet first, wait for explicit approval before posting, pushing, purchasing or connecting</td></tr><tr><td>Portability</td><td>Muse chat only</td><td>Also installs with <code>npx skills add</code> in Claude Code, Cursor, Codex and other Agent Skills tools</td></tr></table>
+<h2>When paste-in-chat is fine</h2>
+<p>Trying an idea once, or using a skill from a catalogue that has no native install route. Just treat pasted instructions like any third-party text: read them first, and check for shell commands, credential requests or hidden instructions. The <a href="https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/">safety guide</a> lists what to look for.</p>
+<h2>When native matters</h2>
+<p>Anything you will use twice. A skill like <a href="https://mossen.github.io/muse-skills/skills/project-ledger/">project-ledger</a> only works because it is there in every chat, reading the same ledger. The <a href="https://mossen.github.io/muse-skills/skills/ig-post/">Instagram post creator</a> carries its approval-before-publishing gate every time, not just in the chat where you pasted it.</p>
+<h2>Install the native way</h2>
+<p>Follow <a href="https://mossen.github.io/muse-skills/guides/install-muse-skills/">How to install Muse skills</a> — one prompt in Muse, or <code>npx skills add mossen/muse-skills</code> elsewhere. Browse the <a href="https://mossen.github.io/muse-skills/">catalogue</a> first if you want to see what is available.</p>
+</article>
+<nav class="related" aria-label="More guides"><h2>More guides</h2><ul><li><a href="../install-muse-skills/">How to install Muse skills</a></li><li><a href="../are-muse-skills-safe/">Are community Muse skills safe?</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Native Muse skills vs paste-in-chat", "item": "https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Native Muse skills vs paste-in-chat", "description": "Pasting SKILL.md text into a chat works once. Native Muse skills install as folders, load on demand via skill search, update cleanly and carry approval gates. Here is the honest comparison.", "url": "https://mossen.github.io/muse-skills/guides/native-vs-paste-in-chat/", "author": {"@type": "Person", "name": "Mohsen", "url": "https://github.com/mossen"}}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="../../guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="../../guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="../../guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
