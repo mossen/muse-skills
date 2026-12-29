@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mossen.github.io/muse-skills/sitemap.xml
+Sitemap: https://muse-skills.netlify.app/sitemap.xml

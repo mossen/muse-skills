@@ -8,7 +8,7 @@ authors:
     alias: "mossen"
     website: "https://github.com/mossen"
 repository-code: "https://github.com/mossen/muse-skills"
-url: "https://mossen.github.io/muse-skills/"
+url: "https://muse-skills.netlify.app/"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-27"

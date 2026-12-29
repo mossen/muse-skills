@@ -213,10 +213,10 @@ class TestValidatorAndBenchmarkCases(unittest.TestCase):
 
 
 class TestCatalogueSite(unittest.TestCase):
-    """The GitHub Pages catalogue in docs/ must stay in sync with skills/."""
+    """The catalogue site in docs/ must stay in sync with skills/."""
 
     DOCS = ROOT / "docs"
-    BASE = "https://mossen.github.io/muse-skills"
+    BASE = "https://muse-skills.netlify.app"
 
     def test_core_site_files_exist(self):
         for rel in ("index.html", "404.html", "robots.txt", "sitemap.xml",
@@ -281,6 +281,21 @@ class TestCatalogueSite(unittest.TestCase):
                 self.assertIn(f"<loc>{self.BASE}/guides/{slug}/</loc>", sitemap)
                 self.assertIn(f"({self.BASE}/guides/{slug}/)", llms)
                 self.assertIn(f"guides/{slug}/", index)
+
+    def test_nothing_points_at_the_old_address(self):
+        files = [p for p in self.DOCS.rglob("*")
+                 if p.suffix in {".html", ".xml", ".txt", ".js", ".css"}]
+        files += [ROOT / "README.md", ROOT / "CITATION.cff", ROOT / "skills.json"]
+        for path in files:
+            text = path.read_text(encoding="utf-8")
+            with self.subTest(file=str(path.relative_to(ROOT))):
+                self.assertNotIn("mossen.github.io", text)
+                self.assertNotIn('="/muse-skills/', text)
+
+    def test_404_page_uses_full_addresses(self):
+        # The host serves 404.html at any depth, so relative paths would break.
+        page = (self.DOCS / "404.html").read_text(encoding="utf-8")
+        self.assertIn(f'href="{self.BASE}/assets/style.css"', page)
 
     def test_build_site_regenerates_committed_docs(self):
         # build_site.py embeds no timestamps, so a rebuild in a temp copy

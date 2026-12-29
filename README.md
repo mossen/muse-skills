@@ -16,7 +16,7 @@ Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml
 
 ![Install Muse Skills](assets/demo.svg)
 
-**Browse the searchable catalogue:** https://mossen.github.io/muse-skills/ — search every skill, filter by category, and copy a single-skill install prompt or npx command.
+**Browse the searchable catalogue:** https://muse-skills.netlify.app/ — search every skill, filter by category, and copy a single-skill install prompt or npx command.
 
 **Machine-readable index:** [`skills.json`](skills.json) lists every skill with its category, example prompt, upstream credit and install commands, for tools and catalogues that want to ingest the collection.
 
@@ -220,7 +220,7 @@ python3 benchmarks/run_benchmarks.py       # sizes, trigger proxy, timings
 Tests cover skill-folder shape (exactly `SKILL.md` + `skill.yaml`, no
 symlinks or executables), kebab-case naming across folder, `skill.yaml` and
 frontmatter, README coverage and links, that the
-[searchable catalogue](https://mossen.github.io/muse-skills/) in `docs/`
+[searchable catalogue](https://muse-skills.netlify.app/) in `docs/`
 stays in sync with `skills/` (per-skill pages, sitemap, `llms.txt`, and a
 byte-for-byte rebuild via `scripts/build_site.py`), and a safety scan for
 dangerous instructions or embedded secrets. Benchmarks report per-skill size

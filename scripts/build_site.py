@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the searchable Muse Skills catalogue site into docs/ for GitHub Pages.
+"""Generate the searchable Muse Skills catalogue site into docs/ for static hosting.
 
 Reads skill metadata from skills/*/skill.yaml and the group / example /
 upstream columns from README.md, so the site stays in sync with the repo.
@@ -13,7 +13,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-BASE = "https://mossen.github.io/muse-skills"
+BASE = "https://muse-skills.netlify.app"
 REPO = "https://github.com/mossen/muse-skills"
 # Google Search Console ownership token; empty until the property is created.
 GOOGLE_SITE_VERIFICATION = "UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU"
@@ -281,8 +281,8 @@ def muse_prompt(name=None):
 
 
 def page(title, description, canonical, body, depth=0, not_found=False):
-    # GitHub Pages serves 404.html at any depth, so it needs root-relative paths.
-    prefix = "/muse-skills/" if not_found else "../" * depth
+    # 404.html is served at any depth, so it needs full addresses.
+    prefix = f"{BASE}/" if not_found else "../" * depth
     if not_found:
         address = '<meta name="robots" content="noindex">'
     else:
@@ -343,7 +343,7 @@ There are two ways to install skills from this collection, and both take about a
 
 ## Install in Muse, step by step
 
-- Open the [catalogue](https://mossen.github.io/muse-skills/) and pick a skill, for example the [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) or [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/).
+- Open the [catalogue](https://muse-skills.netlify.app/) and pick a skill, for example the [Instagram post creator](https://muse-skills.netlify.app/skills/ig-post/) or [project-ledger](https://muse-skills.netlify.app/skills/project-ledger/).
 - Copy the install prompt from that skill's page (or the install-all prompt on the homepage).
 - Paste it into a Muse chat and send it. The prompt tells Muse to read `SKILL.md` and `skill.yaml` first, check for anything unsafe, copy the folder into `~/workspace/custom-skills/` without deleting your existing skills, and verify discovery with skill search.
 - Ask for the task in plain words, for example the "try saying" example on the skill page. Muse loads the matching skill on demand; skills are not plugins and there is no marketplace step.
@@ -358,7 +358,7 @@ Folder and frontmatter names are standard kebab-case, so the npx route works in 
 
 ## What gets installed
 
-Each skill is exactly two files: `SKILL.md` (the instructions Muse follows) and `skill.yaml` (name, title, description). There are no scripts, no binaries and no copied imports in this collection, and every skill is MIT licensed, so you can read everything before it runs. See [Are community Muse skills safe?](https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/) for the checks worth doing on any collection, including this one.
+Each skill is exactly two files: `SKILL.md` (the instructions Muse follows) and `skill.yaml` (name, title, description). There are no scripts, no binaries and no copied imports in this collection, and every skill is MIT licensed, so you can read everything before it runs. See [Are community Muse skills safe?](https://muse-skills.netlify.app/guides/are-muse-skills-safe/) for the checks worth doing on any collection, including this one.
 
 ## Updating
 
@@ -386,15 +386,15 @@ Many Muse skill catalogues tell you to copy a skill's text and paste it into a c
 
 ## When paste-in-chat is fine
 
-Trying an idea once, or using a skill from a catalogue that has no native install route. Just treat pasted instructions like any third-party text: read them first, and check for shell commands, credential requests or hidden instructions. The [safety guide](https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/) lists what to look for.
+Trying an idea once, or using a skill from a catalogue that has no native install route. Just treat pasted instructions like any third-party text: read them first, and check for shell commands, credential requests or hidden instructions. The [safety guide](https://muse-skills.netlify.app/guides/are-muse-skills-safe/) lists what to look for.
 
 ## When native matters
 
-Anything you will use twice. A skill like [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/) only works because it is there in every chat, reading the same ledger. The [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) carries its approval-before-publishing gate every time, not just in the chat where you pasted it.
+Anything you will use twice. A skill like [project-ledger](https://muse-skills.netlify.app/skills/project-ledger/) only works because it is there in every chat, reading the same ledger. The [Instagram post creator](https://muse-skills.netlify.app/skills/ig-post/) carries its approval-before-publishing gate every time, not just in the chat where you pasted it.
 
 ## Install the native way
 
-Follow [How to install Muse skills](https://mossen.github.io/muse-skills/guides/install-muse-skills/) — one prompt in Muse, or `npx skills add mossen/muse-skills` elsewhere. Browse the [catalogue](https://mossen.github.io/muse-skills/) first if you want to see what is available.
+Follow [How to install Muse skills](https://muse-skills.netlify.app/guides/install-muse-skills/) — one prompt in Muse, or `npx skills add mossen/muse-skills` elsewhere. Browse the [catalogue](https://muse-skills.netlify.app/) first if you want to see what is available.
 """,
     },
     {
@@ -415,7 +415,7 @@ A skill is instructions your agent will follow, so treat community skills like u
 
 ## How the install prompt protects you
 
-The Muse install prompt in this collection tells Muse to read each `SKILL.md` and `skill.yaml` first and check for anything unsafe before copying anything into `~/workspace/custom-skills/`. That audit step is the point: installation is reviewed, not blind. See [How to install Muse skills](https://mossen.github.io/muse-skills/guides/install-muse-skills/).
+The Muse install prompt in this collection tells Muse to read each `SKILL.md` and `skill.yaml` first and check for anything unsafe before copying anything into `~/workspace/custom-skills/`. That audit step is the point: installation is reviewed, not blind. See [How to install Muse skills](https://muse-skills.netlify.app/guides/install-muse-skills/).
 
 ## Red flags in any catalogue
 
@@ -427,7 +427,7 @@ The Muse install prompt in this collection tells Muse to read each `SKILL.md` an
 
 ## Start with one
 
-Pick a single skill from the [catalogue](https://mossen.github.io/muse-skills/) — [project-ledger](https://mossen.github.io/muse-skills/skills/project-ledger/) or the [Instagram post creator](https://mossen.github.io/muse-skills/skills/ig-post/) are good first installs — read its page, install it, and watch how it behaves before adding more.
+Pick a single skill from the [catalogue](https://muse-skills.netlify.app/) — [project-ledger](https://muse-skills.netlify.app/skills/project-ledger/) or the [Instagram post creator](https://muse-skills.netlify.app/skills/ig-post/) are good first installs — read its page, install it, and watch how it behaves before adding more.
 """,
     },
 ]
@@ -670,7 +670,7 @@ Claude Code, Cursor, Codex and other agents.</p>
         "Not found — Muse Skills", "That page does not exist.",
         BASE + "/404.html",
         '<main class="wrap"><section class="hero"><h1>That skill wandered off.</h1>'
-        '<p class="lede"><a href="/muse-skills/">Browse the catalogue</a> instead.</p></section></main>',
+        f'<p class="lede"><a href="{BASE}/">Browse the catalogue</a> instead.</p></section></main>',
         not_found=True),
         encoding="utf-8")
     index = {

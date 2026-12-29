@@ -3,7 +3,7 @@
   "title": "Muse Skills",
   "description": "Curated agent skills rebuilt as native, installable Muse skills.",
   "repository": "https://github.com/mossen/muse-skills",
-  "catalogue": "https://mossen.github.io/muse-skills/",
+  "catalogue": "https://muse-skills.netlify.app/",
   "license": "MIT",
   "install": {
     "muse": "Paste the install prompt from the README into a Muse chat.",
@@ -17,7 +17,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Design an A/B experiment and tell me how long to run it",
       "inspired_by": "coreyhaines31/marketingskills ab-testing",
-      "page": "https://mossen.github.io/muse-skills/skills/ab-test-design-and-readout/",
+      "page": "https://muse-skills.netlify.app/skills/ab-test-design-and-readout/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ab-test-design-and-readout",
       "install_npx": "npx skills add mossen/muse-skills --skill ab-test-design-and-readout"
     },
@@ -28,7 +28,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Audit this site for WCAG accessibility",
       "inspired_by": "addyosmani/agent-skills accessibility-engineering",
-      "page": "https://mossen.github.io/muse-skills/skills/accessibility-wcag-audit/",
+      "page": "https://muse-skills.netlify.app/skills/accessibility-wcag-audit/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/accessibility-wcag-audit",
       "install_npx": "npx skills add mossen/muse-skills --skill accessibility-wcag-audit"
     },
@@ -39,7 +39,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Action-first mode: just tell me the next step",
       "inspired_by": "ayghri/i-have-adhd",
-      "page": "https://mossen.github.io/muse-skills/skills/action-first-answers/",
+      "page": "https://muse-skills.netlify.app/skills/action-first-answers/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/action-first-answers",
       "install_npx": "npx skills add mossen/muse-skills --skill action-first-answers"
     },
@@ -50,7 +50,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Research this across Reddit, X, YouTube and GitHub",
       "inspired_by": "Panniantong/Agent-Reach",
-      "page": "https://mossen.github.io/muse-skills/skills/agent-reach-research/",
+      "page": "https://muse-skills.netlify.app/skills/agent-reach-research/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/agent-reach-research",
       "install_npx": "npx skills add mossen/muse-skills --skill agent-reach-research"
     },
@@ -61,7 +61,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Design a stable API for this feature",
       "inspired_by": "addyosmani/agent-skills api-and-interface-design",
-      "page": "https://mossen.github.io/muse-skills/skills/api-interface-design/",
+      "page": "https://muse-skills.netlify.app/skills/api-interface-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/api-interface-design",
       "install_npx": "npx skills add mossen/muse-skills --skill api-interface-design"
     },
@@ -72,7 +72,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Brainstorm this with me before building",
       "inspired_by": "obra/superpowers brainstorming",
-      "page": "https://mossen.github.io/muse-skills/skills/brainstorming-design-first/",
+      "page": "https://muse-skills.netlify.app/skills/brainstorming-design-first/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/brainstorming-design-first",
       "install_npx": "npx skills add mossen/muse-skills --skill brainstorming-design-first"
     },
@@ -83,7 +83,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Score this job against my CV",
       "inspired_by": "career-ops-hq/career-ops",
-      "page": "https://mossen.github.io/muse-skills/skills/career-ops-job-search/",
+      "page": "https://muse-skills.netlify.app/skills/career-ops-job-search/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/career-ops-job-search",
       "install_npx": "npx skills add mossen/muse-skills --skill career-ops-job-search"
     },
@@ -94,7 +94,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Caveman mode, be brief",
       "inspired_by": "JuliusBrussee/caveman",
-      "page": "https://mossen.github.io/muse-skills/skills/caveman-terse-mode/",
+      "page": "https://muse-skills.netlify.app/skills/caveman-terse-mode/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/caveman-terse-mode",
       "install_npx": "npx skills add mossen/muse-skills --skill caveman-terse-mode"
     },
@@ -105,7 +105,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Set up CI quality gates for this repo",
       "inspired_by": "addyosmani/agent-skills ci-cd-and-automation",
-      "page": "https://mossen.github.io/muse-skills/skills/ci-cd-quality-gates/",
+      "page": "https://muse-skills.netlify.app/skills/ci-cd-quality-gates/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ci-cd-quality-gates",
       "install_npx": "npx skills add mossen/muse-skills --skill ci-cd-quality-gates"
     },
@@ -116,7 +116,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Review this diff against the spec and standards",
       "inspired_by": "mattpocock/skills code-review",
-      "page": "https://mossen.github.io/muse-skills/skills/code-review-two-axis/",
+      "page": "https://muse-skills.netlify.app/skills/code-review-two-axis/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/code-review-two-axis",
       "install_npx": "npx skills add mossen/muse-skills --skill code-review-two-axis"
     },
@@ -127,7 +127,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Map this codebase so I can ask questions about it",
       "inspired_by": "Graphify-Labs/graphify",
-      "page": "https://mossen.github.io/muse-skills/skills/codebase-knowledge-graph/",
+      "page": "https://muse-skills.netlify.app/skills/codebase-knowledge-graph/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/codebase-knowledge-graph",
       "install_npx": "npx skills add mossen/muse-skills --skill codebase-knowledge-graph"
     },
@@ -138,7 +138,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Put my agent context on a diet, it keeps drifting",
       "inspired_by": "addyosmani/agent-skills context-engineering",
-      "page": "https://mossen.github.io/muse-skills/skills/context-diet-engineering/",
+      "page": "https://muse-skills.netlify.app/skills/context-diet-engineering/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/context-diet-engineering",
       "install_npx": "npx skills add mossen/muse-skills --skill context-diet-engineering"
     },
@@ -149,7 +149,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Learn from this session and save the lesson",
       "inspired_by": "affaan-m/ECC continuous-learning-v2",
-      "page": "https://mossen.github.io/muse-skills/skills/continuous-learning-instincts/",
+      "page": "https://muse-skills.netlify.app/skills/continuous-learning-instincts/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/continuous-learning-instincts",
       "install_npx": "npx skills add mossen/muse-skills --skill continuous-learning-instincts"
     },
@@ -160,7 +160,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Write a handoff so another agent can continue",
       "inspired_by": "mattpocock/skills handoff",
-      "page": "https://mossen.github.io/muse-skills/skills/conversation-handoff/",
+      "page": "https://muse-skills.netlify.app/skills/conversation-handoff/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/conversation-handoff",
       "install_npx": "npx skills add mossen/muse-skills --skill conversation-handoff"
     },
@@ -171,7 +171,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Write landing page copy that converts for my product",
       "inspired_by": "coreyhaines31/marketingskills copywriting",
-      "page": "https://mossen.github.io/muse-skills/skills/conversion-copywriting/",
+      "page": "https://muse-skills.netlify.app/skills/conversion-copywriting/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/conversion-copywriting",
       "install_npx": "npx skills add mossen/muse-skills --skill conversion-copywriting"
     },
@@ -182,7 +182,7 @@
       "category": "Design & creator",
       "example_prompt": "Create a logo for my business and give me three options",
       "inspired_by": "Original to this collection",
-      "page": "https://mossen.github.io/muse-skills/skills/create-logo/",
+      "page": "https://muse-skills.netlify.app/skills/create-logo/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/create-logo",
       "install_npx": "npx skills add mossen/muse-skills --skill create-logo"
     },
@@ -193,7 +193,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Design a clean interface for this module",
       "inspired_by": "mattpocock/skills codebase-design",
-      "page": "https://mossen.github.io/muse-skills/skills/deep-module-design/",
+      "page": "https://muse-skills.netlify.app/skills/deep-module-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/deep-module-design",
       "install_npx": "npx skills add mossen/muse-skills --skill deep-module-design"
     },
@@ -204,7 +204,7 @@
       "category": "Design & creator",
       "example_prompt": "Critique and polish this design",
       "inspired_by": "pbakaus/impeccable",
-      "page": "https://mossen.github.io/muse-skills/skills/design-critique-polish/",
+      "page": "https://muse-skills.netlify.app/skills/design-critique-polish/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/design-critique-polish",
       "install_npx": "npx skills add mossen/muse-skills --skill design-critique-polish"
     },
@@ -215,7 +215,7 @@
       "category": "Design & creator",
       "example_prompt": "Give this page real art direction",
       "inspired_by": "Leonxlnx/taste-skill",
-      "page": "https://mossen.github.io/muse-skills/skills/design-taste-art-direction/",
+      "page": "https://muse-skills.netlify.app/skills/design-taste-art-direction/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/design-taste-art-direction",
       "install_npx": "npx skills add mossen/muse-skills --skill design-taste-art-direction"
     },
@@ -226,7 +226,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Diagnose this bug properly before fixing",
       "inspired_by": "mattpocock/skills diagnosing-bugs",
-      "page": "https://mossen.github.io/muse-skills/skills/diagnosing-bugs/",
+      "page": "https://muse-skills.netlify.app/skills/diagnosing-bugs/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/diagnosing-bugs",
       "install_npx": "npx skills add mossen/muse-skills --skill diagnosing-bugs"
     },
@@ -237,7 +237,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Build a glossary and domain model for this project",
       "inspired_by": "mattpocock/skills domain-modeling",
-      "page": "https://mossen.github.io/muse-skills/skills/domain-modeling/",
+      "page": "https://muse-skills.netlify.app/skills/domain-modeling/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/domain-modeling",
       "install_npx": "npx skills add mossen/muse-skills --skill domain-modeling"
     },
@@ -248,7 +248,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Find a skill for X and check it is safe",
       "inspired_by": "vercel-labs/skills find-skills",
-      "page": "https://mossen.github.io/muse-skills/skills/find-and-vet-skills/",
+      "page": "https://muse-skills.netlify.app/skills/find-and-vet-skills/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/find-and-vet-skills",
       "install_npx": "npx skills add mossen/muse-skills --skill find-and-vet-skills"
     },
@@ -259,7 +259,7 @@
       "category": "Design & creator",
       "example_prompt": "Redesign this landing page so it does not look generic",
       "inspired_by": "anthropics/skills frontend-design",
-      "page": "https://mossen.github.io/muse-skills/skills/frontend-design/",
+      "page": "https://muse-skills.netlify.app/skills/frontend-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/frontend-design",
       "install_npx": "npx skills add mossen/muse-skills --skill frontend-design"
     },
@@ -270,7 +270,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Stop my agent from running destructive git commands",
       "inspired_by": "mattpocock/skills git-guardrails-claude-code",
-      "page": "https://mossen.github.io/muse-skills/skills/git-destructive-command-guardrails/",
+      "page": "https://muse-skills.netlify.app/skills/git-destructive-command-guardrails/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/git-destructive-command-guardrails",
       "install_npx": "npx skills add mossen/muse-skills --skill git-destructive-command-guardrails"
     },
@@ -281,7 +281,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Grill me on this business plan",
       "inspired_by": "mattpocock/skills grill-me",
-      "page": "https://mossen.github.io/muse-skills/skills/grill-me-plan-stress-test/",
+      "page": "https://muse-skills.netlify.app/skills/grill-me-plan-stress-test/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/grill-me-plan-stress-test",
       "install_npx": "npx skills add mossen/muse-skills --skill grill-me-plan-stress-test"
     },
@@ -292,7 +292,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Grill this design against our project docs",
       "inspired_by": "mattpocock/skills grill-with-docs",
-      "page": "https://mossen.github.io/muse-skills/skills/grill-with-docs/",
+      "page": "https://muse-skills.netlify.app/skills/grill-with-docs/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/grill-with-docs",
       "install_npx": "npx skills add mossen/muse-skills --skill grill-with-docs"
     },
@@ -303,7 +303,7 @@
       "category": "Design & creator",
       "example_prompt": "Humanize this text, keep my voice",
       "inspired_by": "blader/humanizer",
-      "page": "https://mossen.github.io/muse-skills/skills/humanizer-writing/",
+      "page": "https://muse-skills.netlify.app/skills/humanizer-writing/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/humanizer-writing",
       "install_npx": "npx skills add mossen/muse-skills --skill humanizer-writing"
     },
@@ -314,7 +314,7 @@
       "category": "Design & creator",
       "example_prompt": "Make a 15 second promo video from this script",
       "inspired_by": "heygen-com/hyperframes hyperframes",
-      "page": "https://mossen.github.io/muse-skills/skills/hyperframes-html-video/",
+      "page": "https://muse-skills.netlify.app/skills/hyperframes-html-video/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/hyperframes-html-video",
       "install_npx": "npx skills add mossen/muse-skills --skill hyperframes-html-video"
     },
@@ -325,7 +325,7 @@
       "category": "Design & creator",
       "example_prompt": "Make me an Instagram post with caption and hashtags",
       "inspired_by": "Original to this collection",
-      "page": "https://mossen.github.io/muse-skills/skills/ig-post/",
+      "page": "https://muse-skills.netlify.app/skills/ig-post/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ig-post",
       "install_npx": "npx skills add mossen/muse-skills --skill ig-post"
     },
@@ -336,7 +336,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Scan this codebase for architecture improvements",
       "inspired_by": "mattpocock/skills improve-codebase-architecture",
-      "page": "https://mossen.github.io/muse-skills/skills/improve-codebase-architecture/",
+      "page": "https://muse-skills.netlify.app/skills/improve-codebase-architecture/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/improve-codebase-architecture",
       "install_npx": "npx skills add mossen/muse-skills --skill improve-codebase-architecture"
     },
@@ -347,7 +347,7 @@
       "category": "Design & creator",
       "example_prompt": "Turn this system into an interactive diagram",
       "inspired_by": "tt-a1i/archify",
-      "page": "https://mossen.github.io/muse-skills/skills/interactive-architecture-diagrams/",
+      "page": "https://muse-skills.netlify.app/skills/interactive-architecture-diagrams/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/interactive-architecture-diagrams",
       "install_npx": "npx skills add mossen/muse-skills --skill interactive-architecture-diagrams"
     },
@@ -358,7 +358,7 @@
       "category": "Design & creator",
       "example_prompt": "Prototype this flow so I can click it",
       "inspired_by": "mattpocock/skills prototype",
-      "page": "https://mossen.github.io/muse-skills/skills/interactive-prototype/",
+      "page": "https://muse-skills.netlify.app/skills/interactive-prototype/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/interactive-prototype",
       "install_npx": "npx skills add mossen/muse-skills --skill interactive-prototype"
     },
@@ -369,7 +369,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Triage these bug reports into ready briefs",
       "inspired_by": "mattpocock/skills triage",
-      "page": "https://mossen.github.io/muse-skills/skills/issue-triage/",
+      "page": "https://muse-skills.netlify.app/skills/issue-triage/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/issue-triage",
       "install_npx": "npx skills add mossen/muse-skills --skill issue-triage"
     },
@@ -380,7 +380,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Use Karpathy principles for this code change",
       "inspired_by": "multica-ai/andrej-karpathy-skills",
-      "page": "https://mossen.github.io/muse-skills/skills/karpathy-coding-principles/",
+      "page": "https://muse-skills.netlify.app/skills/karpathy-coding-principles/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/karpathy-coding-principles",
       "install_npx": "npx skills add mossen/muse-skills --skill karpathy-coding-principles"
     },
@@ -391,7 +391,7 @@
       "category": "Product, research & growth",
       "example_prompt": "What are people saying about this in the last 30 days",
       "inspired_by": "mvanhorn/last30days-skill",
-      "page": "https://mossen.github.io/muse-skills/skills/last30days-research/",
+      "page": "https://muse-skills.netlify.app/skills/last30days-research/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/last30days-research",
       "install_npx": "npx skills add mossen/muse-skills --skill last30days-research"
     },
@@ -402,7 +402,7 @@
       "category": "Developer & engineering",
       "example_prompt": "My MCP server stopped working, diagnose it",
       "inspired_by": "Original to this collection",
-      "page": "https://mossen.github.io/muse-skills/skills/mcp-doctor/",
+      "page": "https://muse-skills.netlify.app/skills/mcp-doctor/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/mcp-doctor",
       "install_npx": "npx skills add mossen/muse-skills --skill mcp-doctor"
     },
@@ -413,7 +413,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Build an MCP server for this API",
       "inspired_by": "anthropics/skills mcp-builder",
-      "page": "https://mossen.github.io/muse-skills/skills/mcp-server-builder/",
+      "page": "https://muse-skills.netlify.app/skills/mcp-server-builder/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/mcp-server-builder",
       "install_npx": "npx skills add mossen/muse-skills --skill mcp-server-builder"
     },
@@ -424,7 +424,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Resolve these merge conflicts properly",
       "inspired_by": "mattpocock/skills resolving-merge-conflicts",
-      "page": "https://mossen.github.io/muse-skills/skills/merge-conflict-resolution/",
+      "page": "https://muse-skills.netlify.app/skills/merge-conflict-resolution/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/merge-conflict-resolution",
       "install_npx": "npx skills add mossen/muse-skills --skill merge-conflict-resolution"
     },
@@ -435,7 +435,7 @@
       "category": "Design & creator",
       "example_prompt": "Design my app idea as tappable screens",
       "inspired_by": "designed-by-ai/skills design-mobile-apps",
-      "page": "https://mossen.github.io/muse-skills/skills/mobile-app-design/",
+      "page": "https://muse-skills.netlify.app/skills/mobile-app-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/mobile-app-design",
       "install_npx": "npx skills add mossen/muse-skills --skill mobile-app-design"
     },
@@ -446,7 +446,7 @@
       "category": "Design & creator",
       "example_prompt": "Polish the animations and interactions in this UI",
       "inspired_by": "emilkowalski/skills emil-design-eng",
-      "page": "https://mossen.github.io/muse-skills/skills/motion-and-interaction-polish/",
+      "page": "https://muse-skills.netlify.app/skills/motion-and-interaction-polish/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/motion-and-interaction-polish",
       "install_npx": "npx skills add mossen/muse-skills --skill motion-and-interaction-polish"
     },
@@ -457,7 +457,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Ponytail mode, smallest working solution",
       "inspired_by": "DietrichGebert/ponytail",
-      "page": "https://mossen.github.io/muse-skills/skills/ponytail-minimal-code/",
+      "page": "https://muse-skills.netlify.app/skills/ponytail-minimal-code/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ponytail-minimal-code",
       "install_npx": "npx skills add mossen/muse-skills --skill ponytail-minimal-code"
     },
@@ -468,7 +468,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Review my Postgres schema and slow queries",
       "inspired_by": "supabase/agent-skills supabase-postgres-best-practices",
-      "page": "https://mossen.github.io/muse-skills/skills/postgres-schema-rls-performance/",
+      "page": "https://muse-skills.netlify.app/skills/postgres-schema-rls-performance/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/postgres-schema-rls-performance",
       "install_npx": "npx skills add mossen/muse-skills --skill postgres-schema-rls-performance"
     },
@@ -479,7 +479,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Help me price and package my product",
       "inspired_by": "coreyhaines31/marketingskills pricing",
-      "page": "https://mossen.github.io/muse-skills/skills/pricing-and-packaging/",
+      "page": "https://muse-skills.netlify.app/skills/pricing-and-packaging/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/pricing-and-packaging",
       "install_npx": "npx skills add mossen/muse-skills --skill pricing-and-packaging"
     },
@@ -490,7 +490,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Start a project ledger for this and keep it updated across chats",
       "inspired_by": "Original to this collection",
-      "page": "https://mossen.github.io/muse-skills/skills/project-ledger/",
+      "page": "https://muse-skills.netlify.app/skills/project-ledger/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/project-ledger",
       "install_npx": "npx skills add mossen/muse-skills --skill project-ledger"
     },
@@ -501,7 +501,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Refactor these React components to composition patterns",
       "inspired_by": "vercel-labs/agent-skills vercel-composition-patterns",
-      "page": "https://mossen.github.io/muse-skills/skills/react-composition-patterns/",
+      "page": "https://muse-skills.netlify.app/skills/react-composition-patterns/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/react-composition-patterns",
       "install_npx": "npx skills add mossen/muse-skills --skill react-composition-patterns"
     },
@@ -512,7 +512,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Make this React page faster and prove it",
       "inspired_by": "vercel-labs/agent-skills vercel-react-best-practices",
-      "page": "https://mossen.github.io/muse-skills/skills/react-performance/",
+      "page": "https://muse-skills.netlify.app/skills/react-performance/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/react-performance",
       "install_npx": "npx skills add mossen/muse-skills --skill react-performance"
     },
@@ -523,7 +523,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Find Reddit threads asking for this and draft replies",
       "inspired_by": "flowkit-labs/skills reddit-automation",
-      "page": "https://mossen.github.io/muse-skills/skills/reddit-community-outreach/",
+      "page": "https://muse-skills.netlify.app/skills/reddit-community-outreach/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/reddit-community-outreach",
       "install_npx": "npx skills add mossen/muse-skills --skill reddit-community-outreach"
     },
@@ -534,7 +534,7 @@
       "category": "Design & creator",
       "example_prompt": "Make a templated video with captions in Remotion",
       "inspired_by": "remotion-dev/skills remotion-best-practices",
-      "page": "https://mossen.github.io/muse-skills/skills/remotion-video/",
+      "page": "https://muse-skills.netlify.app/skills/remotion-video/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/remotion-video",
       "install_npx": "npx skills add mossen/muse-skills --skill remotion-video"
     },
@@ -545,7 +545,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Run a security audit on this project",
       "inspired_by": "cloudflare/security-audit-skill",
-      "page": "https://mossen.github.io/muse-skills/skills/security-audit-multi-agent/",
+      "page": "https://muse-skills.netlify.app/skills/security-audit-multi-agent/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/security-audit-multi-agent",
       "install_npx": "npx skills add mossen/muse-skills --skill security-audit-multi-agent"
     },
@@ -556,7 +556,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Audit my website SEO and give me a fix plan",
       "inspired_by": "coreyhaines31/marketingskills seo-audit",
-      "page": "https://mossen.github.io/muse-skills/skills/seo-audit-and-fix-plan/",
+      "page": "https://muse-skills.netlify.app/skills/seo-audit-and-fix-plan/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/seo-audit-and-fix-plan",
       "install_npx": "npx skills add mossen/muse-skills --skill seo-audit-and-fix-plan"
     },
@@ -567,7 +567,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Review, QA in the browser, then prepare to ship",
       "inspired_by": "garrytan/gstack",
-      "page": "https://mossen.github.io/muse-skills/skills/ship-review-browser-qa/",
+      "page": "https://muse-skills.netlify.app/skills/ship-review-browser-qa/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ship-review-browser-qa",
       "install_npx": "npx skills add mossen/muse-skills --skill ship-review-browser-qa"
     },
@@ -578,7 +578,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Create a skill for this workflow and test it",
       "inspired_by": "anthropics/skills skill-creator",
-      "page": "https://mossen.github.io/muse-skills/skills/skill-creator-evals/",
+      "page": "https://muse-skills.netlify.app/skills/skill-creator-evals/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/skill-creator-evals",
       "install_npx": "npx skills add mossen/muse-skills --skill skill-creator-evals"
     },
@@ -589,7 +589,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Lint my installed skills for trigger conflicts",
       "inspired_by": "Original to this collection",
-      "page": "https://mossen.github.io/muse-skills/skills/skill-lint/",
+      "page": "https://muse-skills.netlify.app/skills/skill-lint/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/skill-lint",
       "install_npx": "npx skills add mossen/muse-skills --skill skill-lint"
     },
@@ -600,7 +600,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Take this feature from spec to ship",
       "inspired_by": "addyosmani/agent-skills",
-      "page": "https://mossen.github.io/muse-skills/skills/spec-to-ship-lifecycle/",
+      "page": "https://muse-skills.netlify.app/skills/spec-to-ship-lifecycle/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/spec-to-ship-lifecycle",
       "install_npx": "npx skills add mossen/muse-skills --skill spec-to-ship-lifecycle"
     },
@@ -611,7 +611,7 @@
       "category": "Productivity & everyday",
       "example_prompt": "Teach me this step by step with practice",
       "inspired_by": "mattpocock/skills teach",
-      "page": "https://mossen.github.io/muse-skills/skills/teach-me-workspace/",
+      "page": "https://muse-skills.netlify.app/skills/teach-me-workspace/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/teach-me-workspace",
       "install_npx": "npx skills add mossen/muse-skills --skill teach-me-workspace"
     },
@@ -622,7 +622,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Build this feature test first",
       "inspired_by": "mattpocock/skills tdd",
-      "page": "https://mossen.github.io/muse-skills/skills/test-driven-development/",
+      "page": "https://muse-skills.netlify.app/skills/test-driven-development/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/test-driven-development",
       "install_npx": "npx skills add mossen/muse-skills --skill test-driven-development"
     },
@@ -633,7 +633,7 @@
       "category": "Product, research & growth",
       "example_prompt": "Turn this conversation into a PRD",
       "inspired_by": "mattpocock/skills to-prd",
-      "page": "https://mossen.github.io/muse-skills/skills/to-prd-spec/",
+      "page": "https://muse-skills.netlify.app/skills/to-prd-spec/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/to-prd-spec",
       "install_npx": "npx skills add mossen/muse-skills --skill to-prd-spec"
     },
@@ -644,7 +644,7 @@
       "category": "Design & creator",
       "example_prompt": "Create a design system for my app",
       "inspired_by": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "page": "https://mossen.github.io/muse-skills/skills/ui-ux-design-system/",
+      "page": "https://muse-skills.netlify.app/skills/ui-ux-design-system/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/ui-ux-design-system",
       "install_npx": "npx skills add mossen/muse-skills --skill ui-ux-design-system"
     },
@@ -655,7 +655,7 @@
       "category": "Developer & engineering",
       "example_prompt": "Help me understand this codebase",
       "inspired_by": "KnowifyLab/Understand-Anything",
-      "page": "https://mossen.github.io/muse-skills/skills/understand-unfamiliar-codebase/",
+      "page": "https://muse-skills.netlify.app/skills/understand-unfamiliar-codebase/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/understand-unfamiliar-codebase",
       "install_npx": "npx skills add mossen/muse-skills --skill understand-unfamiliar-codebase"
     },
@@ -666,7 +666,7 @@
       "category": "Design & creator",
       "example_prompt": "Audit this interface for usability and accessibility",
       "inspired_by": "vercel-labs/agent-skills web-design-guidelines",
-      "page": "https://mossen.github.io/muse-skills/skills/web-interface-audit/",
+      "page": "https://muse-skills.netlify.app/skills/web-interface-audit/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/web-interface-audit",
       "install_npx": "npx skills add mossen/muse-skills --skill web-interface-audit"
     }
