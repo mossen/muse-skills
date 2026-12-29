@@ -292,6 +292,15 @@ class TestCatalogueSite(unittest.TestCase):
                 self.assertNotIn("mossen.github.io", text)
                 self.assertNotIn('="/muse-skills/', text)
 
+    def test_titles_and_meta_tags_are_plain_ascii(self):
+        # Bing's markup tool misreads raw UTF-8 punctuation in these tags, so
+        # the generator writes it as character references instead.
+        for page in self.DOCS.rglob("*.html"):
+            head = page.read_text(encoding="utf-8").split("</head>")[0]
+            for tag in re.findall(r'<title>.*?</title>|<meta [^>]*content="[^"]*"', head):
+                with self.subTest(page=str(page.relative_to(ROOT)), tag=tag[:40]):
+                    self.assertTrue(tag.isascii(), tag)
+
     def test_404_page_uses_full_addresses(self):
         # The host serves 404.html at any depth, so relative paths would break.
         page = (self.DOCS / "404.html").read_text(encoding="utf-8")

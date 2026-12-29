@@ -159,6 +159,11 @@ def esc(text):
     return html.escape(str(text), quote=True)
 
 
+def head_text(text):
+    """Escape for <title> and <meta>, writing non-ASCII as character references."""
+    return esc(text).encode("ascii", "xmlcharrefreplace").decode("ascii")
+
+
 def json_ld(data):
     return ('<script type="application/ld+json">'
             + json.dumps(data).replace("<", "\\u003c") + "</script>")
@@ -293,11 +298,11 @@ def page(title, description, canonical, body, depth=0, not_found=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(description)}">
+<title>{head_text(title)}</title>
+<meta name="description" content="{head_text(description)}">
 {address}
-<meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(description)}">
+<meta property="og:title" content="{head_text(title)}">
+<meta property="og:description" content="{head_text(description)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Muse Skills">
 <meta property="og:image" content="{BASE}/assets/og.png">
