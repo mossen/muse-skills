@@ -11,6 +11,39 @@
   },
   "skills": [
     {
+      "name": "ab-test-design-and-readout",
+      "title": "A/B test design and readout",
+      "description": "Design an A/B experiment with hypothesis, sample size, runtime and guardrail metrics, then judge significance and ship, stop or extend.",
+      "category": "Product, research & growth",
+      "example_prompt": "Design an A/B experiment and tell me how long to run it",
+      "inspired_by": "coreyhaines31/marketingskills ab-testing",
+      "page": "https://mossen.github.io/muse-skills/skills/ab-test-design-and-readout/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/ab-test-design-and-readout",
+      "install_npx": "npx skills add mossen/muse-skills --skill ab-test-design-and-readout"
+    },
+    {
+      "name": "accessibility-wcag-audit",
+      "title": "Accessibility WCAG audit",
+      "description": "Audit a website or app specifically for WCAG 2.2 AA disability access — keyboard, screen reader, contrast, focus and labels — with evidence and remediation steps.",
+      "category": "Developer & engineering",
+      "example_prompt": "Audit this site for WCAG accessibility",
+      "inspired_by": "addyosmani/agent-skills accessibility-engineering",
+      "page": "https://mossen.github.io/muse-skills/skills/accessibility-wcag-audit/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/accessibility-wcag-audit",
+      "install_npx": "npx skills add mossen/muse-skills --skill accessibility-wcag-audit"
+    },
+    {
+      "name": "action-first-answers",
+      "title": "Action-first answers",
+      "description": "Structure replies ADHD-friendly: next action first, short numbered steps, current state restated, one decision only, no tangents.",
+      "category": "Productivity & everyday",
+      "example_prompt": "Action-first mode: just tell me the next step",
+      "inspired_by": "ayghri/i-have-adhd",
+      "page": "https://mossen.github.io/muse-skills/skills/action-first-answers/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/action-first-answers",
+      "install_npx": "npx skills add mossen/muse-skills --skill action-first-answers"
+    },
+    {
       "name": "agent-reach-research",
       "title": "Agent reach research",
       "description": "Search and read across web, social, video, code and feed sources by routing each platform to the best available Muse route.",
@@ -20,6 +53,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/agent-reach-research/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/agent-reach-research",
       "install_npx": "npx skills add mossen/muse-skills --skill agent-reach-research"
+    },
+    {
+      "name": "api-interface-design",
+      "title": "API and interface design",
+      "description": "Design stable public API contracts for REST, GraphQL and service interfaces, covering boundaries, versioning, error shapes and deprecation.",
+      "category": "Developer & engineering",
+      "example_prompt": "Design a stable API for this feature",
+      "inspired_by": "addyosmani/agent-skills api-and-interface-design",
+      "page": "https://mossen.github.io/muse-skills/skills/api-interface-design/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/api-interface-design",
+      "install_npx": "npx skills add mossen/muse-skills --skill api-interface-design"
     },
     {
       "name": "brainstorming-design-first",
@@ -55,6 +99,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill caveman-terse-mode"
     },
     {
+      "name": "ci-cd-quality-gates",
+      "title": "CI/CD quality gates",
+      "description": "Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy.",
+      "category": "Developer & engineering",
+      "example_prompt": "Set up CI quality gates for this repo",
+      "inspired_by": "addyosmani/agent-skills ci-cd-and-automation",
+      "page": "https://mossen.github.io/muse-skills/skills/ci-cd-quality-gates/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/ci-cd-quality-gates",
+      "install_npx": "npx skills add mossen/muse-skills --skill ci-cd-quality-gates"
+    },
+    {
       "name": "code-review-two-axis",
       "title": "Code review two axis",
       "description": "Review a diff on two axes in parallel, standards compliance and spec adherence, with findings ranked by severity.",
@@ -77,6 +132,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill codebase-knowledge-graph"
     },
     {
+      "name": "context-diet-engineering",
+      "title": "Context diet engineering",
+      "description": "Curate what an AI agent sees — rules, specs, files and errors — to cut token bloat and prevent drift, measuring context size and behaviour before and after.",
+      "category": "Developer & engineering",
+      "example_prompt": "Put my agent context on a diet, it keeps drifting",
+      "inspired_by": "addyosmani/agent-skills context-engineering",
+      "page": "https://mossen.github.io/muse-skills/skills/context-diet-engineering/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/context-diet-engineering",
+      "install_npx": "npx skills add mossen/muse-skills --skill context-diet-engineering"
+    },
+    {
       "name": "continuous-learning-instincts",
       "title": "Continuous learning instincts",
       "description": "Capture lessons from finished work as small confidence scored instincts and evolve repeated ones into reusable skills.",
@@ -97,6 +163,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/conversation-handoff/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/conversation-handoff",
       "install_npx": "npx skills add mossen/muse-skills --skill conversation-handoff"
+    },
+    {
+      "name": "conversion-copywriting",
+      "title": "Conversion copywriting",
+      "description": "Write homepage, landing page and pricing copy that converts, starting from audience, offer and proof, using only supportable claims and variants worth testing.",
+      "category": "Product, research & growth",
+      "example_prompt": "Write landing page copy that converts for my product",
+      "inspired_by": "coreyhaines31/marketingskills copywriting",
+      "page": "https://mossen.github.io/muse-skills/skills/conversion-copywriting/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/conversion-copywriting",
+      "install_npx": "npx skills add mossen/muse-skills --skill conversion-copywriting"
     },
     {
       "name": "create-logo",
@@ -145,7 +222,7 @@
     {
       "name": "diagnosing-bugs",
       "title": "Diagnosing bugs",
-      "description": "Run a disciplined diagnosis loop for hard bugs and performance regressions with tight feedback loops.",
+      "description": "Diagnose hard bugs with a disciplined loop and performance regressions with tight feedback loops.",
       "category": "Developer & engineering",
       "example_prompt": "Diagnose this bug properly before fixing",
       "inspired_by": "mattpocock/skills diagnosing-bugs",
@@ -185,6 +262,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/frontend-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/frontend-design",
       "install_npx": "npx skills add mossen/muse-skills --skill frontend-design"
+    },
+    {
+      "name": "git-destructive-command-guardrails",
+      "title": "Git destructive-command guardrails",
+      "description": "Guard against destructive git commands like force push, hard reset and history rewrites with policy, hooks and safe alternatives.",
+      "category": "Developer & engineering",
+      "example_prompt": "Stop my agent from running destructive git commands",
+      "inspired_by": "mattpocock/skills git-guardrails-claude-code",
+      "page": "https://mossen.github.io/muse-skills/skills/git-destructive-command-guardrails/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/git-destructive-command-guardrails",
+      "install_npx": "npx skills add mossen/muse-skills --skill git-destructive-command-guardrails"
     },
     {
       "name": "grill-me-plan-stress-test",
@@ -308,6 +396,39 @@
       "install_npx": "npx skills add mossen/muse-skills --skill last30days-research"
     },
     {
+      "name": "mcp-doctor",
+      "title": "MCP doctor",
+      "description": "Diagnose a broken MCP server or connection across config, transport, auth, tool listing and logs, without printing secret values or changing config unapproved.",
+      "category": "Developer & engineering",
+      "example_prompt": "My MCP server stopped working, diagnose it",
+      "inspired_by": "Original to this collection",
+      "page": "https://mossen.github.io/muse-skills/skills/mcp-doctor/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/mcp-doctor",
+      "install_npx": "npx skills add mossen/muse-skills --skill mcp-doctor"
+    },
+    {
+      "name": "mcp-server-builder",
+      "title": "MCP server builder",
+      "description": "Design, build and test a Model Context Protocol (MCP) server that wraps an external API, covering tool design, authentication, error handling and local verification.",
+      "category": "Developer & engineering",
+      "example_prompt": "Build an MCP server for this API",
+      "inspired_by": "anthropics/skills mcp-builder",
+      "page": "https://mossen.github.io/muse-skills/skills/mcp-server-builder/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/mcp-server-builder",
+      "install_npx": "npx skills add mossen/muse-skills --skill mcp-server-builder"
+    },
+    {
+      "name": "merge-conflict-resolution",
+      "title": "Merge conflict resolution",
+      "description": "Resolve in-progress merge and rebase conflicts semantically, preserving both sides' intent and verifying with tests.",
+      "category": "Developer & engineering",
+      "example_prompt": "Resolve these merge conflicts properly",
+      "inspired_by": "mattpocock/skills resolving-merge-conflicts",
+      "page": "https://mossen.github.io/muse-skills/skills/merge-conflict-resolution/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/merge-conflict-resolution",
+      "install_npx": "npx skills add mossen/muse-skills --skill merge-conflict-resolution"
+    },
+    {
       "name": "mobile-app-design",
       "title": "Mobile app design",
       "description": "Design mobile app screens and flows as tappable Muse mockups when the user wants an app idea designed before it is built.",
@@ -317,6 +438,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/mobile-app-design/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/mobile-app-design",
       "install_npx": "npx skills add mossen/muse-skills --skill mobile-app-design"
+    },
+    {
+      "name": "motion-and-interaction-polish",
+      "title": "Motion and interaction polish",
+      "description": "Polish UI animation and interaction with springs, easing, gestures, reduced-motion support and perceived-performance fixes.",
+      "category": "Design & creator",
+      "example_prompt": "Polish the animations and interactions in this UI",
+      "inspired_by": "emilkowalski/skills emil-design-eng",
+      "page": "https://mossen.github.io/muse-skills/skills/motion-and-interaction-polish/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/motion-and-interaction-polish",
+      "install_npx": "npx skills add mossen/muse-skills --skill motion-and-interaction-polish"
     },
     {
       "name": "ponytail-minimal-code",
@@ -330,6 +462,28 @@
       "install_npx": "npx skills add mossen/muse-skills --skill ponytail-minimal-code"
     },
     {
+      "name": "postgres-schema-rls-performance",
+      "title": "Postgres schema, RLS and performance",
+      "description": "Design and review vendor-neutral Postgres schemas, migrations, row-level security and indexes, and diagnose slow queries from EXPLAIN evidence before proposing changes.",
+      "category": "Developer & engineering",
+      "example_prompt": "Review my Postgres schema and slow queries",
+      "inspired_by": "supabase/agent-skills supabase-postgres-best-practices",
+      "page": "https://mossen.github.io/muse-skills/skills/postgres-schema-rls-performance/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/postgres-schema-rls-performance",
+      "install_npx": "npx skills add mossen/muse-skills --skill postgres-schema-rls-performance"
+    },
+    {
+      "name": "pricing-and-packaging",
+      "title": "Pricing and packaging",
+      "description": "Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown.",
+      "category": "Product, research & growth",
+      "example_prompt": "Help me price and package my product",
+      "inspired_by": "coreyhaines31/marketingskills pricing",
+      "page": "https://mossen.github.io/muse-skills/skills/pricing-and-packaging/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/pricing-and-packaging",
+      "install_npx": "npx skills add mossen/muse-skills --skill pricing-and-packaging"
+    },
+    {
       "name": "project-ledger",
       "title": "Project ledger: one project, one truth",
       "description": "Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes.",
@@ -339,6 +493,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/project-ledger/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/project-ledger",
       "install_npx": "npx skills add mossen/muse-skills --skill project-ledger"
+    },
+    {
+      "name": "react-composition-patterns",
+      "title": "React composition patterns",
+      "description": "Refactor React components toward compound components and children-based composition, replacing boolean-prop proliferation with scalable component APIs.",
+      "category": "Developer & engineering",
+      "example_prompt": "Refactor these React components to composition patterns",
+      "inspired_by": "vercel-labs/agent-skills vercel-composition-patterns",
+      "page": "https://mossen.github.io/muse-skills/skills/react-composition-patterns/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/react-composition-patterns",
+      "install_npx": "npx skills add mossen/muse-skills --skill react-composition-patterns"
     },
     {
       "name": "react-performance",
@@ -385,6 +550,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill security-audit-multi-agent"
     },
     {
+      "name": "seo-audit-and-fix-plan",
+      "title": "SEO audit and fix plan",
+      "description": "Audit a website's technical, on-page and local SEO — crawlability, indexation, metadata, internal links and schema — and produce a prioritised, evidence-based fix plan without promising rankings.",
+      "category": "Product, research & growth",
+      "example_prompt": "Audit my website SEO and give me a fix plan",
+      "inspired_by": "coreyhaines31/marketingskills seo-audit",
+      "page": "https://mossen.github.io/muse-skills/skills/seo-audit-and-fix-plan/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/seo-audit-and-fix-plan",
+      "install_npx": "npx skills add mossen/muse-skills --skill seo-audit-and-fix-plan"
+    },
+    {
       "name": "ship-review-browser-qa",
       "title": "Ship review and browser QA",
       "description": "Run a founder style review, real browser QA and ship checklist with evidence before a release or pull request.",
@@ -405,6 +581,17 @@
       "page": "https://mossen.github.io/muse-skills/skills/skill-creator-evals/",
       "source": "https://github.com/mossen/muse-skills/tree/main/skills/skill-creator-evals",
       "install_npx": "npx skills add mossen/muse-skills --skill skill-creator-evals"
+    },
+    {
+      "name": "skill-lint",
+      "title": "Skill lint",
+      "description": "Audit existing agent skills for frontmatter mismatches, trigger overlap, token bloat, stale counts and missing approval gates, with ranked fixes.",
+      "category": "Developer & engineering",
+      "example_prompt": "Lint my installed skills for trigger conflicts",
+      "inspired_by": "Original to this collection",
+      "page": "https://mossen.github.io/muse-skills/skills/skill-lint/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/skill-lint",
+      "install_npx": "npx skills add mossen/muse-skills --skill skill-lint"
     },
     {
       "name": "spec-to-ship-lifecycle",

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CI/CD quality gates skill for Muse | Muse Skills</title>
+<meta name="description" content="Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/skills/ci-cd-quality-gates/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/ci-cd-quality-gates/">
+<meta property="og:title" content="CI/CD quality gates skill for Muse | Muse Skills">
+<meta property="og:description" content="Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="../../guides/install-muse-skills/">Guides</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<div class="group" style="color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin-top:18px">Developer &amp; engineering</div>
+<h1>CI/CD quality gates</h1>
+<p class="lede">Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy.</p>
+<div class="meta"><span><code>ci-cd-quality-gates</code></span>
+<span>Try saying: “Set up CI quality gates for this repo”</span>
+<span>Inspired by <a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a> ci-cd-and-automation</span>
+<span>MIT licensed</span></div>
+</section>
+<section class="install" style="margin-top:26px">
+<div class="box"><h2>Install in Muse</h2>
+<pre>Install the ci-cd-quality-gates skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/ci-cd-quality-gates/SKILL.md and skills/ci-cd-quality-gates/skill.yaml first, check them for anything unsafe, then copy the skills/ci-cd-quality-gates folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.</pre>
+<button class="copy" data-copy="Install the ci-cd-quality-gates skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/ci-cd-quality-gates/SKILL.md and skills/ci-cd-quality-gates/skill.yaml first, check them for anything unsafe, then copy the skills/ci-cd-quality-gates folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.">Copy install prompt</button></div>
+<div class="box"><h2>Install with npx</h2>
+<pre>npx skills add mossen/muse-skills --skill ci-cd-quality-gates</pre>
+<button class="copy" data-copy="npx skills add mossen/muse-skills --skill ci-cd-quality-gates">Copy npx command</button></div>
+</section>
+<article class="doc">
+<p>Build a pipeline that catches real problems fast, blocks bad releases, and makes deploying boring and reversible.</p>
+<p>Try saying: &quot;Set up CI quality gates for this repo&quot;</p>
+<h2>Map the current state</h2>
+<ul><li>Inventory existing tests, linters, type checks, build steps and deploy targets.</li><li>Time each step; put fast checks first so failures surface in minutes, not half an hour.</li><li>Note flaky tests explicitly — quarantine and fix them, never silently retry forever.</li></ul>
+<h2>Layer the gates</h2>
+<ul><li>On every push: format/lint, type check, unit tests, build.</li><li>On pull request: integration tests, dependency and secret scanning, coverage floor.</li><li>Before release: end-to-end smoke tests, artefact signing, changelog check.</li><li>Make required checks actually required in branch protection; a gate anyone can bypass is decoration.</li></ul>
+<h2>Deploy and roll back safely</h2>
+<ul><li>Use staging that mirrors production, then progressive rollout (canary or percentage).</li><li>Define automatic rollback triggers: error rate, latency, failed health checks.</li><li>Keep migrations backward-compatible so old and new code can run side by side.</li><li>Practise rollback once before you need it; document the exact commands.</li></ul>
+<h2>Honesty and approval gates</h2>
+<ul><li>Report gate results as they are; never weaken a threshold just to go green without saying so.</li><li>Get explicit approval before changing pipeline configuration, branch protection, secrets, or deploying to production.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+</article>
+<p>Source:
+<a href="https://github.com/mossen/muse-skills/blob/main/skills/ci-cd-quality-gates/SKILL.md">SKILL.md on GitHub</a> ·
+<a href="https://github.com/mossen/muse-skills/tree/main/skills/ci-cd-quality-gates">skill folder</a></p>
+<section class="doc faq"><h2>Frequently asked questions</h2><h3>How do I install the CI/CD quality gates skill in Muse?</h3><p>Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/ci-cd-quality-gates/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill ci-cd-quality-gates. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/</p><h3>Is the ci-cd-quality-gates skill safe to install?</h3><p>The skill folder contains exactly two readable files, SKILL.md and skill.yaml — no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill.</p><h3>What does the CI/CD quality gates skill do?</h3><p>Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy. Try saying: “Set up CI quality gates for this repo”.</p></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I install the CI/CD quality gates skill in Muse?", "acceptedAnswer": {"@type": "Answer", "text": "Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/ci-cd-quality-gates/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill ci-cd-quality-gates. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/"}}, {"@type": "Question", "name": "Is the ci-cd-quality-gates skill safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "The skill folder contains exactly two readable files, SKILL.md and skill.yaml \u2014 no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill."}}, {"@type": "Question", "name": "What does the CI/CD quality gates skill do?", "acceptedAnswer": {"@type": "Answer", "text": "Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy. Try saying: \u201cSet up CI quality gates for this repo\u201d."}}]}</script>
+<nav class="related" aria-label="Related skills"><h2>More Developer &amp; engineering skills</h2><ul><li><a href="../accessibility-wcag-audit/">Accessibility WCAG audit</a></li><li><a href="../api-interface-design/">API and interface design</a></li><li><a href="../code-review-two-axis/">Code review two axis</a></li><li><a href="../codebase-knowledge-graph/">Codebase knowledge graph</a></li><li><a href="../context-diet-engineering/">Context diet engineering</a></li><li><a href="../deep-module-design/">Deep module design</a></li><li><a href="../diagnosing-bugs/">Diagnosing bugs</a></li><li><a href="../domain-modeling/">Domain modeling</a></li><li><a href="../find-and-vet-skills/">Find and vet skills</a></li><li><a href="../git-destructive-command-guardrails/">Git destructive-command guardrails</a></li><li><a href="../improve-codebase-architecture/">Improve codebase architecture</a></li><li><a href="../issue-triage/">Issue triage</a></li><li><a href="../karpathy-coding-principles/">Karpathy coding principles</a></li><li><a href="../mcp-doctor/">MCP doctor</a></li><li><a href="../mcp-server-builder/">MCP server builder</a></li><li><a href="../merge-conflict-resolution/">Merge conflict resolution</a></li><li><a href="../ponytail-minimal-code/">Ponytail minimal code</a></li><li><a href="../postgres-schema-rls-performance/">Postgres schema, RLS and performance</a></li><li><a href="../react-composition-patterns/">React composition patterns</a></li><li><a href="../react-performance/">React performance</a></li><li><a href="../security-audit-multi-agent/">Security audit multi agent</a></li><li><a href="../ship-review-browser-qa/">Ship review and browser QA</a></li><li><a href="../skill-creator-evals/">Skill creator with evals</a></li><li><a href="../skill-lint/">Skill lint</a></li><li><a href="../spec-to-ship-lifecycle/">Spec to ship lifecycle</a></li><li><a href="../test-driven-development/">Test driven development</a></li><li><a href="../understand-unfamiliar-codebase/">Understand unfamiliar codebase</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "CI/CD quality gates", "item": "https://mossen.github.io/muse-skills/skills/ci-cd-quality-gates/"}]}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="../../guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="../../guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="../../guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

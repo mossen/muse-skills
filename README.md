@@ -12,7 +12,7 @@
 
 Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
-> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 40 automated tests and offline benchmarks run in CI on every push · trigger matching 88.4% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
+> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 43 automated tests and offline benchmarks run in CI on every push · trigger matching 93.3% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
 
 ![Install Muse Skills](assets/demo.svg)
 
@@ -127,6 +127,17 @@ Every skill in this repository must:
 | [`spec-to-ship-lifecycle`](skills/spec-to-ship-lifecycle/SKILL.md) | “Take this feature from spec to ship” | addyosmani/agent-skills |
 | [`issue-triage`](skills/issue-triage/SKILL.md) | “Triage these bug reports into ready briefs” | mattpocock/skills triage |
 | [`skill-creator-evals`](skills/skill-creator-evals/SKILL.md) | “Create a skill for this workflow and test it” | anthropics/skills skill-creator |
+| [`mcp-server-builder`](skills/mcp-server-builder/SKILL.md) | “Build an MCP server for this API” | anthropics/skills mcp-builder |
+| [`mcp-doctor`](skills/mcp-doctor/SKILL.md) | “My MCP server stopped working, diagnose it” | Original to this collection |
+| [`skill-lint`](skills/skill-lint/SKILL.md) | “Lint my installed skills for trigger conflicts” | Original to this collection |
+| [`context-diet-engineering`](skills/context-diet-engineering/SKILL.md) | “Put my agent context on a diet, it keeps drifting” | addyosmani/agent-skills context-engineering |
+| [`api-interface-design`](skills/api-interface-design/SKILL.md) | “Design a stable API for this feature” | addyosmani/agent-skills api-and-interface-design |
+| [`ci-cd-quality-gates`](skills/ci-cd-quality-gates/SKILL.md) | “Set up CI quality gates for this repo” | addyosmani/agent-skills ci-cd-and-automation |
+| [`postgres-schema-rls-performance`](skills/postgres-schema-rls-performance/SKILL.md) | “Review my Postgres schema and slow queries” | supabase/agent-skills supabase-postgres-best-practices |
+| [`accessibility-wcag-audit`](skills/accessibility-wcag-audit/SKILL.md) | “Audit this site for WCAG accessibility” | addyosmani/agent-skills accessibility-engineering |
+| [`git-destructive-command-guardrails`](skills/git-destructive-command-guardrails/SKILL.md) | “Stop my agent from running destructive git commands” | mattpocock/skills git-guardrails-claude-code |
+| [`merge-conflict-resolution`](skills/merge-conflict-resolution/SKILL.md) | “Resolve these merge conflicts properly” | mattpocock/skills resolving-merge-conflicts |
+| [`react-composition-patterns`](skills/react-composition-patterns/SKILL.md) | “Refactor these React components to composition patterns” | vercel-labs/agent-skills vercel-composition-patterns |
 
 ### Design & creator
 
@@ -145,6 +156,7 @@ Every skill in this repository must:
 | [`humanizer-writing`](skills/humanizer-writing/SKILL.md) | “Humanize this text, keep my voice” | blader/humanizer |
 | [`ig-post`](skills/ig-post/SKILL.md) | “Make me an Instagram post with caption and hashtags” | Original to this collection |
 | [`create-logo`](skills/create-logo/SKILL.md) | “Create a logo for my business and give me three options” | Original to this collection |
+| [`motion-and-interaction-polish`](skills/motion-and-interaction-polish/SKILL.md) | “Polish the animations and interactions in this UI” | emilkowalski/skills emil-design-eng |
 
 ### Product, research & growth
 
@@ -157,6 +169,10 @@ Every skill in this repository must:
 | [`agent-reach-research`](skills/agent-reach-research/SKILL.md) | “Research this across Reddit, X, YouTube and GitHub” | Panniantong/Agent-Reach |
 | [`last30days-research`](skills/last30days-research/SKILL.md) | “What are people saying about this in the last 30 days” | mvanhorn/last30days-skill |
 | [`reddit-community-outreach`](skills/reddit-community-outreach/SKILL.md) | “Find Reddit threads asking for this and draft replies” | flowkit-labs/skills reddit-automation |
+| [`seo-audit-and-fix-plan`](skills/seo-audit-and-fix-plan/SKILL.md) | “Audit my website SEO and give me a fix plan” | coreyhaines31/marketingskills seo-audit |
+| [`conversion-copywriting`](skills/conversion-copywriting/SKILL.md) | “Write landing page copy that converts for my product” | coreyhaines31/marketingskills copywriting |
+| [`pricing-and-packaging`](skills/pricing-and-packaging/SKILL.md) | “Help me price and package my product” | coreyhaines31/marketingskills pricing |
+| [`ab-test-design-and-readout`](skills/ab-test-design-and-readout/SKILL.md) | “Design an A/B experiment and tell me how long to run it” | coreyhaines31/marketingskills ab-testing |
 
 ### Productivity & everyday
 
@@ -168,6 +184,7 @@ Every skill in this repository must:
 | [`teach-me-workspace`](skills/teach-me-workspace/SKILL.md) | “Teach me this step by step with practice” | mattpocock/skills teach |
 | [`career-ops-job-search`](skills/career-ops-job-search/SKILL.md) | “Score this job against my CV” | career-ops-hq/career-ops |
 | [`caveman-terse-mode`](skills/caveman-terse-mode/SKILL.md) | “Caveman mode, be brief” | JuliusBrussee/caveman |
+| [`action-first-answers`](skills/action-first-answers/SKILL.md) | “Action-first mode: just tell me the next step” | ayghri/i-have-adhd |
 
 ## Project ledger
 
@@ -181,7 +198,7 @@ checks against reality. The format, template, renderer and validator
 
 ## How skills are selected
 
-The founding collection was ranked by skills.sh installs and selected from the most-starred Claude/agent-skill repositories on GitHub. Popularity was checked on 26 December 2026, and the collection will grow as new skills pass the same quality bar.
+The founding collection was ranked by skills.sh installs and selected from the most-starred Claude/agent-skill repositories on GitHub. Popularity was checked on 26 December 2026 for the founding collection and 28–29 December 2026 for the expansion toward 60, and the collection will grow as new skills pass the same quality bar.
 
 Installs and stars measure attention, not quality, so lookalikes, bundle-inflated entries, near-duplicates and capabilities Muse already provides were excluded. Each selected workflow was then rewritten for Muse’s tools, memory, browser, artifacts and approval model.
 

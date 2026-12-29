@@ -1,0 +1,5 @@
+name: api-interface-design
+title: "API and interface design"
+description: "Design stable public API contracts for REST, GraphQL and service interfaces, covering boundaries, versioning, error shapes and deprecation."
+category: "Work and knowledge"
+include_in_prompt: false

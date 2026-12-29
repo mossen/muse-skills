@@ -1,0 +1,5 @@
+name: react-composition-patterns
+title: "React composition patterns"
+description: "Refactor React components toward compound components and children-based composition, replacing boolean-prop proliferation with scalable component APIs."
+category: "Work and knowledge"
+include_in_prompt: false

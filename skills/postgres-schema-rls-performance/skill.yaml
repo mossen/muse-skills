@@ -1,0 +1,5 @@
+name: postgres-schema-rls-performance
+title: "Postgres schema, RLS and performance"
+description: "Design and review vendor-neutral Postgres schemas, migrations, row-level security and indexes, and diagnose slow queries from EXPLAIN evidence before proposing changes."
+category: "Work and knowledge"
+include_in_prompt: false

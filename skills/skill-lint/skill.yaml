@@ -1,0 +1,5 @@
+name: skill-lint
+title: "Skill lint"
+description: "Audit existing agent skills for frontmatter mismatches, trigger overlap, token bloat, stale counts and missing approval gates, with ranked fixes."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: motion-and-interaction-polish
+title: "Motion and interaction polish"
+description: "Polish UI animation and interaction with springs, easing, gestures, reduced-motion support and perceived-performance fixes."
+category: "Creation"
+include_in_prompt: false

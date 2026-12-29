@@ -1,22 +1,46 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "note": "Baseline for the collection as committed; rerun after changes and compare.",
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
-    "skill_count": 43,
-    "total_bytes": 99275,
-    "total_estimated_tokens": 24801,
+    "skill_count": 60,
+    "total_bytes": 144785,
+    "total_estimated_tokens": 36156,
     "per_skill_bytes": {
       "min": 1722,
-      "median": 1973,
+      "median": 2116.5,
       "max": 6460
     },
     "description_chars": {
-      "min": 100,
-      "median": 118,
+      "min": 97,
+      "median": 124.0,
       "max": 198
     },
     "per_skill": [
+      {
+        "skill": "ab-test-design-and-readout",
+        "skill_md_bytes": 2582,
+        "skill_yaml_bytes": 267,
+        "total_bytes": 2849,
+        "estimated_tokens": 711,
+        "description_chars": 135
+      },
+      {
+        "skill": "accessibility-wcag-audit",
+        "skill_md_bytes": 2459,
+        "skill_yaml_bytes": 303,
+        "total_bytes": 2762,
+        "estimated_tokens": 688,
+        "description_chars": 162
+      },
+      {
+        "skill": "action-first-answers",
+        "skill_md_bytes": 2455,
+        "skill_yaml_bytes": 253,
+        "total_bytes": 2708,
+        "estimated_tokens": 674,
+        "description_chars": 129
+      },
       {
         "skill": "agent-reach-research",
         "skill_md_bytes": 1673,
@@ -24,6 +48,14 @@
         "total_bytes": 1925,
         "estimated_tokens": 481,
         "description_chars": 123
+      },
+      {
+        "skill": "api-interface-design",
+        "skill_md_bytes": 2262,
+        "skill_yaml_bytes": 272,
+        "total_bytes": 2534,
+        "estimated_tokens": 632,
+        "description_chars": 139
       },
       {
         "skill": "brainstorming-design-first",
@@ -50,6 +82,14 @@
         "description_chars": 108
       },
       {
+        "skill": "ci-cd-quality-gates",
+        "skill_md_bytes": 2161,
+        "skill_yaml_bytes": 231,
+        "total_bytes": 2392,
+        "estimated_tokens": 598,
+        "description_chars": 104
+      },
+      {
         "skill": "code-review-two-axis",
         "skill_md_bytes": 1771,
         "skill_yaml_bytes": 242,
@@ -66,6 +106,14 @@
         "description_chars": 101
       },
       {
+        "skill": "context-diet-engineering",
+        "skill_md_bytes": 2449,
+        "skill_yaml_bytes": 297,
+        "total_bytes": 2746,
+        "estimated_tokens": 684,
+        "description_chars": 156
+      },
+      {
         "skill": "continuous-learning-instincts",
         "skill_md_bytes": 1700,
         "skill_yaml_bytes": 273,
@@ -80,6 +128,14 @@
         "total_bytes": 2105,
         "estimated_tokens": 526,
         "description_chars": 130
+      },
+      {
+        "skill": "conversion-copywriting",
+        "skill_md_bytes": 2390,
+        "skill_yaml_bytes": 281,
+        "total_bytes": 2671,
+        "estimated_tokens": 667,
+        "description_chars": 159
       },
       {
         "skill": "create-logo",
@@ -115,11 +171,11 @@
       },
       {
         "skill": "diagnosing-bugs",
-        "skill_md_bytes": 1833,
-        "skill_yaml_bytes": 220,
-        "total_bytes": 2053,
-        "estimated_tokens": 513,
-        "description_chars": 101
+        "skill_md_bytes": 1829,
+        "skill_yaml_bytes": 216,
+        "total_bytes": 2045,
+        "estimated_tokens": 511,
+        "description_chars": 97
       },
       {
         "skill": "domain-modeling",
@@ -144,6 +200,14 @@
         "total_bytes": 2309,
         "estimated_tokens": 577,
         "description_chars": 134
+      },
+      {
+        "skill": "git-destructive-command-guardrails",
+        "skill_md_bytes": 2295,
+        "skill_yaml_bytes": 286,
+        "total_bytes": 2581,
+        "estimated_tokens": 643,
+        "description_chars": 129
       },
       {
         "skill": "grill-me-plan-stress-test",
@@ -234,12 +298,44 @@
         "description_chars": 117
       },
       {
+        "skill": "mcp-doctor",
+        "skill_md_bytes": 2580,
+        "skill_yaml_bytes": 268,
+        "total_bytes": 2848,
+        "estimated_tokens": 711,
+        "description_chars": 159
+      },
+      {
+        "skill": "mcp-server-builder",
+        "skill_md_bytes": 2348,
+        "skill_yaml_bytes": 290,
+        "total_bytes": 2638,
+        "estimated_tokens": 659,
+        "description_chars": 165
+      },
+      {
+        "skill": "merge-conflict-resolution",
+        "skill_md_bytes": 2122,
+        "skill_yaml_bytes": 255,
+        "total_bytes": 2377,
+        "estimated_tokens": 594,
+        "description_chars": 116
+      },
+      {
         "skill": "mobile-app-design",
         "skill_md_bytes": 2102,
         "skill_yaml_bytes": 234,
         "total_bytes": 2336,
         "estimated_tokens": 584,
         "description_chars": 121
+      },
+      {
+        "skill": "motion-and-interaction-polish",
+        "skill_md_bytes": 2285,
+        "skill_yaml_bytes": 260,
+        "total_bytes": 2545,
+        "estimated_tokens": 636,
+        "description_chars": 123
       },
       {
         "skill": "ponytail-minimal-code",
@@ -250,12 +346,36 @@
         "description_chars": 122
       },
       {
+        "skill": "postgres-schema-rls-performance",
+        "skill_md_bytes": 2514,
+        "skill_yaml_bytes": 324,
+        "total_bytes": 2838,
+        "estimated_tokens": 710,
+        "description_chars": 168
+      },
+      {
+        "skill": "pricing-and-packaging",
+        "skill_md_bytes": 2596,
+        "skill_yaml_bytes": 283,
+        "total_bytes": 2879,
+        "estimated_tokens": 718,
+        "description_chars": 162
+      },
+      {
         "skill": "project-ledger",
         "skill_md_bytes": 5908,
         "skill_yaml_bytes": 339,
         "total_bytes": 6247,
         "estimated_tokens": 1555,
         "description_chars": 198
+      },
+      {
+        "skill": "react-composition-patterns",
+        "skill_md_bytes": 2527,
+        "skill_yaml_bytes": 292,
+        "total_bytes": 2819,
+        "estimated_tokens": 703,
+        "description_chars": 151
       },
       {
         "skill": "react-performance",
@@ -290,6 +410,14 @@
         "description_chars": 113
       },
       {
+        "skill": "seo-audit-and-fix-plan",
+        "skill_md_bytes": 2570,
+        "skill_yaml_bytes": 322,
+        "total_bytes": 2892,
+        "estimated_tokens": 720,
+        "description_chars": 195
+      },
+      {
         "skill": "ship-review-browser-qa",
         "skill_md_bytes": 1667,
         "skill_yaml_bytes": 247,
@@ -304,6 +432,14 @@
         "total_bytes": 1993,
         "estimated_tokens": 498,
         "description_chars": 104
+      },
+      {
+        "skill": "skill-lint",
+        "skill_md_bytes": 2185,
+        "skill_yaml_bytes": 254,
+        "total_bytes": 2439,
+        "estimated_tokens": 609,
+        "description_chars": 145
       },
       {
         "skill": "spec-to-ship-lifecycle",
@@ -365,12 +501,12 @@
   },
   "trigger": {
     "method": "IDF-weighted keyword overlap of prompt vs name+title+description (lexical proxy, not LLM routing)",
-    "positive_cases": 43,
+    "positive_cases": 60,
     "negative_cases": 12,
-    "top1_accuracy": 0.8837,
+    "top1_accuracy": 0.9333,
     "top3_accuracy": 1.0,
-    "mean_keyword_coverage": 0.613,
-    "negative_false_positive_rate": 0.1667,
+    "mean_keyword_coverage": 0.6294,
+    "negative_false_positive_rate": 0.0833,
     "no_match_threshold": 0.2,
     "misses": [
       {
@@ -382,44 +518,31 @@
         "keyword_coverage": 0.4
       },
       {
-        "prompt": "Diagnose this bug properly before fixing",
-        "expected": "diagnosing-bugs",
-        "top1": "test-driven-development",
-        "top1_score": 0.464,
-        "expected_rank": 3,
-        "keyword_coverage": 0.25
-      },
-      {
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2094,
+        "top1_score": 0.2087,
         "expected_rank": 2,
         "keyword_coverage": 0.0
       },
       {
         "prompt": "Make this React page faster and prove it",
         "expected": "react-performance",
-        "top1": "design-taste-art-direction",
-        "top1_score": 0.1876,
-        "expected_rank": 3,
+        "top1": "react-composition-patterns",
+        "top1_score": 0.1819,
+        "expected_rank": 2,
         "keyword_coverage": 0.2
       },
       {
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5187,
+        "top1_score": 0.5195,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       }
     ],
     "false_positives": [
-      {
-        "prompt": "Book me a flight to Melbourne next Friday",
-        "matched": "react-performance",
-        "score": 0.2
-      },
       {
         "prompt": "Who won the football last night?",
         "matched": "last30days-research",
@@ -428,12 +551,44 @@
     ],
     "cases": [
       {
+        "prompt": "Design an A/B experiment and tell me how long to run it",
+        "expected": "ab-test-design-and-readout",
+        "top1": "ab-test-design-and-readout",
+        "top1_score": 0.3491,
+        "expected_rank": 1,
+        "keyword_coverage": 0.4
+      },
+      {
+        "prompt": "Audit this site for WCAG accessibility",
+        "expected": "accessibility-wcag-audit",
+        "top1": "accessibility-wcag-audit",
+        "top1_score": 0.7241,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5
+      },
+      {
+        "prompt": "Action-first mode: just tell me the next step",
+        "expected": "action-first-answers",
+        "top1": "action-first-answers",
+        "top1_score": 0.5461,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5714
+      },
+      {
         "prompt": "Research this across Reddit, X, YouTube and GitHub",
         "expected": "agent-reach-research",
         "top1": "agent-reach-research",
-        "top1_score": 0.3659,
+        "top1_score": 0.3618,
         "expected_rank": 1,
         "keyword_coverage": 0.2
+      },
+      {
+        "prompt": "Design a stable API for this feature",
+        "expected": "api-interface-design",
+        "top1": "api-interface-design",
+        "top1_score": 0.7061,
+        "expected_rank": 1,
+        "keyword_coverage": 0.75
       },
       {
         "prompt": "Brainstorm this with me before building",
@@ -460,10 +615,18 @@
         "keyword_coverage": 0.0
       },
       {
+        "prompt": "Set up CI quality gates for this repo",
+        "expected": "ci-cd-quality-gates",
+        "top1": "ci-cd-quality-gates",
+        "top1_score": 0.4922,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5
+      },
+      {
         "prompt": "Review this diff against the spec and standards",
         "expected": "code-review-two-axis",
         "top1": "code-review-two-axis",
-        "top1_score": 0.8109,
+        "top1_score": 0.8151,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -476,10 +639,18 @@
         "keyword_coverage": 0.4
       },
       {
+        "prompt": "Put my agent context on a diet, it keeps drifting",
+        "expected": "context-diet-engineering",
+        "top1": "context-diet-engineering",
+        "top1_score": 0.6492,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5
+      },
+      {
         "prompt": "Learn from this session and save the lesson",
         "expected": "continuous-learning-instincts",
         "top1": "continuous-learning-instincts",
-        "top1_score": 0.4873,
+        "top1_score": 0.4883,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -487,9 +658,17 @@
         "prompt": "Write a handoff so another agent can continue",
         "expected": "conversation-handoff",
         "top1": "conversation-handoff",
-        "top1_score": 0.787,
+        "top1_score": 0.8012,
         "expected_rank": 1,
         "keyword_coverage": 0.8
+      },
+      {
+        "prompt": "Write landing page copy that converts for my product",
+        "expected": "conversion-copywriting",
+        "top1": "conversion-copywriting",
+        "top1_score": 0.8354,
+        "expected_rank": 1,
+        "keyword_coverage": 0.8333
       },
       {
         "prompt": "Create a logo for my business and give me three options",
@@ -503,7 +682,7 @@
         "prompt": "Design a clean interface for this module",
         "expected": "deep-module-design",
         "top1": "deep-module-design",
-        "top1_score": 0.458,
+        "top1_score": 0.4583,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -526,10 +705,10 @@
       {
         "prompt": "Diagnose this bug properly before fixing",
         "expected": "diagnosing-bugs",
-        "top1": "test-driven-development",
-        "top1_score": 0.464,
-        "expected_rank": 3,
-        "keyword_coverage": 0.25
+        "top1": "diagnosing-bugs",
+        "top1_score": 0.4905,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5
       },
       {
         "prompt": "Build a glossary and domain model for this project",
@@ -543,7 +722,7 @@
         "prompt": "Find a skill for X and check it is safe",
         "expected": "find-and-vet-skills",
         "top1": "find-and-vet-skills",
-        "top1_score": 0.7149,
+        "top1_score": 0.7145,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -551,15 +730,23 @@
         "prompt": "Redesign this landing page so it does not look generic",
         "expected": "frontend-design",
         "top1": "frontend-design",
-        "top1_score": 0.6449,
+        "top1_score": 0.6332,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
+      },
+      {
+        "prompt": "Stop my agent from running destructive git commands",
+        "expected": "git-destructive-command-guardrails",
+        "top1": "git-destructive-command-guardrails",
+        "top1_score": 0.5388,
+        "expected_rank": 1,
+        "keyword_coverage": 0.5
       },
       {
         "prompt": "Grill me on this business plan",
         "expected": "grill-me-plan-stress-test",
         "top1": "grill-me-plan-stress-test",
-        "top1_score": 0.6505,
+        "top1_score": 0.6463,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -567,7 +754,7 @@
         "prompt": "Grill this design against our project docs",
         "expected": "grill-with-docs",
         "top1": "grill-with-docs",
-        "top1_score": 0.6768,
+        "top1_score": 0.683,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -575,7 +762,7 @@
         "prompt": "Humanize this text, keep my voice",
         "expected": "humanizer-writing",
         "top1": "humanizer-writing",
-        "top1_score": 0.7389,
+        "top1_score": 0.7398,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -583,7 +770,7 @@
         "prompt": "Make a 15 second promo video from this script",
         "expected": "hyperframes-html-video",
         "top1": "hyperframes-html-video",
-        "top1_score": 0.3075,
+        "top1_score": 0.3095,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -591,7 +778,7 @@
         "prompt": "Make me an Instagram post with caption and hashtags",
         "expected": "ig-post",
         "top1": "ig-post",
-        "top1_score": 0.7917,
+        "top1_score": 0.7924,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -599,7 +786,7 @@
         "prompt": "Scan this codebase for architecture improvements",
         "expected": "improve-codebase-architecture",
         "top1": "improve-codebase-architecture",
-        "top1_score": 0.728,
+        "top1_score": 0.7298,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -607,7 +794,7 @@
         "prompt": "Turn this system into an interactive diagram",
         "expected": "interactive-architecture-diagrams",
         "top1": "interactive-architecture-diagrams",
-        "top1_score": 0.7247,
+        "top1_score": 0.7267,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -623,7 +810,7 @@
         "prompt": "Triage these bug reports into ready briefs",
         "expected": "issue-triage",
         "top1": "issue-triage",
-        "top1_score": 0.8225,
+        "top1_score": 0.8233,
         "expected_rank": 1,
         "keyword_coverage": 0.8333
       },
@@ -631,7 +818,7 @@
         "prompt": "Use Karpathy principles for this code change",
         "expected": "karpathy-coding-principles",
         "top1": "karpathy-coding-principles",
-        "top1_score": 0.5463,
+        "top1_score": 0.5426,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -639,9 +826,33 @@
         "prompt": "What are people saying about this in the last 30 days",
         "expected": "last30days-research",
         "top1": "last30days-research",
-        "top1_score": 0.8255,
+        "top1_score": 0.8261,
         "expected_rank": 1,
         "keyword_coverage": 0.8333
+      },
+      {
+        "prompt": "My MCP server stopped working, diagnose it",
+        "expected": "mcp-doctor",
+        "top1": "mcp-doctor",
+        "top1_score": 0.5974,
+        "expected_rank": 1,
+        "keyword_coverage": 0.6
+      },
+      {
+        "prompt": "Build an MCP server for this API",
+        "expected": "mcp-server-builder",
+        "top1": "mcp-server-builder",
+        "top1_score": 1.0,
+        "expected_rank": 1,
+        "keyword_coverage": 1.0
+      },
+      {
+        "prompt": "Resolve these merge conflicts properly",
+        "expected": "merge-conflict-resolution",
+        "top1": "merge-conflict-resolution",
+        "top1_score": 0.6,
+        "expected_rank": 1,
+        "keyword_coverage": 0.6
       },
       {
         "prompt": "Design my app idea as tappable screens",
@@ -652,27 +863,59 @@
         "keyword_coverage": 1.0
       },
       {
+        "prompt": "Polish the animations and interactions in this UI",
+        "expected": "motion-and-interaction-polish",
+        "top1": "motion-and-interaction-polish",
+        "top1_score": 1.0,
+        "expected_rank": 1,
+        "keyword_coverage": 1.0
+      },
+      {
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2094,
+        "top1_score": 0.2087,
         "expected_rank": 2,
         "keyword_coverage": 0.0
+      },
+      {
+        "prompt": "Review my Postgres schema and slow queries",
+        "expected": "postgres-schema-rls-performance",
+        "top1": "postgres-schema-rls-performance",
+        "top1_score": 1.0,
+        "expected_rank": 1,
+        "keyword_coverage": 1.0
+      },
+      {
+        "prompt": "Help me price and package my product",
+        "expected": "pricing-and-packaging",
+        "top1": "pricing-and-packaging",
+        "top1_score": 0.3439,
+        "expected_rank": 1,
+        "keyword_coverage": 0.3333
       },
       {
         "prompt": "Start a project ledger for this and keep it updated across chats",
         "expected": "project-ledger",
         "top1": "project-ledger",
-        "top1_score": 0.8436,
+        "top1_score": 0.8411,
         "expected_rank": 1,
         "keyword_coverage": 0.8571
       },
       {
+        "prompt": "Refactor these React components to composition patterns",
+        "expected": "react-composition-patterns",
+        "top1": "react-composition-patterns",
+        "top1_score": 0.8106,
+        "expected_rank": 1,
+        "keyword_coverage": 0.6667
+      },
+      {
         "prompt": "Make this React page faster and prove it",
         "expected": "react-performance",
-        "top1": "design-taste-art-direction",
-        "top1_score": 0.1876,
-        "expected_rank": 3,
+        "top1": "react-composition-patterns",
+        "top1_score": 0.1819,
+        "expected_rank": 2,
         "keyword_coverage": 0.2
       },
       {
@@ -687,7 +930,7 @@
         "prompt": "Make a templated video with captions in Remotion",
         "expected": "remotion-video",
         "top1": "remotion-video",
-        "top1_score": 0.7816,
+        "top1_score": 0.783,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -695,15 +938,23 @@
         "prompt": "Run a security audit on this project",
         "expected": "security-audit-multi-agent",
         "top1": "security-audit-multi-agent",
-        "top1_score": 0.5396,
+        "top1_score": 0.4845,
         "expected_rank": 1,
         "keyword_coverage": 0.5
+      },
+      {
+        "prompt": "Audit my website SEO and give me a fix plan",
+        "expected": "seo-audit-and-fix-plan",
+        "top1": "seo-audit-and-fix-plan",
+        "top1_score": 1.0,
+        "expected_rank": 1,
+        "keyword_coverage": 1.0
       },
       {
         "prompt": "Review, QA in the browser, then prepare to ship",
         "expected": "ship-review-browser-qa",
         "top1": "ship-review-browser-qa",
-        "top1_score": 0.6449,
+        "top1_score": 0.65,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -711,15 +962,23 @@
         "prompt": "Create a skill for this workflow and test it",
         "expected": "skill-creator-evals",
         "top1": "skill-creator-evals",
-        "top1_score": 0.7004,
+        "top1_score": 0.6883,
         "expected_rank": 1,
         "keyword_coverage": 0.75
+      },
+      {
+        "prompt": "Lint my installed skills for trigger conflicts",
+        "expected": "skill-lint",
+        "top1": "skill-lint",
+        "top1_score": 0.5621,
+        "expected_rank": 1,
+        "keyword_coverage": 0.4
       },
       {
         "prompt": "Take this feature from spec to ship",
         "expected": "spec-to-ship-lifecycle",
         "top1": "spec-to-ship-lifecycle",
-        "top1_score": 0.464,
+        "top1_score": 0.4499,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -727,7 +986,7 @@
         "prompt": "Teach me this step by step with practice",
         "expected": "teach-me-workspace",
         "top1": "teach-me-workspace",
-        "top1_score": 0.6667,
+        "top1_score": 0.6877,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -735,7 +994,7 @@
         "prompt": "Build this feature test first",
         "expected": "test-driven-development",
         "top1": "test-driven-development",
-        "top1_score": 0.6821,
+        "top1_score": 0.6648,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -751,7 +1010,7 @@
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5187,
+        "top1_score": 0.5195,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       },
@@ -767,7 +1026,7 @@
         "prompt": "Audit this interface for usability and accessibility",
         "expected": "web-interface-audit",
         "top1": "web-interface-audit",
-        "top1_score": 0.732,
+        "top1_score": 0.7116,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       }
@@ -776,8 +1035,8 @@
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 50.41,
-    "index_build_ms": 4.22,
-    "install_copy_ms": 9.84
+    "validation_ms": 77.58,
+    "index_build_ms": 12.39,
+    "install_copy_ms": 55.41
   }
 }

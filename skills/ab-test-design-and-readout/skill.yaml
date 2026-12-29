@@ -1,0 +1,5 @@
+name: ab-test-design-and-readout
+title: "A/B test design and readout"
+description: "Design an A/B experiment with hypothesis, sample size, runtime and guardrail metrics, then judge significance and ship, stop or extend."
+category: "Business"
+include_in_prompt: false

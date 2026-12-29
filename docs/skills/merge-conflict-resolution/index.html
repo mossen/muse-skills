@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merge conflict resolution skill for Muse | Muse Skills</title>
+<meta name="description" content="Resolve in-progress merge and rebase conflicts semantically, preserving both sides&#x27; intent and verifying with tests.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/skills/merge-conflict-resolution/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/merge-conflict-resolution/">
+<meta property="og:title" content="Merge conflict resolution skill for Muse | Muse Skills">
+<meta property="og:description" content="Resolve in-progress merge and rebase conflicts semantically, preserving both sides&#x27; intent and verifying with tests.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="../../guides/install-muse-skills/">Guides</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<div class="group" style="color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin-top:18px">Developer &amp; engineering</div>
+<h1>Merge conflict resolution</h1>
+<p class="lede">Resolve in-progress merge and rebase conflicts semantically, preserving both sides&#x27; intent and verifying with tests.</p>
+<div class="meta"><span><code>merge-conflict-resolution</code></span>
+<span>Try saying: “Resolve these merge conflicts properly”</span>
+<span>Inspired by <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> resolving-merge-conflicts</span>
+<span>MIT licensed</span></div>
+</section>
+<section class="install" style="margin-top:26px">
+<div class="box"><h2>Install in Muse</h2>
+<pre>Install the merge-conflict-resolution skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/merge-conflict-resolution/SKILL.md and skills/merge-conflict-resolution/skill.yaml first, check them for anything unsafe, then copy the skills/merge-conflict-resolution folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.</pre>
+<button class="copy" data-copy="Install the merge-conflict-resolution skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/merge-conflict-resolution/SKILL.md and skills/merge-conflict-resolution/skill.yaml first, check them for anything unsafe, then copy the skills/merge-conflict-resolution folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.">Copy install prompt</button></div>
+<div class="box"><h2>Install with npx</h2>
+<pre>npx skills add mossen/muse-skills --skill merge-conflict-resolution</pre>
+<button class="copy" data-copy="npx skills add mossen/muse-skills --skill merge-conflict-resolution">Copy npx command</button></div>
+</section>
+<article class="doc">
+<p>Resolve a merge or rebase already in progress by understanding what each side meant — never by blindly picking ours or theirs.</p>
+<p>Try saying: &quot;Resolve these merge conflicts properly&quot;</p>
+<h2>Understand before touching anything</h2>
+<ul><li>Check status: which operation is in progress, which files conflict, what is already staged.</li><li>For each conflict, read both versions plus the common ancestor and the commits behind them.</li><li>State each side&#x27;s intent in one sentence; if you cannot, ask before resolving.</li></ul>
+<h2>Resolve semantically</h2>
+<ul><li>Combine intents: keep both features, reconcile renamed symbols, merge config keys.</li><li>Watch for silent breakage: duplicated definitions, dropped imports, half-applied renames.</li><li>In lockfiles and generated files, regenerate from the merged source instead of hand-merging.</li><li>Keep the diff minimal; do not refactor unrelated code mid-merge.</li></ul>
+<h2>Verify the result</h2>
+<ul><li>Build, run the test suite, and run the specific tests covering both sides&#x27; changes.</li><li>Grep for leftover conflict markers and for symbols each side introduced.</li><li>Summarise per file what each side wanted and how the resolution preserves it.</li></ul>
+<h2>Honesty and approval gates</h2>
+<ul><li>Flag any conflict where intent is genuinely incompatible; present options, do not guess.</li><li>Get explicit approval before aborting the merge, discarding a side, or force-pushing the result.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+</article>
+<p>Source:
+<a href="https://github.com/mossen/muse-skills/blob/main/skills/merge-conflict-resolution/SKILL.md">SKILL.md on GitHub</a> ·
+<a href="https://github.com/mossen/muse-skills/tree/main/skills/merge-conflict-resolution">skill folder</a></p>
+<section class="doc faq"><h2>Frequently asked questions</h2><h3>How do I install the Merge conflict resolution skill in Muse?</h3><p>Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/merge-conflict-resolution/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill merge-conflict-resolution. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/</p><h3>Is the merge-conflict-resolution skill safe to install?</h3><p>The skill folder contains exactly two readable files, SKILL.md and skill.yaml — no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill.</p><h3>What does the Merge conflict resolution skill do?</h3><p>Resolve in-progress merge and rebase conflicts semantically, preserving both sides&#x27; intent and verifying with tests. Try saying: “Resolve these merge conflicts properly”.</p></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I install the Merge conflict resolution skill in Muse?", "acceptedAnswer": {"@type": "Answer", "text": "Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/merge-conflict-resolution/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill merge-conflict-resolution. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/"}}, {"@type": "Question", "name": "Is the merge-conflict-resolution skill safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "The skill folder contains exactly two readable files, SKILL.md and skill.yaml \u2014 no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill."}}, {"@type": "Question", "name": "What does the Merge conflict resolution skill do?", "acceptedAnswer": {"@type": "Answer", "text": "Resolve in-progress merge and rebase conflicts semantically, preserving both sides' intent and verifying with tests. Try saying: \u201cResolve these merge conflicts properly\u201d."}}]}</script>
+<nav class="related" aria-label="Related skills"><h2>More Developer &amp; engineering skills</h2><ul><li><a href="../accessibility-wcag-audit/">Accessibility WCAG audit</a></li><li><a href="../api-interface-design/">API and interface design</a></li><li><a href="../ci-cd-quality-gates/">CI/CD quality gates</a></li><li><a href="../code-review-two-axis/">Code review two axis</a></li><li><a href="../codebase-knowledge-graph/">Codebase knowledge graph</a></li><li><a href="../context-diet-engineering/">Context diet engineering</a></li><li><a href="../deep-module-design/">Deep module design</a></li><li><a href="../diagnosing-bugs/">Diagnosing bugs</a></li><li><a href="../domain-modeling/">Domain modeling</a></li><li><a href="../find-and-vet-skills/">Find and vet skills</a></li><li><a href="../git-destructive-command-guardrails/">Git destructive-command guardrails</a></li><li><a href="../improve-codebase-architecture/">Improve codebase architecture</a></li><li><a href="../issue-triage/">Issue triage</a></li><li><a href="../karpathy-coding-principles/">Karpathy coding principles</a></li><li><a href="../mcp-doctor/">MCP doctor</a></li><li><a href="../mcp-server-builder/">MCP server builder</a></li><li><a href="../ponytail-minimal-code/">Ponytail minimal code</a></li><li><a href="../postgres-schema-rls-performance/">Postgres schema, RLS and performance</a></li><li><a href="../react-composition-patterns/">React composition patterns</a></li><li><a href="../react-performance/">React performance</a></li><li><a href="../security-audit-multi-agent/">Security audit multi agent</a></li><li><a href="../ship-review-browser-qa/">Ship review and browser QA</a></li><li><a href="../skill-creator-evals/">Skill creator with evals</a></li><li><a href="../skill-lint/">Skill lint</a></li><li><a href="../spec-to-ship-lifecycle/">Spec to ship lifecycle</a></li><li><a href="../test-driven-development/">Test driven development</a></li><li><a href="../understand-unfamiliar-codebase/">Understand unfamiliar codebase</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Merge conflict resolution", "item": "https://mossen.github.io/muse-skills/skills/merge-conflict-resolution/"}]}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="../../guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="../../guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="../../guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

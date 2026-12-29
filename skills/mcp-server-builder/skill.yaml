@@ -1,0 +1,5 @@
+name: mcp-server-builder
+title: "MCP server builder"
+description: "Design, build and test a Model Context Protocol (MCP) server that wraps an external API, covering tool design, authentication, error handling and local verification."
+category: "Work and knowledge"
+include_in_prompt: false

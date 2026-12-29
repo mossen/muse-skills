@@ -1,0 +1,5 @@
+name: action-first-answers
+title: "Action-first answers"
+description: "Structure replies ADHD-friendly: next action first, short numbered steps, current state restated, one decision only, no tangents."
+category: "Communication"
+include_in_prompt: false

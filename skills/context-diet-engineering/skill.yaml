@@ -1,0 +1,5 @@
+name: context-diet-engineering
+title: "Context diet engineering"
+description: "Curate what an AI agent sees — rules, specs, files and errors — to cut token bloat and prevent drift, measuring context size and behaviour before and after."
+category: "Work and knowledge"
+include_in_prompt: false

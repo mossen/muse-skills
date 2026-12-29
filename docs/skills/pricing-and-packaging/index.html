@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing and packaging skill for Muse | Muse Skills</title>
+<meta name="description" content="Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown.">
+<link rel="canonical" href="https://mossen.github.io/muse-skills/skills/pricing-and-packaging/">
+<meta property="og:url" content="https://mossen.github.io/muse-skills/skills/pricing-and-packaging/">
+<meta property="og:title" content="Pricing and packaging skill for Muse | Muse Skills">
+<meta property="og:description" content="Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muse Skills">
+<meta property="og:image" content="https://mossen.github.io/muse-skills/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muse Skills: curated agent skills, rebuilt for Muse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="UtuyVXDTkCcL5TrI2z2F0nn_f_vSbNjHL3s3EiEJguU">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="../../">Muse <span>Skills</span></a>
+<nav><a href="../../#catalogue">Catalogue</a><a href="../../guides/install-muse-skills/">Guides</a><a href="https://github.com/mossen/muse-skills">GitHub</a>
+<a href="https://github.com/mossen/muse-skills/blob/main/CONTRIBUTING.md">Contribute</a></nav>
+</div></header>
+<main class="wrap">
+<section class="skill-hero">
+<a class="back" href="../../#catalogue">← All skills</a>
+<div class="group" style="color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;margin-top:18px">Product, research &amp; growth</div>
+<h1>Pricing and packaging</h1>
+<p class="lede">Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown.</p>
+<div class="meta"><span><code>pricing-and-packaging</code></span>
+<span>Try saying: “Help me price and package my product”</span>
+<span>Inspired by <a href="https://github.com/coreyhaines31/marketingskills">coreyhaines31/marketingskills</a> pricing</span>
+<span>MIT licensed</span></div>
+</section>
+<section class="install" style="margin-top:26px">
+<div class="box"><h2>Install in Muse</h2>
+<pre>Install the pricing-and-packaging skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/pricing-and-packaging/SKILL.md and skills/pricing-and-packaging/skill.yaml first, check them for anything unsafe, then copy the skills/pricing-and-packaging folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.</pre>
+<button class="copy" data-copy="Install the pricing-and-packaging skill from this GitHub repository: https://github.com/mossen/muse-skills
+
+Read skills/pricing-and-packaging/SKILL.md and skills/pricing-and-packaging/skill.yaml first, check them for anything unsafe, then copy the skills/pricing-and-packaging folder into ~/workspace/custom-skills/ without deleting my existing skills. Verify Muse can find it with skill search and tell me what was installed.">Copy install prompt</button></div>
+<div class="box"><h2>Install with npx</h2>
+<pre>npx skills add mossen/muse-skills --skill pricing-and-packaging</pre>
+<button class="copy" data-copy="npx skills add mossen/muse-skills --skill pricing-and-packaging">Copy npx command</button></div>
+</section>
+<article class="doc">
+<p>Decide what to charge and how to package it — tiers, the unit customers pay for, trial or freemium, price rises — with the arithmetic visible.</p>
+<p>Try saying: &quot;Help me price and package my product&quot;</p>
+<h2>Start from value and costs</h2>
+<p>1. Name the measurable outcome customers get; the value metric (seats, usage, locations, transactions) should grow as that outcome grows. 2. List real costs per customer: infrastructure, support, payment fees, onboarding. A tier below its serving cost needs an explicit reason. 3. Segment buyers by need, not features you happen to have. Two or three tiers, each with one obvious buyer, is usually enough.</p>
+<h2>Design the package</h2>
+<ul><li>Gate tiers on the value metric and on genuinely costly or advanced capability, not on basics customers expect everywhere.</li><li>Trial suits fast proof of value; freemium suits network effects and low serving cost. State the conversion assumption either way.</li><li>Show the maths: price × customers minus serving costs at pessimistic, likely and optimistic conversion, assumptions labelled.</li></ul>
+<h2>Raising prices</h2>
+<ul><li>Decide grandfathering up front (forever, fixed period, or move with notice) and cost each option first.</li><li>Give real notice (30–90 days), explain what improved, offer an annual lock-in, and state old price, new price, date and what stays the same — never bury the change.</li></ul>
+<h2>Honesty and safety</h2>
+<ul><li>Never invent market data, competitor prices or willingness-to-pay figures. If a number is a guess or needs research, say so and mark it unverified.</li><li>Do not use dark patterns: fake countdowns, hidden fees, or tiers designed to trick rather than sort buyers.</li><li>Get explicit approval before publishing prices, changing a live billing system, emailing customers about a rise, or purchasing pricing research/tools.</li></ul>
+<h2>Available connectors</h2>
+<ul><li>Use <code>muse.connector_search</code> to find other connectors and <code>muse.skill_search</code> to find related skills.</li><li>If nothing here fits, look on the web for a maintained API or MCP server. Check who publishes it, read its code or docs, and note what access it needs and where it sends data.</li><li>Tell the user what you found and wait for their explicit approval before installing, connecting or building anything. Only then set it up with Custom Connectors and MCPs, or build a custom connector.</li></ul>
+</article>
+<p>Source:
+<a href="https://github.com/mossen/muse-skills/blob/main/skills/pricing-and-packaging/SKILL.md">SKILL.md on GitHub</a> ·
+<a href="https://github.com/mossen/muse-skills/tree/main/skills/pricing-and-packaging">skill folder</a></p>
+<section class="doc faq"><h2>Frequently asked questions</h2><h3>How do I install the Pricing and packaging skill in Muse?</h3><p>Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/pricing-and-packaging/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill pricing-and-packaging. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/</p><h3>Is the pricing-and-packaging skill safe to install?</h3><p>The skill folder contains exactly two readable files, SKILL.md and skill.yaml — no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill.</p><h3>What does the Pricing and packaging skill do?</h3><p>Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown. Try saying: “Help me price and package my product”.</p></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I install the Pricing and packaging skill in Muse?", "acceptedAnswer": {"@type": "Answer", "text": "Copy the install prompt on this page and paste it into a Muse chat. Muse reads skills/pricing-and-packaging/SKILL.md and skill.yaml first, checks them for anything unsafe, copies the folder into ~/workspace/custom-skills/ without deleting your existing skills, and verifies it can find the skill with skill search. In Claude Code, Cursor, Codex and other Agent Skills tools, run: npx skills add mossen/muse-skills --skill pricing-and-packaging. Full walkthrough: https://mossen.github.io/muse-skills/guides/install-muse-skills/"}}, {"@type": "Question", "name": "Is the pricing-and-packaging skill safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "The skill folder contains exactly two readable files, SKILL.md and skill.yaml \u2014 no scripts, no binaries and no copied imports. It is MIT licensed, and it carries approval gates: before posting, pushing, purchasing, deploying, or installing and connecting other tools, Muse vets what it found, tells you, and waits for your explicit approval. See https://mossen.github.io/muse-skills/guides/are-muse-skills-safe/ for the checks to run on any community skill."}}, {"@type": "Question", "name": "What does the Pricing and packaging skill do?", "acceptedAnswer": {"@type": "Answer", "text": "Decide what to charge: pricing tiers, the value metric, trials versus freemium, price rises, grandfathering and customer migration messages, with the maths shown. Try saying: \u201cHelp me price and package my product\u201d."}}]}</script>
+<nav class="related" aria-label="Related skills"><h2>More Product, research &amp; growth skills</h2><ul><li><a href="../ab-test-design-and-readout/">A/B test design and readout</a></li><li><a href="../agent-reach-research/">Agent reach research</a></li><li><a href="../brainstorming-design-first/">Brainstorming design first</a></li><li><a href="../conversion-copywriting/">Conversion copywriting</a></li><li><a href="../grill-me-plan-stress-test/">Grill me plan stress test</a></li><li><a href="../grill-with-docs/">Grill with docs</a></li><li><a href="../last30days-research/">Last 30 days research</a></li><li><a href="../reddit-community-outreach/">Reddit community outreach</a></li><li><a href="../seo-audit-and-fix-plan/">SEO audit and fix plan</a></li><li><a href="../to-prd-spec/">To PRD spec</a></li></ul></nav>
+</main>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Muse Skills", "item": "https://mossen.github.io/muse-skills/"}, {"@type": "ListItem", "position": 2, "name": "Pricing and packaging", "item": "https://mossen.github.io/muse-skills/skills/pricing-and-packaging/"}]}</script>
+<footer><div class="wrap">
+<p>Original Muse-native rewrites of popular Claude and AI-agent skills. MIT licensed. Not affiliated with Meta.
+<a href="https://github.com/mossen/muse-skills">mossen/muse-skills</a> · Install in Muse with one prompt, or anywhere with
+<code>npx skills add mossen/muse-skills</code>.</p>
+<p>Guides: <a href="../../guides/install-muse-skills/">How to install Muse skills</a> ·
+<a href="../../guides/native-vs-paste-in-chat/">Native skills vs paste-in-chat</a> ·
+<a href="../../guides/are-muse-skills-safe/">Are community Muse skills safe?</a></p>
+</div></footer>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

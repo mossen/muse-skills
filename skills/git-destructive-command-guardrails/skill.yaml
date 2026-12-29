@@ -1,0 +1,5 @@
+name: git-destructive-command-guardrails
+title: "Git destructive-command guardrails"
+description: "Guard against destructive git commands like force push, hard reset and history rewrites with policy, hooks and safe alternatives."
+category: "Work and knowledge"
+include_in_prompt: false

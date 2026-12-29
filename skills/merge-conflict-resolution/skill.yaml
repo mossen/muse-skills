@@ -1,0 +1,5 @@
+name: merge-conflict-resolution
+title: "Merge conflict resolution"
+description: "Resolve in-progress merge and rebase conflicts semantically, preserving both sides' intent and verifying with tests."
+category: "Work and knowledge"
+include_in_prompt: false

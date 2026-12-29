@@ -1,0 +1,5 @@
+name: accessibility-wcag-audit
+title: "Accessibility WCAG audit"
+description: "Audit a website or app specifically for WCAG 2.2 AA disability access — keyboard, screen reader, contrast, focus and labels — with evidence and remediation steps."
+category: "Work and knowledge"
+include_in_prompt: false

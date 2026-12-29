@@ -2,8 +2,24 @@
   "description": "Deterministic lexical trigger benchmark cases. Positive prompts are the README 'try saying' examples; negative prompts are everyday requests no skill in this collection should claim. This measures keyword overlap with trigger descriptions only - it is not an LLM evaluation.",
   "positive": [
     {
+      "prompt": "Design an A/B experiment and tell me how long to run it",
+      "expected": "ab-test-design-and-readout"
+    },
+    {
+      "prompt": "Audit this site for WCAG accessibility",
+      "expected": "accessibility-wcag-audit"
+    },
+    {
+      "prompt": "Action-first mode: just tell me the next step",
+      "expected": "action-first-answers"
+    },
+    {
       "prompt": "Research this across Reddit, X, YouTube and GitHub",
       "expected": "agent-reach-research"
+    },
+    {
+      "prompt": "Design a stable API for this feature",
+      "expected": "api-interface-design"
     },
     {
       "prompt": "Brainstorm this with me before building",
@@ -18,6 +34,10 @@
       "expected": "caveman-terse-mode"
     },
     {
+      "prompt": "Set up CI quality gates for this repo",
+      "expected": "ci-cd-quality-gates"
+    },
+    {
       "prompt": "Review this diff against the spec and standards",
       "expected": "code-review-two-axis"
     },
@@ -26,12 +46,20 @@
       "expected": "codebase-knowledge-graph"
     },
     {
+      "prompt": "Put my agent context on a diet, it keeps drifting",
+      "expected": "context-diet-engineering"
+    },
+    {
       "prompt": "Learn from this session and save the lesson",
       "expected": "continuous-learning-instincts"
     },
     {
       "prompt": "Write a handoff so another agent can continue",
       "expected": "conversation-handoff"
+    },
+    {
+      "prompt": "Write landing page copy that converts for my product",
+      "expected": "conversion-copywriting"
     },
     {
       "prompt": "Create a logo for my business and give me three options",
@@ -64,6 +92,10 @@
     {
       "prompt": "Redesign this landing page so it does not look generic",
       "expected": "frontend-design"
+    },
+    {
+      "prompt": "Stop my agent from running destructive git commands",
+      "expected": "git-destructive-command-guardrails"
     },
     {
       "prompt": "Grill me on this business plan",
@@ -110,16 +142,44 @@
       "expected": "last30days-research"
     },
     {
+      "prompt": "My MCP server stopped working, diagnose it",
+      "expected": "mcp-doctor"
+    },
+    {
+      "prompt": "Build an MCP server for this API",
+      "expected": "mcp-server-builder"
+    },
+    {
+      "prompt": "Resolve these merge conflicts properly",
+      "expected": "merge-conflict-resolution"
+    },
+    {
       "prompt": "Design my app idea as tappable screens",
       "expected": "mobile-app-design"
+    },
+    {
+      "prompt": "Polish the animations and interactions in this UI",
+      "expected": "motion-and-interaction-polish"
     },
     {
       "prompt": "Ponytail mode, smallest working solution",
       "expected": "ponytail-minimal-code"
     },
     {
+      "prompt": "Review my Postgres schema and slow queries",
+      "expected": "postgres-schema-rls-performance"
+    },
+    {
+      "prompt": "Help me price and package my product",
+      "expected": "pricing-and-packaging"
+    },
+    {
       "prompt": "Start a project ledger for this and keep it updated across chats",
       "expected": "project-ledger"
+    },
+    {
+      "prompt": "Refactor these React components to composition patterns",
+      "expected": "react-composition-patterns"
     },
     {
       "prompt": "Make this React page faster and prove it",
@@ -138,12 +198,20 @@
       "expected": "security-audit-multi-agent"
     },
     {
+      "prompt": "Audit my website SEO and give me a fix plan",
+      "expected": "seo-audit-and-fix-plan"
+    },
+    {
       "prompt": "Review, QA in the browser, then prepare to ship",
       "expected": "ship-review-browser-qa"
     },
     {
       "prompt": "Create a skill for this workflow and test it",
       "expected": "skill-creator-evals"
+    },
+    {
+      "prompt": "Lint my installed skills for trigger conflicts",
+      "expected": "skill-lint"
     },
     {
       "prompt": "Take this feature from spec to ship",

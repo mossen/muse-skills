@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded the collection toward 60 skills with 17 original rewrites selected by skills.sh installs and source-repo stars checked 28–29 December 2026: `seo-audit-and-fix-plan`, `conversion-copywriting`, `pricing-and-packaging` and `ab-test-design-and-readout` (coreyhaines31/marketingskills), `mcp-server-builder` (anthropics/skills), `postgres-schema-rls-performance` (supabase/agent-skills), `context-diet-engineering`, `accessibility-wcag-audit`, `api-interface-design` and `ci-cd-quality-gates` (addyosmani/agent-skills), `git-destructive-command-guardrails` and `merge-conflict-resolution` (mattpocock/skills), `motion-and-interaction-polish` (emilkowalski/skills), `react-composition-patterns` (vercel-labs/agent-skills), `action-first-answers` (ayghri/i-have-adhd), plus original `skill-lint` and `mcp-doctor`. Catalogue, skills.json, benchmarks and lists updated everywhere.
+
 - SEO/indexing: every skill page now carries an FAQ section (how to install in Muse and with npx, safety, what it produces) with FAQPage schema, and three guide pages were added — How to install Muse skills, Native Muse skills vs paste-in-chat, and Are community Muse skills safe? — linked from the homepage, nav and footer, and included in the sitemap and llms.txt.
 
 - Added `project-ledger`, an original skill plus `ledger/` tooling: one structured record per project (binding constraints with provenance, decisions, verified state with evidence, open items, scoped approvals, append-only log) that every chat reads first and updates last, with drift detection, a template, a renderer (`ledger.yaml` to `LEDGER.md`) and a validator (schema, provenance, stale-state and expired-approval warnings) — standard library only, with tests.

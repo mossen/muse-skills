@@ -1,0 +1,5 @@
+name: mcp-doctor
+title: "MCP doctor"
+description: "Diagnose a broken MCP server or connection across config, transport, auth, tool listing and logs, without printing secret values or changing config unapproved."
+category: "Work and knowledge"
+include_in_prompt: false

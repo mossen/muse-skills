@@ -1,0 +1,5 @@
+name: ci-cd-quality-gates
+title: "CI/CD quality gates"
+description: "Build CI/CD pipelines with test, lint and security quality gates, plus deployment and rollback strategy."
+category: "Work and knowledge"
+include_in_prompt: false
