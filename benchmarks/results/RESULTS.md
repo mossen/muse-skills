@@ -9,16 +9,16 @@ wall-clock medians — compare only runs on the same machine.
 | Metric | Value |
 |---|---|
 | Skills measured | 61 |
-| Total size | 151,293 bytes |
-| Total estimated tokens (chars/4) | 37,779 |
+| Total size | 152,102 bytes |
+| Total estimated tokens (chars/4) | 37,980 |
 | Per-skill bytes (min / median / max) | 1,722 / 2,128 / 7,032 |
 | Trigger top-1 accuracy (lexical proxy) | 93.4% of 61 prompts |
 | Trigger top-3 accuracy (lexical proxy) | 100.0% |
 | Mean prompt keyword coverage | 63.1% |
 | Negative-prompt false-positive rate | 16.7% of 12 prompts |
-| Validation runtime (median) | 53.69 ms |
-| Discovery index build (median) | 6.55 ms |
-| Install-copy simulation (median) | 19.1 ms |
+| Validation runtime (median) | 55.91 ms |
+| Discovery index build (median) | 6.97 ms |
+| Install-copy simulation (median) | 23.21 ms |
 
 Trigger accuracy is a deterministic keyword-overlap proxy for how well
 each skill's name, title and trigger description match the README

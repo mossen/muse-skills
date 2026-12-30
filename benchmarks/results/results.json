@@ -4,8 +4,8 @@
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
     "skill_count": 61,
-    "total_bytes": 151293,
-    "total_estimated_tokens": 37779,
+    "total_bytes": 152102,
+    "total_estimated_tokens": 37980,
     "per_skill_bytes": {
       "min": 1722,
       "median": 2128,
@@ -51,11 +51,11 @@
       },
       {
         "skill": "agent-self-files",
-        "skill_md_bytes": 5162,
-        "skill_yaml_bytes": 351,
-        "total_bytes": 5513,
-        "estimated_tokens": 1375,
-        "description_chars": 182
+        "skill_md_bytes": 5961,
+        "skill_yaml_bytes": 361,
+        "total_bytes": 6322,
+        "estimated_tokens": 1576,
+        "description_chars": 192
       },
       {
         "skill": "api-interface-design",
@@ -1056,8 +1056,8 @@
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 53.69,
-    "index_build_ms": 6.55,
-    "install_copy_ms": 19.1
+    "validation_ms": 55.91,
+    "index_build_ms": 6.97,
+    "install_copy_ms": 23.21
   }
 }

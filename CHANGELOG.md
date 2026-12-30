@@ -1,5 +1,6 @@
 # Changelog
 
+- Fixed `agent-self-files` after review: a rule must stay wherever whatever follows it will still read it (background rules stay in HEARTBEAT.md, never moved to AGENTS.md); intro corrected (six files injected every turn, HEARTBEAT read by the background worker); before/after test runs matched with fresh chat on both sides; description now names all seven files; backup covers every file that exists.
 
 - Added `agent-self-files`, an original skill for auditing and safely cleaning up Muse's own seven self-files (IDENTITY.md, SOUL.md, USER.md, MEMORY.md, AGENTS.md, TOOLS.md, HEARTBEAT.md): read-only audit first, every original line mapped in a disposition table, rules and approval gates never leave always-loaded files, test questions written before editing, backup plus whole-diff approval, HEARTBEAT changes treated as permission changes, and numbers-not-diffs reporting. `context-diet-engineering` now points to it for Muse's own files. Catalogue, skills.json, benchmarks and lists updated everywhere.
 
