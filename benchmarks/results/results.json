@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "note": "Baseline for the collection as committed; rerun after changes and compare.",
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
-    "skill_count": 60,
-    "total_bytes": 144785,
-    "total_estimated_tokens": 36156,
+    "skill_count": 61,
+    "total_bytes": 151293,
+    "total_estimated_tokens": 37779,
     "per_skill_bytes": {
       "min": 1722,
-      "median": 2116.5,
-      "max": 6460
+      "median": 2128,
+      "max": 7032
     },
     "description_chars": {
       "min": 97,
-      "median": 124.0,
-      "max": 198
+      "median": 124,
+      "max": 204
     },
     "per_skill": [
       {
@@ -48,6 +48,14 @@
         "total_bytes": 1925,
         "estimated_tokens": 481,
         "description_chars": 123
+      },
+      {
+        "skill": "agent-self-files",
+        "skill_md_bytes": 5162,
+        "skill_yaml_bytes": 351,
+        "total_bytes": 5513,
+        "estimated_tokens": 1375,
+        "description_chars": 182
       },
       {
         "skill": "api-interface-design",
@@ -107,10 +115,10 @@
       },
       {
         "skill": "context-diet-engineering",
-        "skill_md_bytes": 2449,
+        "skill_md_bytes": 2659,
         "skill_yaml_bytes": 297,
-        "total_bytes": 2746,
-        "estimated_tokens": 684,
+        "total_bytes": 2956,
+        "estimated_tokens": 736,
         "description_chars": 156
       },
       {
@@ -363,11 +371,11 @@
       },
       {
         "skill": "project-ledger",
-        "skill_md_bytes": 5908,
-        "skill_yaml_bytes": 339,
-        "total_bytes": 6247,
-        "estimated_tokens": 1555,
-        "description_chars": 198
+        "skill_md_bytes": 6687,
+        "skill_yaml_bytes": 345,
+        "total_bytes": 7032,
+        "estimated_tokens": 1751,
+        "description_chars": 204
       },
       {
         "skill": "react-composition-patterns",
@@ -501,12 +509,12 @@
   },
   "trigger": {
     "method": "IDF-weighted keyword overlap of prompt vs name+title+description (lexical proxy, not LLM routing)",
-    "positive_cases": 60,
+    "positive_cases": 61,
     "negative_cases": 12,
-    "top1_accuracy": 0.9333,
+    "top1_accuracy": 0.9344,
     "top3_accuracy": 1.0,
-    "mean_keyword_coverage": 0.6294,
-    "negative_false_positive_rate": 0.0833,
+    "mean_keyword_coverage": 0.631,
+    "negative_false_positive_rate": 0.1667,
     "no_match_threshold": 0.2,
     "misses": [
       {
@@ -521,7 +529,7 @@
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2087,
+        "top1_score": 0.2086,
         "expected_rank": 2,
         "keyword_coverage": 0.0
       },
@@ -537,7 +545,7 @@
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5195,
+        "top1_score": 0.5194,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       }
@@ -547,6 +555,11 @@
         "prompt": "Who won the football last night?",
         "matched": "last30days-research",
         "score": 0.25
+      },
+      {
+        "prompt": "Convert 50 US dollars to Australian dollars",
+        "matched": "conversion-copywriting",
+        "score": 0.2
       }
     ],
     "cases": [
@@ -554,7 +567,7 @@
         "prompt": "Design an A/B experiment and tell me how long to run it",
         "expected": "ab-test-design-and-readout",
         "top1": "ab-test-design-and-readout",
-        "top1_score": 0.3491,
+        "top1_score": 0.3493,
         "expected_rank": 1,
         "keyword_coverage": 0.4
       },
@@ -562,7 +575,7 @@
         "prompt": "Audit this site for WCAG accessibility",
         "expected": "accessibility-wcag-audit",
         "top1": "accessibility-wcag-audit",
-        "top1_score": 0.7241,
+        "top1_score": 0.7219,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -570,7 +583,7 @@
         "prompt": "Action-first mode: just tell me the next step",
         "expected": "action-first-answers",
         "top1": "action-first-answers",
-        "top1_score": 0.5461,
+        "top1_score": 0.5462,
         "expected_rank": 1,
         "keyword_coverage": 0.5714
       },
@@ -578,7 +591,7 @@
         "prompt": "Research this across Reddit, X, YouTube and GitHub",
         "expected": "agent-reach-research",
         "top1": "agent-reach-research",
-        "top1_score": 0.3618,
+        "top1_score": 0.3687,
         "expected_rank": 1,
         "keyword_coverage": 0.2
       },
@@ -586,7 +599,7 @@
         "prompt": "Design a stable API for this feature",
         "expected": "api-interface-design",
         "top1": "api-interface-design",
-        "top1_score": 0.7061,
+        "top1_score": 0.7063,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -618,7 +631,7 @@
         "prompt": "Set up CI quality gates for this repo",
         "expected": "ci-cd-quality-gates",
         "top1": "ci-cd-quality-gates",
-        "top1_score": 0.4922,
+        "top1_score": 0.4923,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -626,7 +639,7 @@
         "prompt": "Review this diff against the spec and standards",
         "expected": "code-review-two-axis",
         "top1": "code-review-two-axis",
-        "top1_score": 0.8151,
+        "top1_score": 0.811,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -642,7 +655,7 @@
         "prompt": "Put my agent context on a diet, it keeps drifting",
         "expected": "context-diet-engineering",
         "top1": "context-diet-engineering",
-        "top1_score": 0.6492,
+        "top1_score": 0.6477,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -658,7 +671,7 @@
         "prompt": "Write a handoff so another agent can continue",
         "expected": "conversation-handoff",
         "top1": "conversation-handoff",
-        "top1_score": 0.8012,
+        "top1_score": 0.8001,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -682,7 +695,7 @@
         "prompt": "Design a clean interface for this module",
         "expected": "deep-module-design",
         "top1": "deep-module-design",
-        "top1_score": 0.4583,
+        "top1_score": 0.4585,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -706,7 +719,7 @@
         "prompt": "Diagnose this bug properly before fixing",
         "expected": "diagnosing-bugs",
         "top1": "diagnosing-bugs",
-        "top1_score": 0.4905,
+        "top1_score": 0.4906,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -722,7 +735,7 @@
         "prompt": "Find a skill for X and check it is safe",
         "expected": "find-and-vet-skills",
         "top1": "find-and-vet-skills",
-        "top1_score": 0.7145,
+        "top1_score": 0.7146,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -730,7 +743,7 @@
         "prompt": "Redesign this landing page so it does not look generic",
         "expected": "frontend-design",
         "top1": "frontend-design",
-        "top1_score": 0.6332,
+        "top1_score": 0.6333,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -738,7 +751,7 @@
         "prompt": "Stop my agent from running destructive git commands",
         "expected": "git-destructive-command-guardrails",
         "top1": "git-destructive-command-guardrails",
-        "top1_score": 0.5388,
+        "top1_score": 0.541,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -746,7 +759,7 @@
         "prompt": "Grill me on this business plan",
         "expected": "grill-me-plan-stress-test",
         "top1": "grill-me-plan-stress-test",
-        "top1_score": 0.6463,
+        "top1_score": 0.6464,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -754,7 +767,7 @@
         "prompt": "Grill this design against our project docs",
         "expected": "grill-with-docs",
         "top1": "grill-with-docs",
-        "top1_score": 0.683,
+        "top1_score": 0.6829,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -770,7 +783,7 @@
         "prompt": "Make a 15 second promo video from this script",
         "expected": "hyperframes-html-video",
         "top1": "hyperframes-html-video",
-        "top1_score": 0.3095,
+        "top1_score": 0.3096,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -786,7 +799,7 @@
         "prompt": "Scan this codebase for architecture improvements",
         "expected": "improve-codebase-architecture",
         "top1": "improve-codebase-architecture",
-        "top1_score": 0.7298,
+        "top1_score": 0.7299,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -794,7 +807,7 @@
         "prompt": "Turn this system into an interactive diagram",
         "expected": "interactive-architecture-diagrams",
         "top1": "interactive-architecture-diagrams",
-        "top1_score": 0.7267,
+        "top1_score": 0.7268,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -818,7 +831,7 @@
         "prompt": "Use Karpathy principles for this code change",
         "expected": "karpathy-coding-principles",
         "top1": "karpathy-coding-principles",
-        "top1_score": 0.5426,
+        "top1_score": 0.5424,
         "expected_rank": 1,
         "keyword_coverage": 0.25
       },
@@ -826,7 +839,7 @@
         "prompt": "What are people saying about this in the last 30 days",
         "expected": "last30days-research",
         "top1": "last30days-research",
-        "top1_score": 0.8261,
+        "top1_score": 0.8262,
         "expected_rank": 1,
         "keyword_coverage": 0.8333
       },
@@ -874,7 +887,7 @@
         "prompt": "Ponytail mode, smallest working solution",
         "expected": "ponytail-minimal-code",
         "top1": "caveman-terse-mode",
-        "top1_score": 0.2087,
+        "top1_score": 0.2086,
         "expected_rank": 2,
         "keyword_coverage": 0.0
       },
@@ -890,7 +903,7 @@
         "prompt": "Help me price and package my product",
         "expected": "pricing-and-packaging",
         "top1": "pricing-and-packaging",
-        "top1_score": 0.3439,
+        "top1_score": 0.3438,
         "expected_rank": 1,
         "keyword_coverage": 0.3333
       },
@@ -898,15 +911,15 @@
         "prompt": "Start a project ledger for this and keep it updated across chats",
         "expected": "project-ledger",
         "top1": "project-ledger",
-        "top1_score": 0.8411,
+        "top1_score": 0.7096,
         "expected_rank": 1,
-        "keyword_coverage": 0.8571
+        "keyword_coverage": 0.7143
       },
       {
         "prompt": "Refactor these React components to composition patterns",
         "expected": "react-composition-patterns",
         "top1": "react-composition-patterns",
-        "top1_score": 0.8106,
+        "top1_score": 0.8107,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -930,7 +943,7 @@
         "prompt": "Make a templated video with captions in Remotion",
         "expected": "remotion-video",
         "top1": "remotion-video",
-        "top1_score": 0.783,
+        "top1_score": 0.7831,
         "expected_rank": 1,
         "keyword_coverage": 0.8
       },
@@ -938,7 +951,7 @@
         "prompt": "Run a security audit on this project",
         "expected": "security-audit-multi-agent",
         "top1": "security-audit-multi-agent",
-        "top1_score": 0.4845,
+        "top1_score": 0.4797,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -954,7 +967,7 @@
         "prompt": "Review, QA in the browser, then prepare to ship",
         "expected": "ship-review-browser-qa",
         "top1": "ship-review-browser-qa",
-        "top1_score": 0.65,
+        "top1_score": 0.6501,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -962,7 +975,7 @@
         "prompt": "Create a skill for this workflow and test it",
         "expected": "skill-creator-evals",
         "top1": "skill-creator-evals",
-        "top1_score": 0.6883,
+        "top1_score": 0.6886,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -970,7 +983,7 @@
         "prompt": "Lint my installed skills for trigger conflicts",
         "expected": "skill-lint",
         "top1": "skill-lint",
-        "top1_score": 0.5621,
+        "top1_score": 0.5623,
         "expected_rank": 1,
         "keyword_coverage": 0.4
       },
@@ -978,7 +991,7 @@
         "prompt": "Take this feature from spec to ship",
         "expected": "spec-to-ship-lifecycle",
         "top1": "spec-to-ship-lifecycle",
-        "top1_score": 0.4499,
+        "top1_score": 0.4501,
         "expected_rank": 1,
         "keyword_coverage": 0.5
       },
@@ -986,7 +999,7 @@
         "prompt": "Teach me this step by step with practice",
         "expected": "teach-me-workspace",
         "top1": "teach-me-workspace",
-        "top1_score": 0.6877,
+        "top1_score": 0.6876,
         "expected_rank": 1,
         "keyword_coverage": 0.6667
       },
@@ -994,7 +1007,7 @@
         "prompt": "Build this feature test first",
         "expected": "test-driven-development",
         "top1": "test-driven-development",
-        "top1_score": 0.6648,
+        "top1_score": 0.6652,
         "expected_rank": 1,
         "keyword_coverage": 0.75
       },
@@ -1010,7 +1023,7 @@
         "prompt": "Create a design system for my app",
         "expected": "ui-ux-design-system",
         "top1": "create-logo",
-        "top1_score": 0.5195,
+        "top1_score": 0.5194,
         "expected_rank": 2,
         "keyword_coverage": 0.5
       },
@@ -1026,17 +1039,25 @@
         "prompt": "Audit this interface for usability and accessibility",
         "expected": "web-interface-audit",
         "top1": "web-interface-audit",
-        "top1_score": 0.7116,
+        "top1_score": 0.7093,
         "expected_rank": 1,
         "keyword_coverage": 0.75
+      },
+      {
+        "prompt": "Audit your memory and identity files and clean them up safely",
+        "expected": "agent-self-files",
+        "top1": "agent-self-files",
+        "top1_score": 0.8789,
+        "expected_rank": 1,
+        "keyword_coverage": 0.875
       }
     ]
   },
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 77.58,
-    "index_build_ms": 12.39,
-    "install_copy_ms": 55.41
+    "validation_ms": 53.69,
+    "index_build_ms": 6.55,
+    "install_copy_ms": 19.1
   }
 }

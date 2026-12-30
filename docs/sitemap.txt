@@ -6,6 +6,7 @@ https://muse-skills.netlify.app/skills/ab-test-design-and-readout/
 https://muse-skills.netlify.app/skills/accessibility-wcag-audit/
 https://muse-skills.netlify.app/skills/action-first-answers/
 https://muse-skills.netlify.app/skills/agent-reach-research/
+https://muse-skills.netlify.app/skills/agent-self-files/
 https://muse-skills.netlify.app/skills/api-interface-design/
 https://muse-skills.netlify.app/skills/brainstorming-design-first/
 https://muse-skills.netlify.app/skills/career-ops-job-search/

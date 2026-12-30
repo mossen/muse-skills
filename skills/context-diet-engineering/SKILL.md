@@ -10,6 +10,8 @@ An agent that sees everything remembers nothing well. Curate its context so the 
 
 Try saying: "Put my agent context on a diet, it keeps drifting"
 
+For Muse's own seven self-files (IDENTITY.md, SOUL.md, USER.md, MEMORY.md, AGENTS.md, TOOLS.md, HEARTBEAT.md), use agent-self-files instead — it has stricter rules for an agent editing its own instructions.
+
 ## Audit what the agent sees
 
 - Inventory every input: system rules, project specs, memory files, tool descriptions, pasted logs, retrieved documents.

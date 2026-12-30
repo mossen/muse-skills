@@ -240,6 +240,10 @@
     {
       "prompt": "Audit this interface for usability and accessibility",
       "expected": "web-interface-audit"
+    },
+    {
+      "prompt": "Audit your memory and identity files and clean them up safely",
+      "expected": "agent-self-files"
     }
   ],
   "negative": [

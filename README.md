@@ -12,7 +12,7 @@
 
 Every skill is an original Muse-native rewrite with a `SKILL.md` and `skill.yaml`. Each `SKILL.md` also carries standard Agent Skills frontmatter with a kebab-case name, so the same collection installs natively in Muse with one prompt and into Claude Code, Cursor, Codex and other agents with the `skills` CLI. Skills load on demand through Muse’s skill search, so they add capability without bloating every prompt. There are no copied imports, scripts or binaries inside the skill folders.
 
-> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 43 automated tests and offline benchmarks run in CI on every push · trigger matching 93.3% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
+> **Safety, in numbers:** 0 scripts, 0 binaries and 0 copied imports in skill folders · approval gates in every skill before posting, deploying, connecting services or installing anything · 46 automated tests and offline benchmarks run in CI on every push · trigger matching 93.4% top-1 / 100% top-3 on the benchmark prompts. Read any skill before installing it — a skill is instructions your agent will follow. See [SECURITY.md](SECURITY.md) and [benchmarks](benchmarks/results/RESULTS.md).
 
 ![Install Muse Skills](assets/demo.svg)
 
@@ -179,6 +179,7 @@ Every skill in this repository must:
 | Skill | Try saying | Inspired by |
 |---|---|---|
 | [`project-ledger`](skills/project-ledger/SKILL.md) | “Start a project ledger for this and keep it updated across chats” | Original to this collection |
+| [`agent-self-files`](skills/agent-self-files/SKILL.md) | “Audit your memory and identity files and clean them up safely” | Original to this collection |
 | [`conversation-handoff`](skills/conversation-handoff/SKILL.md) | “Write a handoff so another agent can continue” | mattpocock/skills handoff |
 | [`continuous-learning-instincts`](skills/continuous-learning-instincts/SKILL.md) | “Learn from this session and save the lesson” | affaan-m/ECC continuous-learning-v2 |
 | [`teach-me-workspace`](skills/teach-me-workspace/SKILL.md) | “Teach me this step by step with practice” | mattpocock/skills teach |

@@ -55,6 +55,17 @@
       "install_npx": "npx skills add mossen/muse-skills --skill agent-reach-research"
     },
     {
+      "name": "agent-self-files",
+      "title": "Agent self-files: audit and clean Muse memory and identity files",
+      "description": "Audit and safely clean up Muse's own memory and identity files (MEMORY.md, SOUL.md, USER.md, AGENTS.md, HEARTBEAT.md): read-only audit, disposition table, backup, full-diff approval.",
+      "category": "Productivity & everyday",
+      "example_prompt": "Audit your memory and identity files and clean them up safely",
+      "inspired_by": "Original to this collection",
+      "page": "https://muse-skills.netlify.app/skills/agent-self-files/",
+      "source": "https://github.com/mossen/muse-skills/tree/main/skills/agent-self-files",
+      "install_npx": "npx skills add mossen/muse-skills --skill agent-self-files"
+    },
+    {
       "name": "api-interface-design",
       "title": "API and interface design",
       "description": "Design stable public API contracts for REST, GraphQL and service interfaces, covering boundaries, versioning, error shapes and deprecation.",

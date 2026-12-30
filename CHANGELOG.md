@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+
+- Added `agent-self-files`, an original skill for auditing and safely cleaning up Muse's own seven self-files (IDENTITY.md, SOUL.md, USER.md, MEMORY.md, AGENTS.md, TOOLS.md, HEARTBEAT.md): read-only audit first, every original line mapped in a disposition table, rules and approval gates never leave always-loaded files, test questions written before editing, backup plus whole-diff approval, HEARTBEAT changes treated as permission changes, and numbers-not-diffs reporting. `context-diet-engineering` now points to it for Muse's own files. Catalogue, skills.json, benchmarks and lists updated everywhere.
 
 - Expanded the collection toward 60 skills with 17 original rewrites selected by skills.sh installs and source-repo stars checked 28–29 December 2026: `seo-audit-and-fix-plan`, `conversion-copywriting`, `pricing-and-packaging` and `ab-test-design-and-readout` (coreyhaines31/marketingskills), `mcp-server-builder` (anthropics/skills), `postgres-schema-rls-performance` (supabase/agent-skills), `context-diet-engineering`, `accessibility-wcag-audit`, `api-interface-design` and `ci-cd-quality-gates` (addyosmani/agent-skills), `git-destructive-command-guardrails` and `merge-conflict-resolution` (mattpocock/skills), `motion-and-interaction-polish` (emilkowalski/skills), `react-composition-patterns` (vercel-labs/agent-skills), `action-first-answers` (ayghri/i-have-adhd), plus original `skill-lint` and `mcp-doctor`. Catalogue, skills.json, benchmarks and lists updated everywhere.
 
