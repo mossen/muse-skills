@@ -44,6 +44,15 @@ Tooling for the format — template, renderer and validator, standard
 library only — lives in the `ledger/` folder of the muse-skills repository:
 https://github.com/mossen/muse-skills/tree/main/ledger
 
+The tools are optional, and installing this skill does not copy them. The
+skill works without them: write and check `ledger.yaml` and `LEDGER.md`
+yourself, following the schema above. If the user wants automatic checks,
+ask before copying the `ledger/` folder to `~/workspace/ledger/`, and read
+the files first. When that folder exists, run these after each update:
+
+- `python3 ~/workspace/ledger/validate_ledger.py <path to ledger.yaml>`
+- `python3 ~/workspace/ledger/render_ledger.py <path to ledger.yaml>`
+
 ## Before starting work on a known project
 
 1. Find the project's ledger and read it first, before searching memory or
