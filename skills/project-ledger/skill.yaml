@@ -1,5 +1,5 @@
 name: project-ledger
 title: "Project ledger: one project, one truth"
-description: "Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes."
+description: "For any project that spans more than one chat, keep a ledger as the single source of truth: read constraints, decisions, verified state and open items before starting, detect drift, and log finished work."
 category: "Work and knowledge"
 include_in_prompt: false

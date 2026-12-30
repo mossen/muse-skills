@@ -1,6 +1,6 @@
 ---
 name: project-ledger
-description: "Keep a project ledger as the single source of truth across chats: read constraints, decisions, verified state and open items before starting, detect drift, and append a log entry when work finishes."
+description: "For any project that spans more than one chat, keep a ledger as the single source of truth: read constraints, decisions, verified state and open items before starting, detect drift, and log finished work."
 license: MIT
 ---
 
@@ -14,6 +14,13 @@ reconstructing state from memory and hoping.
 
 Try saying: "Start a project ledger for this and keep it updated across
 chats."
+
+## When to use a ledger
+
+- Use one for any project that spans more than one chat. Read it before
+  starting work and update it when you finish.
+- If such a project has no ledger, offer to create one.
+- Do not create one for a one-off question or a single draft.
 
 ## The ledger
 
