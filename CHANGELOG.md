@@ -1,5 +1,7 @@
 # Changelog
 
+- Hardened `agent-self-files` from its first real run (1 January 2027): identifiers (proper nouns, names, dates, numbers, latest/current markers) must survive compression; lines over about 500 characters need fact-level disposition with coverage checked per fact; and the skill now offers an approved AGENTS.md regrowth guard (propose an audit when MEMORY.md exceeds about 8 KB). Honesty note updated with the measured run: 27,091 to 7,729 injected bytes, 15/15 baseline, 14/15 after with two partials, one from a dropped name, since fixed.
+
 - Fixed `agent-self-files` after review: a rule must stay wherever whatever follows it will still read it (background rules stay in HEARTBEAT.md, never moved to AGENTS.md); intro corrected (six files injected every turn, HEARTBEAT read by the background worker); before/after test runs matched with fresh chat on both sides; description now names all seven files; backup covers every file that exists.
 
 - Added `agent-self-files`, an original skill for auditing and safely cleaning up Muse's own seven self-files (IDENTITY.md, SOUL.md, USER.md, MEMORY.md, AGENTS.md, TOOLS.md, HEARTBEAT.md): read-only audit first, every original line mapped in a disposition table, rules and approval gates never leave always-loaded files, test questions written before editing, backup plus whole-diff approval, HEARTBEAT changes treated as permission changes, and numbers-not-diffs reporting. `context-diet-engineering` now points to it for Muse's own files. Catalogue, skills.json, benchmarks and lists updated everywhere.

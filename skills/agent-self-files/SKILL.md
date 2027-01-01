@@ -12,7 +12,7 @@ Scope is only Muse's seven self-files: `IDENTITY.md`, `SOUL.md`, `USER.md`, `MEM
 
 Try saying: "Audit your memory and identity files and clean them up safely"
 
-Honesty note: this workflow is an untested design until it has run on real files. Treat the first run as an experiment, measure it, and report what actually happened.
+Honesty note: tested once on real files (1 January 2027): injected standing context fell from 27,091 to 7,729 bytes, baseline test questions passed 15/15 twice, and after cleanup scored 14/15 twice, counting two partial answers each run. One partial was caused by compression dropping a name (see identifiers below); it was fixed and the fix became part of this skill. That is a recall test on one user's files, not proof the agent works better in general. Treat every run as an experiment, measure it, and report what actually happened.
 
 ## The hard rule
 
@@ -20,6 +20,7 @@ Honesty note: this workflow is an untested design until it has run on real files
 - The same applies in reverse for background rules: HEARTBEAT.md is not loaded in every chat, but the background worker reads it on each tick, so background and unattended-behaviour rules must stay in HEARTBEAT.md. Never move them into AGENTS.md or anywhere else the worker may not read, however tidy "operating rules in AGENTS" sounds. Before moving any rule, name every context that must obey it and confirm the destination is loaded by all of them.
 - Only facts and history may move out: project state to that project's ledger, detail behind a memory index line to topic files, superseded history to an archive.
 - When unsure whether a line is a rule or a fact, treat it as a rule and keep it loaded.
+- Identifiers survive compression. Proper nouns, names, dates, numbers and latest/current markers are never compressed away: detail may move out, but identifiers stay in the always-loaded index line. A count without the name it counts is a loss, and it will not show up in a line-level check.
 
 ## Step 1: read-only audit (change nothing)
 
@@ -30,7 +31,7 @@ Honesty note: this workflow is an untested design until it has run on real files
 
 ## Step 2: disposition table and test questions (before any edit)
 
-- Build a disposition table mapping EVERY line of the originals to a row: kept, merged, moved to a named ledger, or archived to a named file. Show coverage — total original lines, rows mapped, none missing. "Nothing disappears without a row" only holds if the table itself is checked for skipped lines.
+- Build a disposition table mapping EVERY line of the originals to a row: kept, merged, moved to a named ledger, or archived to a named file. Show coverage — total original lines, rows mapped, none missing. "Nothing disappears without a row" only holds if the table itself is checked for skipped lines. For any original line longer than about 500 characters, line-level mapping is not enough: list the distinct facts inside that line, each with its own destination, and check coverage per fact, not only per line. Long lines are where compression silently drops names and dates.
 - Write test questions from the originals before editing: recall questions, rule-following checks, and identity/persona checks that the current files answer correctly.
 - Run the test questions more than once before editing, including in a fresh chat, so the baseline is measured, not assumed. Smaller files alone do not prove the agent works better; the same tasks run before and after are the evidence.
 
@@ -48,6 +49,7 @@ Honesty note: this workflow is an untested design until it has run on real files
 - Re-run the same test questions the same number of times after editing, including in a fresh chat — matched runs, same questions, same count, fresh chat on both sides — and compare against the baseline. Report regressions honestly; restore from backup if anything is lost.
 - Publish numbers, not diffs: self-files hold personal and client detail. Report file sizes before/after, lines mapped, test pass rates — never the content.
 - If the cleanup is part of a project, record the outcome in that project's ledger as verified state with evidence.
+- Offer a regrowth guard as a setup step, and add it only with explicit approval: one standing line in AGENTS.md such as "If MEMORY.md exceeds about 8 KB, propose an agent-self-files audit." Background rewrites regrow these files on their own — in the first real run MEMORY.md grew from 18.3 KB to 20.5 KB in the two days between audit and cleanup — so without a threshold rule the cleanup is a one-off.
 
 ## Available connectors
 

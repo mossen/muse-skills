@@ -1,6 +1,6 @@
 # Benchmark results
 
-Generated 2026-12-30 by `python3 benchmarks/run_benchmarks.py`.
+Generated 2027-01-01 by `python3 benchmarks/run_benchmarks.py`.
 Offline and deterministic except timings, which are machine-dependent
 wall-clock medians — compare only runs on the same machine.
 
@@ -9,16 +9,16 @@ wall-clock medians — compare only runs on the same machine.
 | Metric | Value |
 |---|---|
 | Skills measured | 61 |
-| Total size | 152,102 bytes |
-| Total estimated tokens (chars/4) | 37,980 |
-| Per-skill bytes (min / median / max) | 1,722 / 2,128 / 7,032 |
+| Total size | 153,450 bytes |
+| Total estimated tokens (chars/4) | 38,316 |
+| Per-skill bytes (min / median / max) | 1,722 / 2,128 / 7,670 |
 | Trigger top-1 accuracy (lexical proxy) | 93.4% of 61 prompts |
 | Trigger top-3 accuracy (lexical proxy) | 100.0% |
 | Mean prompt keyword coverage | 63.1% |
 | Negative-prompt false-positive rate | 16.7% of 12 prompts |
-| Validation runtime (median) | 55.91 ms |
-| Discovery index build (median) | 6.97 ms |
-| Install-copy simulation (median) | 23.21 ms |
+| Validation runtime (median) | 57.34 ms |
+| Discovery index build (median) | 6.84 ms |
+| Install-copy simulation (median) | 15.73 ms |
 
 Trigger accuracy is a deterministic keyword-overlap proxy for how well
 each skill's name, title and trigger description match the README

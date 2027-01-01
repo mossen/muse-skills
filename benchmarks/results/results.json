@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "note": "Baseline for the collection as committed; rerun after changes and compare.",
   "sizes": {
     "token_estimate_method": "characters / 4 (rough estimate, not a tokenizer)",
     "skill_count": 61,
-    "total_bytes": 152102,
-    "total_estimated_tokens": 37980,
+    "total_bytes": 153450,
+    "total_estimated_tokens": 38316,
     "per_skill_bytes": {
       "min": 1722,
       "median": 2128,
-      "max": 7032
+      "max": 7670
     },
     "description_chars": {
       "min": 97,
@@ -51,10 +51,10 @@
       },
       {
         "skill": "agent-self-files",
-        "skill_md_bytes": 5961,
+        "skill_md_bytes": 7309,
         "skill_yaml_bytes": 361,
-        "total_bytes": 6322,
-        "estimated_tokens": 1576,
+        "total_bytes": 7670,
+        "estimated_tokens": 1912,
         "description_chars": 192
       },
       {
@@ -1056,8 +1056,8 @@
   "timings": {
     "caveat": "Machine-dependent wall-clock medians; compare only same-machine runs.",
     "repeats": 5,
-    "validation_ms": 55.91,
-    "index_build_ms": 6.97,
-    "install_copy_ms": 23.21
+    "validation_ms": 57.34,
+    "index_build_ms": 6.84,
+    "install_copy_ms": 15.73
   }
 }
